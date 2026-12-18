@@ -1,0 +1,20 @@
+﻿object_id,phase_id,task_id,wm,wg
+S1,S63,联圩,M01,G01
+S1,S76,新农村建设,,G02
+S1,SL,堤防,M07,
+S1,SL,排灌,M06,
+SA,S77,开河,M02,G03
+SA,S77,筑堤,M03,
+SA,S78,平田,M04,
+SA,S79,综合建设,M05,G04
+V0,Vpre,联圩,M08,
+V1,V85,机房,M12,
+V1,V87,排灌,M13,
+V1,V99,排灌,M14 M71 M72 M73 M74 M75 M76 M77 M78,
+V4,V75,联圩,M09,
+VN,V76,综合建设,M11,G07 G10 G11 G12 G13
+VT,VR,沟系,,G08
+VT,Vorg,机构,,G09
+VT,Vwinter,开河,M10,
+XT,X82,机构,,G06
+XT,XR,堤防,,G05
