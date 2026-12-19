@@ -1,0 +1,17 @@
+﻿profile_type,case_group,unit_scope,category,value,unit,caveat,source_locator
+station_ownership,xietang_sangtian,斜塘全镇48站(1960–88表),state_owned,7,座,多建于1960–1968；1980–86全镇废除9站含夏家国营站改单排,X01:B156-B205
+station_ownership,xietang_sangtian,斜塘全镇48站(1960–88表),collective_or_village,41,座,70年代大规模村办建设；桑田4站全属村办且无废除,X01:B156-B205
+station_ownership,xietang_sangtian,桑田圩表列机电泵站,state_owned,0,座,表2-3-4未见国营站（另表2-3-3载1976.8北大荒排涝机泵1座未标产权）,X01:B141;B178-B181
+station_ownership,xietang_sangtian,桑田圩表列机电泵站,collective_or_village,4,座,1973建1座、1977建3座，均属村办、无废除,X01:B178-B181
+station_ownership,shengpu_shengxi,胜浦全镇30站(1999表2-3-2),state_owned,9,座,8座建于1959–1968早期骨干，1座1978建,V01:B59-B90
+station_ownership,shengpu_shengxi,胜浦全镇30站(1999表2-3-2),collective_or_village,21,座,70年代大队按圩区投资建站为主（另金光征地拆5站、调布局废2站）,V01:B57-B90
+station_ownership,shengpu_shengxi,胜西联圩8站(1999表2-3-2),state_owned,2,座,1959建红旗(纯灌)、跃进(排灌结合)2站,V01:B71-B78
+station_ownership,shengpu_shengxi,胜西联圩8站(1999表2-3-2),collective_or_village,6,座,1974–1985新建向阳/旺坊/创新/胜西/庆西/沽浦6站,V01:B71-B78
+station_ownership,kunshan_zhoushi,周市更楼联圩含排在用7站(1999),state_owned,6,座,SP-05B逐图核验：更楼排涝组6座国营+1座集体（混合排涝组，排涝7801亩）,H00-03:p.184
+station_ownership,kunshan_zhoushi,周市更楼联圩含排在用7站(1999),collective_or_village,1,座,娄古浜集体站与国营站共处同一联圩排涝成本核算口径,H00-03:p.184
+station_ownership,kunshan_zhoushi,周市庙泾联圩含排在用8站(1999),state_owned,8,座,SP-05B逐图核验：含排在用8站全为国营（集体章泾属单灌，排涝13491亩）,H00-03:p.184
+station_ownership,kunshan_zhoushi,周市庙泾联圩含排在用8站(1999),collective_or_village,0,座,集体章泾站属单灌，故庙泾按排涝任务分流为纯国营排涝组,H00-03:p.184
+capital_share_1976,shengpu_shengxi,胜西北部5000亩吨粮方(1976),county_subsidy,11.21,万元(31.44%),县补助；总投资35.66万元闭合,V01:B42
+capital_share_1976,shengpu_shengxi,胜西北部5000亩吨粮方(1976),commune_brigade,7.95,万元(22.29%),社队投资,V01:B42
+capital_share_1976,shengpu_shengxi,胜西北部5000亩吨粮方(1976),production_team,11.5,万元(32.25%),生产队集资,V01:B42
+capital_share_1976,shengpu_shengxi,胜西北部5000亩吨粮方(1976),member_self_raised,5.0,万元(14.02%),社员自筹（无法区分折工与现金）,V01:B42

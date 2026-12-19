@@ -1,0 +1,26 @@
+﻿object_id,label,object_scale,parent_object_id,case_group,scope_note
+XT,斜塘镇（公社/乡）,township_or_commune,,xietang_sangtian,镇域上位治理与整体水系框架（注意：桑田1959年4月始划入）
+XT_RELIEF_1950,斜塘5小乡生产水利救灾委员会,township_or_commune,XT,xietang_sangtian,1950年上半年以工代赈与民圩民修负担政策主体
+XT_AGENCY,斜塘水务管理服务站体系,township_or_commune,XT,xietang_sangtian,1960国营抽水机站→1970社办农机水电站→1982农机水利站→1992水利管理服务站
+XT_SMALL_POLDERS,斜塘120余零星小圩,polder_group,XT,xietang_sangtian,1950加固、1954大水溃决并转向联圩
+XT_NS_LIANWEI,斜塘河南北两大联圩,lianwei_polder,XT,xietang_sangtian,1954年冬初建联圩格局
+S0,桑田五自然村数十鱼鳞小圩,polder_group,S1,xietang_sangtian,1963冬合并前零星小圩群（无逐一名册）
+S1,桑田圩（曾书双田圩）,lianwei_polder,XT,xietang_sangtian,1963冬合圩成形，总面积2650亩、外堤6.3km；X02 B28确证双田=桑田
+SA,桑田大队新农村综合建设区,project_or_facility,S1,xietang_sangtian,1976县拨款启动、1977.11-1979底21大队支援施工区（1500亩平整方正化）
+SV,桑田行政村（原21大队/桑田大队）,village_or_brigade,XT,xietang_sangtian,行政村实体：1959.4自淞南公社划入斜塘，1970改桑田大队，1983改村，1994属规划区外斜塘分区（与圩界非自动同界）
+S1_CENTER_RIVER,桑田中心河,project_or_facility,SA,xietang_sangtian,1977.11新开2.1km（2099.5m），航行排灌中轴
+S1_SLUICES,桑田圩5座防洪闸群,project_or_facility,S1,xietang_sangtian,X01表2-3-2：1977/1978/1993/1994/1995建南河等5闸
+S1_DRAIN_STATION,桑田北大荒排涝机泵,project_or_facility,S1,xietang_sangtian,X01表2-3-3：1976.8竣工，80马力，排涝2650亩（表作双田圩）
+S1_VILLAGE_STATIONS,桑田4座村办机电泵站,project_or_facility,S1,xietang_sangtian,X01表2-3-4：1973建1座、1977建3座，均属村办且无废除
+XT_PEER_PROJECT,斜塘镇内对照圩区与围垦工程,project_or_facility,XT,xietang_sangtian,东方红联圩、天仙圩、南湖/西沙湖围垦、娄斜港等（镇内背景对照）
+VT,胜浦镇（公社/乡）,township_or_commune,,shengpu_shengxi,镇域上位水务体系；1994.5由吴县成建制划归苏州工业园区
+VT_AGENCY,胜浦机水站（水利农机管理服务站）,township_or_commune,VT,shengpu_shengxi,1962建站→1964县社双重全民→1971下放公社→1982分设至今；1991开加油站经营自持
+V0,胜浦1975前六只自然联圩,polder_group,VT,shengpu_shengxi,界浦、金家、红旗、陆巷、翻身、杨家6旧圩
+V4,胜浦四大联圩组,polder_group,VT,shengpu_shengxi,1975年底新浦河/友谊河开挖后重组为界浦/胜东/胜西/翻身4大联圩
+VT_BORDER_RIVERS,新浦河与友谊河（联圩界河）,project_or_facility,V4,shengpu_shengxi,1975.12-76.1动用3268民工开挖，奠定胜西东/北界
+VT_QINGQIUPU,青秋浦（胜西西界县级干河）,project_or_facility,VT,shengpu_shengxi,1976.12-77.1胜浦3524人与唯亭协同裁直拓浚
+V1,胜西联圩,lianwei_polder,V4,shengpu_shengxi,1975底成圩，辖南巷/旺坊/胜巷/褚巷/邓巷5村，11217亩，1984省先进典型
+VN,胜西联圩北部吨粮方项目区,project_or_facility,V1,shengpu_shengxi,1976春涉4大队5000亩综合治理，35.66万四级筹资、21.4万工日
+VN_RIVERS,胜西中心河（原沽浦）及11条生产河,project_or_facility,VN,shengpu_shengxi,1976-77开挖，民工6372人次、拆迁民房247间
+V1_STATIONS,胜西联圩8座机电排灌站,project_or_facility,V1,shengpu_shengxi,1999表2-3-2：国有2座（1959红旗、跃进）+集体6座（1974-85）
+VT_REGIONAL_MOB,胜浦跨县外派水利工程（太浦河/西太湖）,county_regional,VT,shengpu_shengxi,1959/1978太浦河与1984西太湖区域义务工动员

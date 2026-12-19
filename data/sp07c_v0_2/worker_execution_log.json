@@ -1,0 +1,42 @@
+{
+  "protocol": "SP-07C Blind Round 1 Independent Reconstruction + Round 2 Diff Audit",
+  "anti_anchoring_guard": "Round 1 workers received ONLY parsed B-block text of X01/X02 and V01/V02; SP-07B wm_evidence.csv, wg_evidence.csv, object_lineage.csv, matches.csv, and SP-07B report were never exposed in Round 1.",
+  "workers": [
+    {
+      "worker_id": "xietang_blind_round1",
+      "role": "Xietang Blind Extractor",
+      "conversation_id": "52205927-6293-4a94-8510-2eeff7589a89",
+      "sources_read": [
+        "X01",
+        "X02"
+      ],
+      "output_artifact": "data/sp07c_v0_2/round1_blind_xietang.json"
+    },
+    {
+      "worker_id": "shengpu_blind_round1",
+      "role": "Shengpu Blind Extractor",
+      "conversation_id": "fe158d67-855d-4494-9173-a0601845aef2",
+      "sources_read": [
+        "V01",
+        "V02"
+      ],
+      "output_artifact": "data/sp07c_v0_2/round1_blind_shengpu.json"
+    },
+    {
+      "worker_id": "zhoushi_transfer_task_c",
+      "role": "Zhoushi Transfer Extractor",
+      "conversation_id": "1179bc83-0fd5-4666-bed6-d8fa2b4f3b86",
+      "sources_read": [
+        "H00-03",
+        "SP-05B_tables"
+      ],
+      "output_artifact": "data/sp07c_v0_2/zhoushi_transfer_evidence_v0_2.csv"
+    }
+  ],
+  "source_sha256": {
+    "X01": "0eb16d73a39201124b46e5b1ce033503e9531d59db826078953d1d23e1f625f7",
+    "X02": "8d044d9ab0628cb38917108a0180f1f58fd2cc02a82855832fb66dcdee274aa8",
+    "V01": "ad27614c7667c27dcb144449165c9b762691ab4bfaca241dae93932344b72067",
+    "V02": "7878f5a552c5b0803305dbb8608121bf185bd42eb5887c6373d7ae460bc28595"
+  }
+}

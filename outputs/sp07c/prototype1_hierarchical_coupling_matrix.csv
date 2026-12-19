@@ -1,0 +1,73 @@
+﻿case_group,case_label,period_bucket,domain,domain_label,epistemic_state,record_count,wm_count,wg_count,focal_scale_count,superior_scale_count,evidence_ids,epistemic_note
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P1_1949_1957_Early_Reform,D1_Polder_Dike,D1 联圩并圩与圩堤,HIERARCHICAL_BOUNDARY_CAVEAT,5,5,2,3,2,XT_R1_003;XT_R1_005;XT_R1_009;XT_R1_015;XT_R1_050,斜塘镇域双侧（桑田1959前属甪直/淞南，不可下推）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P1_1949_1957_Early_Reform,D2_River_Sluice,D2 河网·三闸·沟系,NO_RECORD,0,0,0,0,0,,资料未见记载
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P1_1949_1957_Early_Reform,D3_Station_Power,D3 排灌泵站与动力,NO_RECORD,0,0,0,0,0,,资料未见记载
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P1_1949_1957_Early_Reform,D4_Resource_Burden,D4 筹资·劳力·负担,HIERARCHICAL_BOUNDARY_CAVEAT,4,3,3,2,2,XT_R1_002;XT_R1_003;XT_R1_005;XT_R1_009,斜塘镇域双侧（桑田1959前属甪直/淞南，不可下推）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P1_1949_1957_Early_Reform,D5_Agency_Maint,D5 机构·产权·管护,HIERARCHICAL_BOUNDARY_CAVEAT,2,1,2,0,2,XT_R1_032;XT_R1_041,斜塘镇域双侧（桑田1959前属甪直/淞南，不可下推）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P1_1949_1957_Early_Reform,D6_Flood_Effect,D6 洪涝检验与效果,WM_ONLY_GAP,2,2,0,0,2,XT_R1_001;XT_R1_004,仅斜塘镇域单侧（桑田未入斜塘）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P2_1958_1970_Commune_Early_Polder,D1_Polder_Dike,D1 联圩并圩与圩堤,DIRECT_BILATERAL,5,5,2,1,4,XT_R1_007;XT_R1_008;XT_R1_023;XT_R1_025;XT_R1_029,对象级直接 WM–WG 双侧证据
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P2_1958_1970_Commune_Early_Polder,D2_River_Sluice,D2 河网·三闸·沟系,NO_RECORD,0,0,0,0,0,,资料未见记载
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P2_1958_1970_Commune_Early_Polder,D3_Station_Power,D3 排灌泵站与动力,EXPLICIT_TENSION_BILATERAL,3,3,3,0,3,XT_R1_028;XT_R1_033;XT_R1_034,镇域双侧 + 显性失效/体制逆转记录
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P2_1958_1970_Commune_Early_Polder,D4_Resource_Burden,D4 筹资·劳力·负担,EXPLICIT_TENSION_BILATERAL,5,5,4,1,4,XT_R1_006;XT_R1_007;XT_R1_023;XT_R1_025;XT_R1_033,对象级双侧 + 显性张力/低效记录
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P2_1958_1970_Commune_Early_Polder,D5_Agency_Maint,D5 机构·产权·管护,WG_ONLY_GAP,1,0,1,0,1,XT_R1_042,仅见 WG 机构/制度（缺对应 WM 落点）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P2_1958_1970_Commune_Early_Polder,D6_Flood_Effect,D6 洪涝检验与效果,NO_RECORD,0,0,0,0,0,,资料未见记载
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P3_1971_1979_Campaign_Lianwei,D1_Polder_Dike,D1 联圩并圩与圩堤,TOWNSHIP_BILATERAL,1,1,1,0,1,XT_R1_020,镇域上位双侧证据（需核圩级落点）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P3_1971_1979_Campaign_Lianwei,D2_River_Sluice,D2 河网·三闸·沟系,HIERARCHICAL_LINKED,2,2,1,1,1,XT_R1_038;XT_R1_039,层级传导双侧（镇制覆盖圩区，未证本地实操）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P3_1971_1979_Campaign_Lianwei,D3_Station_Power,D3 排灌泵站与动力,DIRECT_BILATERAL,2,2,1,2,0,XT_R1_035;XT_R1_036,对象级直接 WM–WG 双侧证据
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P3_1971_1979_Campaign_Lianwei,D4_Resource_Burden,D4 筹资·劳力·负担,DIRECT_BILATERAL,7,7,6,5,2,XT_R1_010;XT_R1_021;XT_R1_051;XT_R1_020;XT_R1_036;XT_R1_038;XT_R1_039,对象级直接 WM–WG 双侧证据
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P3_1971_1979_Campaign_Lianwei,D5_Agency_Maint,D5 机构·产权·管护,DIRECT_BILATERAL,1,1,1,1,0,XT_R1_036,对象级直接 WM–WG 双侧证据
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P3_1971_1979_Campaign_Lianwei,D6_Flood_Effect,D6 洪涝检验与效果,NO_RECORD,0,0,0,0,0,,资料未见记载
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P4_1980_1999_PostHRS_Formalization,D1_Polder_Dike,D1 联圩并圩与圩堤,EXPLICIT_TENSION_BILATERAL,2,2,1,0,2,XT_R1_024;XT_R1_026,镇域双侧 + 显性失效/体制逆转记录
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P4_1980_1999_PostHRS_Formalization,D2_River_Sluice,D2 河网·三闸·沟系,WM_ONLY_GAP,3,3,0,2,1,XT_R1_030;XT_R1_031;XT_R1_048,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P4_1980_1999_PostHRS_Formalization,D3_Station_Power,D3 排灌泵站与动力,WM_ONLY_GAP,1,1,0,1,0,XT_R1_011,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P4_1980_1999_PostHRS_Formalization,D4_Resource_Burden,D4 筹资·劳力·负担,EXPLICIT_TENSION_BILATERAL,4,2,3,0,4,XT_R1_017;XT_R1_024;XT_R1_026;XT_R1_037,镇域双侧 + 显性失效/体制逆转记录
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P4_1980_1999_PostHRS_Formalization,D5_Agency_Maint,D5 机构·产权·管护,WG_ONLY_GAP,5,0,5,1,4,XT_R1_017;XT_R1_037;XT_R1_043;XT_R1_044;XT_R1_047,仅见 WG 机构/制度（缺对应 WM 落点）
+xietang_sangtian,案例1：斜塘—桑田圩（X01/X02）,P4_1980_1999_PostHRS_Formalization,D6_Flood_Effect,D6 洪涝检验与效果,NO_RECORD,0,0,0,0,0,,资料未见记载
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P1_1949_1957_Early_Reform,D1_Polder_Dike,D1 联圩并圩与圩堤,TOWNSHIP_BILATERAL,1,1,1,0,1,SP_R1_008,镇域上位双侧证据（需核圩级落点）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P1_1949_1957_Early_Reform,D2_River_Sluice,D2 河网·三闸·沟系,NO_RECORD,0,0,0,0,0,,资料未见记载
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P1_1949_1957_Early_Reform,D3_Station_Power,D3 排灌泵站与动力,WM_ONLY_GAP,1,1,0,0,1,SP_R1_021,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P1_1949_1957_Early_Reform,D4_Resource_Burden,D4 筹资·劳力·负担,TOWNSHIP_BILATERAL,1,1,1,0,1,SP_R1_008,镇域上位双侧证据（需核圩级落点）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P1_1949_1957_Early_Reform,D5_Agency_Maint,D5 机构·产权·管护,WG_ONLY_GAP,1,0,1,0,1,SP_R1_031,仅见 WG 机构/制度（缺对应 WM 落点）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P1_1949_1957_Early_Reform,D6_Flood_Effect,D6 洪涝检验与效果,TOWNSHIP_BILATERAL,1,1,1,0,1,SP_R1_032,镇域上位双侧证据（需核圩级落点）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P2_1958_1970_Commune_Early_Polder,D1_Polder_Dike,D1 联圩并圩与圩堤,HIERARCHICAL_LINKED,2,2,1,1,1,SP_R1_009;SP_R1_015,层级传导双侧（镇制覆盖圩区，未证本地实操）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P2_1958_1970_Commune_Early_Polder,D2_River_Sluice,D2 河网·三闸·沟系,WM_ONLY_GAP,1,1,0,0,1,SP_R1_002,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P2_1958_1970_Commune_Early_Polder,D3_Station_Power,D3 排灌泵站与动力,NO_RECORD,0,0,0,0,0,,资料未见记载
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P2_1958_1970_Commune_Early_Polder,D4_Resource_Burden,D4 筹资·劳力·负担,TOWNSHIP_BILATERAL,3,2,3,0,3,SP_R1_035;SP_R1_036;SP_R1_009,镇域上位双侧证据（需核圩级落点）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P2_1958_1970_Commune_Early_Polder,D5_Agency_Maint,D5 机构·产权·管护,WG_ONLY_GAP,3,0,3,0,3,SP_R1_026;SP_R1_033;SP_R1_038,仅见 WG 机构/制度（缺对应 WM 落点）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P2_1958_1970_Commune_Early_Polder,D6_Flood_Effect,D6 洪涝检验与效果,TOWNSHIP_BILATERAL,1,1,1,0,1,SP_R1_037,镇域上位双侧证据（需核圩级落点）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P3_1971_1979_Campaign_Lianwei,D1_Polder_Dike,D1 联圩并圩与圩堤,WM_ONLY_GAP,3,3,0,3,0,SP_R1_011;SP_R1_012;SP_R1_016,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P3_1971_1979_Campaign_Lianwei,D2_River_Sluice,D2 河网·三闸·沟系,DIRECT_BILATERAL,5,5,4,3,2,SP_R1_003;SP_R1_004;SP_R1_005;SP_R1_006;SP_R1_043,对象级直接 WM–WG 双侧证据
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P3_1971_1979_Campaign_Lianwei,D3_Station_Power,D3 排灌泵站与动力,NO_RECORD,0,0,0,0,0,,资料未见记载
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P3_1971_1979_Campaign_Lianwei,D4_Resource_Burden,D4 筹资·劳力·负担,DIRECT_BILATERAL,9,7,7,7,2,SP_R1_017;SP_R1_041;SP_R1_042;SP_R1_044;SP_R1_003;SP_R1_004;SP_R1_005;SP_R1_006;SP_R1_016,对象级直接 WM–WG 双侧证据
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P3_1971_1979_Campaign_Lianwei,D5_Agency_Maint,D5 机构·产权·管护,NO_RECORD,0,0,0,0,0,,资料未见记载
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P3_1971_1979_Campaign_Lianwei,D6_Flood_Effect,D6 洪涝检验与效果,NO_RECORD,0,0,0,0,0,,资料未见记载
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P4_1980_1999_PostHRS_Formalization,D1_Polder_Dike,D1 联圩并圩与圩堤,HIERARCHICAL_LINKED,4,4,1,1,3,SP_R1_001;SP_R1_010;SP_R1_013;SP_R1_014,层级传导双侧（镇制覆盖圩区，未证本地实操）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P4_1980_1999_PostHRS_Formalization,D2_River_Sluice,D2 河网·三闸·沟系,WM_ONLY_GAP,2,2,0,0,2,SP_R1_007;SP_R1_019,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P4_1980_1999_PostHRS_Formalization,D3_Station_Power,D3 排灌泵站与动力,HIERARCHICAL_LINKED,2,2,1,1,1,SP_R1_018;SP_R1_022,层级传导双侧（镇制覆盖圩区，未证本地实操）
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P4_1980_1999_PostHRS_Formalization,D4_Resource_Burden,D4 筹资·劳力·负担,DIRECT_BILATERAL,14,10,13,2,12,SP_R1_028;SP_R1_046;SP_R1_048;SP_R1_050;SP_R1_001;SP_R1_010;SP_R1_020;SP_R1_022;SP_R1_023;SP_R1_024;SP_R1_025;SP_R1_047;SP_R1_054;SP_R1_055,对象级直接 WM–WG 双侧证据
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P4_1980_1999_PostHRS_Formalization,D5_Agency_Maint,D5 机构·产权·管护,DIRECT_BILATERAL,7,2,7,1,6,SP_R1_023;SP_R1_024;SP_R1_025;SP_R1_027;SP_R1_045;SP_R1_049;SP_R1_053,对象级直接 WM–WG 双侧证据
+shengpu_shengxi,案例2：胜浦—胜西联圩（V01/V02）,P4_1980_1999_PostHRS_Formalization,D6_Flood_Effect,D6 洪涝检验与效果,TOWNSHIP_BILATERAL,5,5,5,0,5,SP_R1_020;SP_R1_047;SP_R1_051;SP_R1_054;SP_R1_055,镇域上位双侧证据（需核圩级落点）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P1_1949_1957_Early_Reform,D1_Polder_Dike,D1 联圩并圩与圩堤,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P1_1949_1957_Early_Reform,D2_River_Sluice,D2 河网·三闸·沟系,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P1_1949_1957_Early_Reform,D3_Station_Power,D3 排灌泵站与动力,WM_ONLY_GAP,2,2,0,2,0,ZS_C_012;ZS_C_016,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P1_1949_1957_Early_Reform,D4_Resource_Burden,D4 筹资·劳力·负担,HIERARCHICAL_LINKED,5,3,3,2,3,ZS_C_004;ZS_C_009;ZS_C_005;ZS_C_012;ZS_C_016,层级传导双侧（镇制覆盖圩区，未证本地实操）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P1_1949_1957_Early_Reform,D5_Agency_Maint,D5 机构·产权·管护,HIERARCHICAL_LINKED,3,1,2,1,2,ZS_C_005;ZS_C_022;ZS_C_012,层级传导双侧（镇制覆盖圩区，未证本地实操）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P1_1949_1957_Early_Reform,D6_Flood_Effect,D6 洪涝检验与效果,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P2_1958_1970_Commune_Early_Polder,D1_Polder_Dike,D1 联圩并圩与圩堤,WM_ONLY_GAP,1,1,0,1,0,ZS_C_021,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P2_1958_1970_Commune_Early_Polder,D2_River_Sluice,D2 河网·三闸·沟系,WM_ONLY_GAP,2,2,0,2,0,ZS_C_013;ZS_C_017,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P2_1958_1970_Commune_Early_Polder,D3_Station_Power,D3 排灌泵站与动力,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P2_1958_1970_Commune_Early_Polder,D4_Resource_Burden,D4 筹资·劳力·负担,WM_ONLY_GAP,3,3,0,3,0,ZS_C_013;ZS_C_017;ZS_C_021,仅见 WM 工程/存量（缺对应 WG 记录，非无治理）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P2_1958_1970_Commune_Early_Polder,D5_Agency_Maint,D5 机构·产权·管护,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P2_1958_1970_Commune_Early_Polder,D6_Flood_Effect,D6 洪涝检验与效果,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P3_1971_1979_Campaign_Lianwei,D1_Polder_Dike,D1 联圩并圩与圩堤,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P3_1971_1979_Campaign_Lianwei,D2_River_Sluice,D2 河网·三闸·沟系,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P3_1971_1979_Campaign_Lianwei,D3_Station_Power,D3 排灌泵站与动力,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P3_1971_1979_Campaign_Lianwei,D4_Resource_Burden,D4 筹资·劳力·负担,WG_ONLY_GAP,1,0,1,0,1,ZS_C_006,仅见 WG 机构/制度（缺对应 WM 落点）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P3_1971_1979_Campaign_Lianwei,D5_Agency_Maint,D5 机构·产权·管护,WG_ONLY_GAP,1,0,1,0,1,ZS_C_006,仅见 WG 机构/制度（缺对应 WM 落点）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P3_1971_1979_Campaign_Lianwei,D6_Flood_Effect,D6 洪涝检验与效果,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P4_1980_1999_PostHRS_Formalization,D1_Polder_Dike,D1 联圩并圩与圩堤,TOWNSHIP_BILATERAL,3,3,2,0,3,ZS_C_008;ZS_C_010;ZS_C_027,镇域上位双侧证据（需核圩级落点）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P4_1980_1999_PostHRS_Formalization,D2_River_Sluice,D2 河网·三闸·沟系,NO_RECORD,0,0,0,0,0,,资料未见记载
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P4_1980_1999_PostHRS_Formalization,D3_Station_Power,D3 排灌泵站与动力,DIRECT_BILATERAL,5,5,4,4,1,ZS_C_011;ZS_C_014;ZS_C_018;ZS_C_019;ZS_C_028,对象级直接 WM–WG 双侧证据
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P4_1980_1999_PostHRS_Formalization,D4_Resource_Burden,D4 筹资·劳力·负担,DIRECT_BILATERAL,12,12,10,6,6,ZS_C_015;ZS_C_020;ZS_C_026;ZS_C_007;ZS_C_008;ZS_C_010;ZS_C_011;ZS_C_014;ZS_C_018;ZS_C_019;ZS_C_027;ZS_C_028,对象级直接 WM–WG 双侧证据
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P4_1980_1999_PostHRS_Formalization,D5_Agency_Maint,D5 机构·产权·管护,HIERARCHICAL_LINKED,5,1,5,3,2,ZS_C_002;ZS_C_023;ZS_C_024;ZS_C_025;ZS_C_011,层级传导双侧（镇制覆盖圩区，未证本地实操）
+kunshan_zhoushi,迁移案例3：周市—更楼/庙泾联圩（H00-03）,P4_1980_1999_PostHRS_Formalization,D6_Flood_Effect,D6 洪涝检验与效果,TOWNSHIP_BILATERAL,1,1,1,0,1,ZS_C_007,镇域上位双侧证据（需核圩级落点）
