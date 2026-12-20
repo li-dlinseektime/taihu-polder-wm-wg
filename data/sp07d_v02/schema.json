@@ -1,0 +1,221 @@
+{
+  "sources": [
+    "source_id",
+    "title",
+    "source_type",
+    "publication_or_issue_date",
+    "locator_uri",
+    "archive_status",
+    "sha256",
+    "source_family_id",
+    "notes",
+    "document_status",
+    "epistemic_nature"
+  ],
+  "evidence": [
+    "evidence_id",
+    "source_id",
+    "locator",
+    "excerpt",
+    "medium",
+    "extraction_method",
+    "quote_check",
+    "review_status",
+    "verification_note"
+  ],
+  "entities": [
+    "entity_id",
+    "label",
+    "entity_type",
+    "subtype",
+    "aliases",
+    "evidence_ids",
+    "review_status",
+    "scope_note"
+  ],
+  "lineage": [
+    "lineage_id",
+    "from_entity_ids",
+    "to_entity_ids",
+    "relation_type",
+    "time",
+    "evidence_ids",
+    "assertion_status",
+    "review_status",
+    "scope_note"
+  ],
+  "wm_facts": [
+    "wm_id",
+    "case_id",
+    "entity_id",
+    "task",
+    "secondary_tasks",
+    "fact_type",
+    "time",
+    "assertion_stage",
+    "statement",
+    "evidence_ids",
+    "review_status",
+    "scope_note",
+    "uncertainty_note"
+  ],
+  "wg_facts": [
+    "wg_id",
+    "case_id",
+    "governed_entity_id",
+    "task",
+    "role",
+    "mechanism",
+    "time",
+    "claim_basis",
+    "statement",
+    "evidence_ids",
+    "review_status",
+    "scope_note",
+    "uncertainty_note",
+    "actor_ids",
+    "actor_label_raw",
+    "actor_category",
+    "actor_identification",
+    "joint_action"
+  ],
+  "observations": [
+    "accounting_unit_id",
+    "currency",
+    "price_basis",
+    "converted_value",
+    "converted_unit",
+    "conversion_formula",
+    "obs_id",
+    "entity_id",
+    "associated_fact_ids",
+    "metric",
+    "value",
+    "unit",
+    "time",
+    "measurement_basis",
+    "scope_entity_ids",
+    "function_mode",
+    "population_or_denominator",
+    "status_at_observation",
+    "evidence_ids",
+    "review_status",
+    "notes",
+    "ownership_category",
+    "ownership_raw",
+    "conflict_issue_ids",
+    "value_qualifier",
+    "value_raw"
+  ],
+  "relations": [
+    "relation_id",
+    "wm_ids",
+    "wg_ids",
+    "relation_type",
+    "link_status",
+    "time",
+    "scope_note",
+    "evidence_ids",
+    "rationale",
+    "review_status",
+    "relation_basis",
+    "realization_status"
+  ],
+  "negative_relation_tests": [
+    "neg_id",
+    "case_id",
+    "proposed_invalid_link",
+    "forbidden_relation_type",
+    "forbidden_link_status",
+    "evidence_ids",
+    "rejection_reason",
+    "expected_behavior"
+  ],
+  "metric_units": {
+    "drainage_service_area": [
+      "mu"
+    ],
+    "installed_power_hp": [
+      "hp"
+    ],
+    "irrigation_service_area": [
+      "mu"
+    ],
+    "polder_total_area": [
+      "ha",
+      "mu"
+    ],
+    "project_benefited_area": [
+      "mu"
+    ],
+    "funding_county_subsidy": [
+      "10k_cny"
+    ],
+    "funding_commune_brigade": [
+      "10k_cny"
+    ],
+    "funding_production_team": [
+      "10k_cny"
+    ],
+    "funding_member_self_raised": [
+      "10k_cny"
+    ],
+    "funding_total": [
+      "10k_cny"
+    ],
+    "labor_input": [
+      "10k_person_days"
+    ],
+    "design_daily_rainfall_resistance": [
+      "mm_per_day"
+    ],
+    "channel_length": [
+      "km"
+    ],
+    "installed_power_kw": [
+      "kW"
+    ],
+    "design_discharge": [
+      "m3_per_s"
+    ],
+    "polder_drainage_area": [
+      "mu"
+    ],
+    "installed_engine_rating_raw": [
+      "engine_unit_unspecified"
+    ],
+    "annual_irrigated_area": [
+      "mu"
+    ],
+    "irrigation_electricity_per_mu": [
+      "kWh_per_mu"
+    ],
+    "unit_irrigation_water_fee_cost": [
+      "cny_per_mu"
+    ],
+    "unit_drainage_operating_cost": [
+      "cny_per_mu"
+    ],
+    "polder_control_area": [
+      "mu"
+    ],
+    "planned_polder_area": [
+      "km2"
+    ],
+    "boundary_consistent_polder_count": [
+      "polders"
+    ],
+    "polder_gate_pump_station_count": [
+      "stations"
+    ],
+    "procurement_contract_amount_lot_b": [
+      "cny"
+    ],
+    "funding_share": [
+      "percent"
+    ],
+    "small_polder_count": [
+      "polders"
+    ]
+  }
+}

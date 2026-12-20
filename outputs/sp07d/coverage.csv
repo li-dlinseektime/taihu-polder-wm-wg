@@ -1,0 +1,40 @@
+﻿case,scope,task,end,kind,precision,raw,start,WM,WG,pending,evidence_ids,families,review,visibility
+xietang_sangtian,ENT_POLD_XT_SMALL_1950,flood_defense,1950-06,event,half_year,1950年上半年,1950-01,"[""WM_001""]","[""WG_001""]",[],"[""EV_H01""]","[""FAM_XIETANG_GAZETTEER""]",pending_human,both
+xietang_sangtian,ENT_POLD_ST,multi_objective,1969,event,approximate,60年代,1960,"[""WM_002""]","[""WG_002""]",[],"[""EV_H03""]","[""FAM_XIETANG_GAZETTEER""]",pending_human,both
+xietang_sangtian,ENT_PROJ_ST_1976,multi_objective,1979,event,approximate,1976年起历时3年,1976,"[""WM_003""]",[],[],"[""EV_H03""]","[""FAM_XIETANG_GAZETTEER""]",pending_human,WM
+xietang_sangtian,ENT_FAC_ST_BDH,drainage,1976-08,event,month,1976年8月竣工,1976-08,"[""WM_004""]",[],[],"[""EV_H04"", ""EV_H06""]","[""FAM_XIETANG_GAZETTEER""]",pending_human,WM
+xietang_sangtian,ENT_POLD_ST,irrigation,,unknown,unknown,1960–1988名录，建年另列，运行断面不详,,[],[],"[""WM_005"", ""WG_005""]","[""EV_H05""]","[""FAM_XIETANG_GAZETTEER""]",pending_human,pending
+shengpu_shengxi,ENT_POLD_SX,multi_objective,,unknown,unknown,志书记载全圩概况（1999下限）,,[],[],"[""WM_006""]","[""EV_H07""]","[""FAM_SHENGPU_GAZETTEER""]",pending_human,pending
+shengpu_shengxi,ENT_PROJ_SX_NORTH_1976,multi_objective,1976,event,season,1976年春,1976,"[""WM_007""]","[""WG_006"", ""WG_007"", ""WG_008"", ""WG_009"", ""WG_009B""]",[],"[""EV_H07""]","[""FAM_SHENGPU_GAZETTEER""]",pending_human,both
+shengpu_shengxi,ENT_PROJ_SX_NORTH_1976,drainage,1976,event,year,1976年治理后,1976,"[""WM_008""]",[],[],"[""EV_H07""]","[""FAM_SHENGPU_GAZETTEER""]",pending_human,WM
+shengpu_shengxi,ENT_HNET_SX_CENTER_RIVER,drainage,1977,event,year,1976年～1977年,1976,"[""WM_009""]",[],[],"[""EV_H08""]","[""FAM_SHENGPU_GAZETTEER""]",pending_human,WM
+shengpu_shengxi,ENT_POLD_SX,multi_objective,1999,observation,year,1999年表列断面,1999,"[""WM_010""]","[""WG_010"", ""WG_011""]",[],"[""EV_H09""]","[""FAM_SHENGPU_GAZETTEER""]",pending_human,both
+shengpu_shengxi,ENT_ADMIN_SP_TOWN,maintenance,1999,observation,approximate,至1999年（70年代中期起）,1975,"[""WM_011""]",[],[],"[""EV_H10""]","[""FAM_SHENGPU_GAZETTEER""]",pending_human,WM
+kunshan_zhoushi,ENT_POLD_ZS_GL,multi_objective,1999,observation,year,1999年断面,1999,"[""WM_012""]",[],[],"[""EV_H11"", ""EV_H12""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,WM
+kunshan_zhoushi,ENT_POLD_ZS_MJ,multi_objective,1999,observation,year,1999年断面,1999,"[""WM_013""]",[],[],"[""EV_H11"", ""EV_H12""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,WM
+kunshan_zhoushi,ENT_FAC_ZS_GL_GENGLOU,irrigation,1999,observation,year,1989～1999年逐年,1989,"[""WM_014""]",[],[],"[""EV_H13""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,WM
+kunshan_zhoushi,ENT_FAC_ZS_MJ_XIMIAOJING,irrigation,1999,observation,year,1989～1999年逐年,1989,"[""WM_015""]",[],[],"[""EV_H13""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,WM
+kunshan_zhoushi,ENT_ADMIN_ZS_TOWN,multi_objective,,validity,approximate,1980年后，起始界为开区间,1980,"[""WM_016""]","[""WG_018A""]",[],"[""EV_H14""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,both
+qingpu_jiangping_modern,ENT_POLD_QP_JIANGPING_2000,flood_defense,2000,event,year,到2000年底,2000,"[""WM_C01""]",[],[],"[""EV_C01""]","[""FAM_QINGPU_WATER_GAZETTEER""]",pending_human,WM
+qingpu_jiangping_modern,ENT_POLD_QP_RENZI_2022,flood_defense,,validity,year,2022年防汛预案,2022,[],[],"[""WM_C02"", ""WG_C03""]","[""EV_C02""]","[""FAM_BAIHE_FLOOD_PLAN_2022""]",pending_human,pending
+qingpu_jiangping_modern,ENT_POLD_QP_JIANGPING_PLAN2023,drainage,,validity,year,2023年规划控制要素,2023,"[""WM_C03""]",[],[],"[""EV_C03""]","[""FAM_SHANGHAI_QINGPU_PLAN_2023""]",pending_human,WM
+qingpu_jiangping_modern,ENT_SH_REGION,multi_objective,2035,validity,year,2023—2035年规划期,2023,"[""WM_C04""]","[""WG_C04""]",[],"[""EV_C04""]","[""FAM_SHANGHAI_POLDER_PLAN_2023_2035""]",pending_human,both
+qingpu_jiangping_modern,ENT_SH_REGION,water_exchange,,validity,month,2023-05起试行,2023-05,"[""WM_C05""]",[],[],"[""EV_C05""]","[""FAM_SHANGHAI_POLDER_GUIDELINE_2023""]",pending_human,WM
+sip_modern_substitute,ENT_POLD_SIP_SP_TOWN_2026,multi_objective,2026,observation,year,2026年采购现状,2026,"[""WM_C06""]",[],[],"[""EV_C06""]","[""FAM_SIP_PROCUREMENT_2026""]",pending_human,WM
+xibei_longtanbang_modern,ENT_POLD_XB_LONGTANBANG,flood_defense,2022,validity,year,2022年度防汛期,2022,"[""WM_C07""]","[""WG_C08""]",[],"[""EV_C07""]","[""FAM_XIBEI_FLOOD_PLAN_2022""]",pending_human,both
+xibei_longtanbang_modern,ENT_HNET_XB_LONGTANBANG_RIVER,water_quality_ecology,2024,validity,year,2024年工作安排,2024,"[""WM_C08""]","[""WG_C09""]",[],"[""EV_C08""]","[""FAM_XIBEI_GOV_REPORT_2023""]",pending_human,both
+qingpu_jiangping_modern,ENT_JP_AREA_1999,flood_defense,1999,observation,year,1999年末资料,1999,"[""WM_C01_BASE""]",[],[],"[""EV_C01""]","[""FAM_QINGPU_WATER_GAZETTEER""]",pending_human,WM
+sip_modern_substitute,ENT_PROJECT_LOT_B,multi_objective,2028-12-31,validity,day,2027年1月1日至2028年12月31日,2027-01-01,"[""WM_LOT""]","[""WG_C06"", ""WG_C07""]",[],"[""EV_C06""]","[""FAM_SIP_PROCUREMENT_2026""]",pending_human,both
+xietang_sangtian,ENT_PROJ_ST_1976,multi_objective,1976,event,year,1976年,1976,[],"[""WG_003""]",[],"[""EV_H03""]","[""FAM_XIETANG_GAZETTEER""]",pending_human,WG
+shengpu_shengxi,ENT_ADMIN_SP_TOWN,maintenance,,unknown,unknown,至1999年（镇级常规岁修制度）,,[],[],"[""WG_012""]","[""EV_H10""]","[""FAM_SHENGPU_GAZETTEER""]",pending_human,pending
+kunshan_zhoushi,ENT_POLD_ZS_GL,drainage,1999,observation,year,1999年断面,1999,[],"[""WG_013"", ""WG_014""]",[],"[""EV_H11""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,WG
+kunshan_zhoushi,ENT_POLD_ZS_MJ,drainage,1999,observation,year,1999年断面,1999,[],"[""WG_015""]",[],"[""EV_H11""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,WG
+kunshan_zhoushi,ENT_POLD_ZS_MJ,irrigation,1999,observation,year,1999年名录，1988–96为建年,1999,[],"[""WG_016""]",[],"[""EV_H11"", ""EV_H12""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,WG
+kunshan_zhoushi,ENT_ADMIN_ZS_TOWN,multi_objective,1999,observation,year,1989～1999年,1989,[],"[""WG_017""]",[],"[""EV_H13""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,WG
+kunshan_zhoushi,ENT_ADMIN_ZS_GL_XIANG_1950,unknown,1950,validity,year,1950年,1950,[],[],"[""WG_019""]","[""EV_H15""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,pending
+qingpu_jiangping_modern,ENT_POLD_QP_JIANGPING_2000,flood_defense,2000,event,year,1999-2000年,1999,[],"[""WG_C01""]",[],"[""EV_C01""]","[""FAM_QINGPU_WATER_GAZETTEER""]",pending_human,WG
+qingpu_jiangping_modern,ENT_POLD_QP_JIANGPING_2000,multi_objective,2000,event,year,2000年工程建成后,2000,[],"[""WG_C02""]",[],"[""EV_C01""]","[""FAM_QINGPU_WATER_GAZETTEER""]",pending_human,WG
+qingpu_jiangping_modern,ENT_SH_REGION,multi_objective,,validity,month,2023-05起试行,2023-05,[],"[""WG_C05""]",[],"[""EV_C05""]","[""FAM_SHANGHAI_POLDER_GUIDELINE_2023""]",pending_human,WG
+kunshan_zhoushi,ENT_ADMIN_ZS_TOWN,water_level_control,1975,event,year,1975年,1975,[],"[""WG_018G""]",[],"[""EV_H14""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,WG
+kunshan_zhoushi,ENT_ADMIN_ZS_TOWN,maintenance,,unknown,unknown,站级规定起始未单列,,[],[],"[""WG_018S""]","[""EV_H14""]","[""FAM_ZHOUSHI_GAZETTEER""]",pending_human,pending
+qingpu_jiangping_modern,ENT_POLD_QP_JIANGPING_2000,multi_objective,,unknown,unknown,建成后，规则有效期未知,,[],[],"[""WG_C02_RULE""]","[""EV_C01""]","[""FAM_QINGPU_WATER_GAZETTEER""]",pending_human,pending

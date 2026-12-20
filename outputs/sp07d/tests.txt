@@ -1,0 +1,24 @@
+test_bad_fields (test_pilot.Pilot.test_bad_fields) ... ok
+test_duplicate (test_pilot.Pilot.test_duplicate) ... ok
+test_pair (test_pilot.Pilot.test_pair) ... ok
+test_review (test_pilot.Pilot.test_review) ... ok
+test_stations (test_pilot.Pilot.test_stations) ... ok
+test_conflict (test_sp07d_b.Validation.test_conflict) ... ok
+test_duplicate_metrics (test_sp07d_b.Validation.test_duplicate_metrics) ... ok
+test_fixture_relation (test_sp07d_b.Validation.test_fixture_relation) ... ok
+test_fixture_source (test_sp07d_b.Validation.test_fixture_source) ... ok
+test_fixture_zero (test_sp07d_b.Validation.test_fixture_zero) ... ok
+test_investment (test_sp07d_b.Validation.test_investment) ... ok
+test_missing_archive (test_sp07d_b.Validation.test_missing_archive) ... ok
+test_no_automatic_edge (test_sp07d_b.Validation.test_no_automatic_edge) ... ok
+test_panel (test_sp07d_b.Validation.test_panel) ... ok
+test_reject_mutations (test_sp07d_b.Validation.test_reject_mutations) ... ok
+test_roundtrip (test_sp07d_b.Validation.test_roundtrip) ... ok
+test_seven_boundaries (test_sp07d_b.Validation.test_seven_boundaries) ... ok
+test_stations (test_sp07d_b.Validation.test_stations) ... ok
+test_time (test_sp07d_b.Validation.test_time) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.408s
+
+OK

@@ -1,0 +1,7 @@
+﻿legacy_id,records,status,evidence_ids
+ZS_REL_001,[],excluded_ISS_009,[]
+ZS_REL_002,"[""REL_D_007"", ""REL_D_008""]",explicit,"[""EV_H11"", ""EV_H12""]"
+ZS_REL_003,"[""REL_D_013""]",bounded_scope,"[""EV_H14""]"
+ZS_REL_004,[],excluded_ISS_009,[]
+ZS_REL_005,"[""REL_D_017""]",candidate,"[""EV_H13""]"
+ZS_REL_006,"[""NEG_021""]",negative,"[""EV_H12"", ""EV_H15""]"

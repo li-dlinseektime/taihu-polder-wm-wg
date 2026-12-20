@@ -1,0 +1,4 @@
+﻿id,result,reason
+FIX_INVALID_01,rejected,unarchived hash
+FIX_INVALID_02,rejected,reference evidence_ids
+FIX_INVALID_03,rejected,unknown zero

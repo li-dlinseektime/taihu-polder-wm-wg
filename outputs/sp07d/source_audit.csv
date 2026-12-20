@@ -1,0 +1,13 @@
+﻿source,status,archive_status,image_review
+X01,match,original_archived,not_performed
+X02,match,original_archived,not_performed
+V01,match,original_archived,not_performed
+H00-03,match,original_archived,not_performed
+H00-02,match,original_archived,not_performed
+M03,unmapped,readable_not_archived,not_performed
+M00-04,match,original_archived,not_performed
+M04,match,original_archived,not_performed
+M05,match,original_archived,not_performed
+X03,match,original_archived,not_performed
+C1_2022,match,original_archived,not_performed
+M12,match,original_archived,not_performed
