@@ -1,0 +1,36 @@
+{
+  "sp09a_patched_lineage_ids": [
+    "LIN_08B_001",
+    "LIN_08B_003"
+  ],
+  "lin_08b_003_time": {
+    "end": "1999",
+    "kind": "observation",
+    "precision": "year",
+    "raw": "1999年固定排灌站表观测断面",
+    "start": "1999"
+  },
+  "fit_v2_count": 13,
+  "fit_v2_ids": [
+    "FIT_01",
+    "FIT_02",
+    "FIT_03A",
+    "FIT_03B",
+    "FIT_04A",
+    "FIT_04B",
+    "FIT_05",
+    "FIT_06",
+    "FIT_07",
+    "FIT_08A",
+    "FIT_08B",
+    "FIT_08C",
+    "FIT_09"
+  ],
+  "fit_v2_judgement_counts": {
+    "indeterminate": 4,
+    "supported": 9
+  },
+  "judgement_method_note": "researcher_specified_qualitative_judgements_validated_for_id_integrity_no_composite_scores",
+  "contemporary_v2_count": 5,
+  "jiangping_metrics_obs_count": 25
+}

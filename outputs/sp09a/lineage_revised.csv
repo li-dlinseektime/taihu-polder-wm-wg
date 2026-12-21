@@ -1,0 +1,53 @@
+﻿lineage_id,patched_in_sp09a,relation_type,from_entity_ids,to_entity_ids,time_kind,time_start,time_end,time_raw,assertion_status,evidence_ids,scope_note,review_status
+LIN_001,no,administrative_transfer,"[""ENT_ADMIN_SONGNAN""]","[""ENT_ADMIN_XT_TOWN""]",event,1959-04,1959-04,1959年4月,explicit,"[""EV_H02""]",桑田（原淞南公社永安大队）于1959年4月由淞南公社划入斜塘公社改21大队；构成1950斜塘救灾规则禁下推桑田的硬边界。,agent_checked
+LIN_002,no,project_within,"[""ENT_PROJ_ST_1976""]","[""ENT_POLD_ST""]",event,1976,1979,1976年（历时3年）,explicit,"[""EV_H03""]",1976年县拨款新农村建设改造项目作用于桑田圩（起年与施工年分歧见ISS_002）。,agent_checked
+LIN_003,no,facility_serves,"[""ENT_FAC_ST_BDH""]","[""ENT_POLD_ST""]",event,1976-08,1976-08,1976年8月竣工,explicit,"[""EV_H04"", ""EV_H06""]",B141记所属圩区“双田圩”（排涝2650亩），X02:B28确证“双田”即桑田曾书写名。,agent_checked
+LIN_004,no,facility_serves,"[""ENT_FAC_ST_V1""]","[""ENT_POLD_ST""]",unknown,,,只有建站年，服务时段未知,inferred_candidate,"[""EV_H05""]",表2-3-4仅列站名“桑田”与灌区面积，未列“所属圩区”列；按桑田村与桑田圩地理对应暂列为inferred_candidate，且不与B141合并。,agent_checked
+LIN_005,no,facility_serves,"[""ENT_FAC_ST_V2""]","[""ENT_POLD_ST""]",unknown,,,只有建站年，服务时段未知,inferred_candidate,"[""EV_H05""]",表2-3-4仅列站名“桑田”与灌区面积，未列“所属圩区”列；按桑田村与桑田圩地理对应暂列为inferred_candidate，且不与B141合并。,agent_checked
+LIN_006,no,facility_serves,"[""ENT_FAC_ST_V3""]","[""ENT_POLD_ST""]",unknown,,,只有建站年，服务时段未知,inferred_candidate,"[""EV_H05""]",表2-3-4仅列站名“桑田”与灌区面积，未列“所属圩区”列；按桑田村与桑田圩地理对应暂列为inferred_candidate，且不与B141合并。,agent_checked
+LIN_007,no,facility_serves,"[""ENT_FAC_ST_V4""]","[""ENT_POLD_ST""]",unknown,,,只有建站年，服务时段未知,inferred_candidate,"[""EV_H05""]",表2-3-4仅列站名“桑田”与灌区面积，未列“所属圩区”列；按桑田村与桑田圩地理对应暂列为inferred_candidate，且不与B141合并。,agent_checked
+LIN_008,no,project_within,"[""ENT_PROJ_SX_NORTH_1976""]","[""ENT_POLD_SX""]",event,1976,1976,1976年春,explicit,"[""EV_H07""]",胜西北部4大队5000亩吨粮方项目嵌套于胜西全圩11217亩内，局部项目指标不可直接外推全圩。,agent_checked
+LIN_009,no,hydraulic_membership,"[""ENT_HNET_SX_CENTER_RIVER""]","[""ENT_PROJ_SX_NORTH_1976""]",event,1976,1977,1976年～1977年,explicit,"[""EV_H07"", ""EV_H08""]",中心河位于胜西联圩北部吨粮方工程范围内；长度2.32km vs 3.23km冲突见ISS_004。,agent_checked
+LIN_08B_001,yes,geographic_overlap,"[""ENT_PROJ_QP_QINGKUN_DIKE_1999""]","[""ENT_POLD_QP_JIANGPING_2000""]",event,1999,2000,1999–2000年,explicit,"[""EV_08B_JP_03""]",工程共现与外围边界关联（非测绘/GIS验证之精确空间重叠）：7.1km青昆边界大控制大堤属青松大控制外围边界一段，随2000年江平圩区建成而达标完成；因冻结Schema v0.2无独立engineering_cooccurrence枚举而沿用geographic_overlap字段，严格限定为1999–2000年多尺度工程共现关联；投资80多万元与江平主体744.6万元分开记录。,agent_checked
+LIN_08B_002,no,merges_into,"[""ENT_POLD_ZS_SMALL_PRE1956""]","[""ENT_POLD_ZS_NINE_LIANWEI""]",event,1956,1956,1956年,explicit,"[""EV_08B_ZS_01""]",1956年总结1954抗洪经验，全镇127个小圩联并成九大联圩；镇级汇总，缺127旧小圩逐一去向清单。,agent_checked
+LIN_08B_003,yes,hydraulic_membership,"[""ENT_POLD_ZS_GL"", ""ENT_POLD_ZS_MJ""]","[""ENT_POLD_ZS_NINE_LIANWEI""]",observation,1999,1999,1999年固定排灌站表观测断面,explicit,"[""EV_H11""]",1999年观测断面隶属：H00-03 p.184固定排灌站表确证1999年更楼联圩与庙泾联圩属周市联圩体系成员；1956年全镇127小圩联并九大联圩(LIN_08B_002)缺逐联圩连续名录，故不推定1956–1999全程边界不变或连续隶属。,agent_checked
+LIN_C01,no,merges_into,"[""ENT_POLD_QP_RENZI_PRE2000"", ""ENT_POLD_QP_LOUTAN_PRE2000""]","[""ENT_POLD_QP_JIANGPING_2000""]",event,1999,2000,1999-2000年,explicit,"[""EV_C01""]",H00-02 p.219明载江平圩区在原人字圩、溇滩圩联圩并圩基础上建成。,agent_checked
+LIN_C02,no,uncertain_continuity,"[""ENT_POLD_QP_JIANGPING_2000""]","[""ENT_POLD_QP_JIANGPING_2022""]",unknown,,,2000年至2022年,inferred_candidate,"[""EV_C01"", ""EV_C02""]",面积近似（746.93公顷 vs 11204亩≈746.933公顷）仅构成身份候选，可能系沿用旧统计基数，不能证明22年间边界未变，且M03未归档。,agent_checked
+LIN_C03,no,hydraulic_membership,"[""ENT_POLD_QP_RENZI_2022""]","[""ENT_POLD_QP_JIANGPING_2022""]",validity,2022,,2022年预案,inferred_candidate,"[""EV_C02""]",M03 §4.4.2记人字三级圩位于江平圩内；因M03原件未归档，暂记inferred_candidate待原件核实。,unreviewed
+LIN_C04,no,uncertain_continuity,"[""ENT_POLD_QP_JIANGPING_2022""]","[""ENT_POLD_QP_JIANGPING_PLAN2023""]",observation,2022,2023,2022 vs 2023规划,uncertain,"[""EV_C02"", ""EV_C03"", ""EV_C05""]",2023规划面积7.82km²与2022现状11204亩(7.4693km²)不同，且M05证实全市仅137/304圩现状边界与规划一致，不得视为同界。,agent_checked
+LIN_C05,no,uncertain_continuity,"[""ENT_POLD_SX""]","[""ENT_POLD_SIP_SP_TOWN_2026""]",unknown,,,1999年至2026年,uncertain,"[""EV_H09"", ""EV_C06""]",同处胜浦地域且均涉8座闸泵站，但历经工业园区化与城市更新，绝不能由站数巧合或地名推定为同一水力边界。,agent_checked
+LIN_C06,no,geographic_overlap,"[""ENT_POLD_XB_LONGTANBANG""]","[""ENT_HNET_XB_LONGTANBANG_RIVER""]",unknown,,,2022预案 vs 2024生态计划,uncertain,"[""EV_C07"", ""EV_C08""]",同名（龙潭浜圩 vs 龙潭浜河道）不等于水力边界一致，须待工程图核验。,agent_checked
+LIN_LOT,no,geographic_overlap,"[""ENT_PROJECT_LOT_B""]","[""ENT_POLD_SIP_SP_TOWN_2026""]",validity,2027-01-01,2028-12-31,2027年1月1日至2028年12月31日,explicit,"[""EV_C06""]",仅B标中8座位于胜浦，非整标位于圩内,unreviewed
+LIN_SX_F01,no,facility_serves,"[""ENT_FAC_SX_XIANGYANG""]","[""ENT_POLD_SX""]",observation,1999,1999,1999年断面,explicit,"[""EV_H09""]",V01表2-3-2明确归属胜西联圩。,agent_checked
+LIN_SX_F02,no,facility_serves,"[""ENT_FAC_SX_HONGQI""]","[""ENT_POLD_SX""]",observation,1999,1999,1999年断面,explicit,"[""EV_H09""]",V01表2-3-2明确归属胜西联圩。,agent_checked
+LIN_SX_F03,no,facility_serves,"[""ENT_FAC_SX_WANGFANG""]","[""ENT_POLD_SX""]",observation,1999,1999,1999年断面,explicit,"[""EV_H09""]",V01表2-3-2明确归属胜西联圩。,agent_checked
+LIN_SX_F04,no,facility_serves,"[""ENT_FAC_SX_YUEJIN""]","[""ENT_POLD_SX""]",observation,1999,1999,1999年断面,explicit,"[""EV_H09""]",V01表2-3-2明确归属胜西联圩。,agent_checked
+LIN_SX_F05,no,facility_serves,"[""ENT_FAC_SX_CHUANGXIN""]","[""ENT_POLD_SX""]",observation,1999,1999,1999年断面,explicit,"[""EV_H09""]",V01表2-3-2明确归属胜西联圩。,agent_checked
+LIN_SX_F06,no,facility_serves,"[""ENT_FAC_SX_SHENGXI""]","[""ENT_POLD_SX""]",observation,1999,1999,1999年断面,explicit,"[""EV_H09""]",V01表2-3-2明确归属胜西联圩。,agent_checked
+LIN_SX_F07,no,facility_serves,"[""ENT_FAC_SX_QINGXI""]","[""ENT_POLD_SX""]",observation,1999,1999,1999年断面,explicit,"[""EV_H09""]",V01表2-3-2明确归属胜西联圩。,agent_checked
+LIN_SX_F08,no,facility_serves,"[""ENT_FAC_SX_GUPU""]","[""ENT_POLD_SX""]",observation,1999,1999,1999年断面,explicit,"[""EV_H09""]",V01表2-3-2明确归属胜西联圩。,agent_checked
+LIN_ZS_GL_F01,no,facility_serves,"[""ENT_FAC_ZS_GL_YIJIABANG""]","[""ENT_POLD_ZS_GL""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184表列所在联圩=更楼。,agent_checked
+LIN_ZS_GL_F02,no,facility_serves,"[""ENT_FAC_ZS_GL_GENGBEI""]","[""ENT_POLD_ZS_GL""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184表列所在联圩=更楼。,agent_checked
+LIN_ZS_GL_F03,no,facility_serves,"[""ENT_FAC_ZS_GL_LANJING""]","[""ENT_POLD_ZS_GL""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184表列所在联圩=更楼。,agent_checked
+LIN_ZS_GL_F04,no,facility_serves,"[""ENT_FAC_ZS_GL_GENGLOU""]","[""ENT_POLD_ZS_GL""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184表列所在联圩=更楼。,agent_checked
+LIN_ZS_GL_F05,no,facility_serves,"[""ENT_FAC_ZS_GL_SUNJIAQIAO""]","[""ENT_POLD_ZS_GL""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184表列所在联圩=更楼。,agent_checked
+LIN_ZS_GL_F06,no,facility_serves,"[""ENT_FAC_ZS_GL_LOUGUBANG""]","[""ENT_POLD_ZS_GL""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184表列所在联圩=更楼。,agent_checked
+LIN_ZS_GL_F07,no,facility_serves,"[""ENT_FAC_ZS_GL_NANJIANJIAO""]","[""ENT_POLD_ZS_GL""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184表列所在联圩=更楼。,agent_checked
+LIN_ZS_MISMATCH_01,no,hydraulic_membership,"[""ENT_ADMIN_ZS_YANGZHUANG"", ""ENT_ADMIN_ZS_PINGZHUANG""]","[""ENT_POLD_ZS_MJ""]",observation,1983,1999,1983-1999,explicit,"[""EV_H12"", ""EV_H15""]",杨庄（驻地西庙泾站）、平庄位于市东河—庙泾联圩水系，且其集体小电灌站均列入庙泾联圩。,agent_checked
+LIN_ZS_MISMATCH_02,no,hydraulic_membership,"[""ENT_ADMIN_ZS_YANGZHUANG"", ""ENT_ADMIN_ZS_PINGZHUANG""]","[""ENT_POLD_ZS_GL""]",unknown,,,1950年属更楼乡,uncertain,"[""EV_H12"", ""EV_H15""]",行政与水力跨期，归属未知,agent_checked
+LIN_ZS_MJ_F01,no,facility_serves,"[""ENT_FAC_ZS_MJ_LIANQIN""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾,agent_checked
+LIN_ZS_MJ_F02,no,facility_serves,"[""ENT_FAC_ZS_MJ_PUTANG""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾,agent_checked
+LIN_ZS_MJ_F03,no,facility_serves,"[""ENT_FAC_ZS_MJ_ZHANGJING""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾(纯单灌),agent_checked
+LIN_ZS_MJ_F04,no,facility_serves,"[""ENT_FAC_ZS_MJ_DONGMIAOJING""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾,agent_checked
+LIN_ZS_MJ_F05,no,facility_serves,"[""ENT_FAC_ZS_MJ_XIMIAOJING""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾,agent_checked
+LIN_ZS_MJ_F06,no,facility_serves,"[""ENT_FAC_ZS_MJ_DONGMING""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾,agent_checked
+LIN_ZS_MJ_F07,no,facility_serves,"[""ENT_FAC_ZS_MJ_XUCHANG""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾(纯单灌),agent_checked
+LIN_ZS_MJ_F08,no,facility_serves,"[""ENT_FAC_ZS_MJ_WANGJIABANG""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾,agent_checked
+LIN_ZS_MJ_F09,no,facility_serves,"[""ENT_FAC_ZS_MJ_SHENGLI""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾,agent_checked
+LIN_ZS_MJ_F10,no,facility_serves,"[""ENT_FAC_ZS_MJ_ZHUANGLOU""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾(已报废),agent_checked
+LIN_ZS_MJ_F11,no,facility_serves,"[""ENT_FAC_ZS_MJ_SHIDONGHE""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H11""]",H00-03 p.184所在联圩=庙泾,agent_checked
+LIN_ZS_MJ_F12,no,facility_serves,"[""ENT_FAC_ZS_MJ_SM_PINGZHUANG""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H12""]",H00-03 p.185所在联圩=庙泾(集体小单灌),agent_checked
+LIN_ZS_MJ_F13,no,facility_serves,"[""ENT_FAC_ZS_MJ_SM_ZHUJIAWAN""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H12""]",H00-03 p.185所在联圩=庙泾(集体小单灌),agent_checked
+LIN_ZS_MJ_F14,no,facility_serves,"[""ENT_FAC_ZS_MJ_SM_DONGMING""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H12""]",H00-03 p.185所在联圩=庙泾(集体小单灌),agent_checked
+LIN_ZS_MJ_F15,no,facility_serves,"[""ENT_FAC_ZS_MJ_SM_YANGZHUANG_1""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H12""]",H00-03 p.185所在联圩=庙泾(集体小单灌),agent_checked
+LIN_ZS_MJ_F16,no,facility_serves,"[""ENT_FAC_ZS_MJ_SM_YANGZHUANG_2""]","[""ENT_POLD_ZS_MJ""]",observation,1999,1999,1999年断面,explicit,"[""EV_H12""]",H00-03 p.185所在联圩=庙泾(集体小单灌),agent_checked
