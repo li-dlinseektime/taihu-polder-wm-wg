@@ -1,0 +1,69 @@
+{
+  "base_counts": {
+    "sources": 12,
+    "evidence": 23,
+    "entities": 82,
+    "lineage": 49,
+    "wm_facts": 26,
+    "wg_facts": 31,
+    "observations": 158,
+    "relations": 19,
+    "negative_relation_tests": 7
+  },
+  "delta_counts": {
+    "sources": 1,
+    "evidence": 11,
+    "entities": 7,
+    "lineage": 3,
+    "wm_facts": 10,
+    "wg_facts": 7,
+    "observations": 31,
+    "relations": 6,
+    "negative_relation_tests": 3
+  },
+  "merged_counts": {
+    "sources": 13,
+    "evidence": 34,
+    "entities": 89,
+    "lineage": 52,
+    "wm_facts": 36,
+    "wg_facts": 38,
+    "observations": 189,
+    "relations": 25,
+    "negative_relation_tests": 10
+  },
+  "stations_1999_drainage": [
+    {
+      "scope": "ENT_POLD_SX",
+      "label": "胜西联圩",
+      "active": 5,
+      "state_owned": 1,
+      "collective": 4,
+      "kw_if_complete": 422
+    },
+    {
+      "scope": "ENT_POLD_ZS_GL",
+      "label": "周市更楼联圩",
+      "active": 7,
+      "state_owned": 6,
+      "collective": 1,
+      "kw_if_complete": null
+    },
+    {
+      "scope": "ENT_POLD_ZS_MJ",
+      "label": "周市庙泾联圩",
+      "active": 8,
+      "state_owned": 8,
+      "collective": 0,
+      "kw_if_complete": 345
+    }
+  ],
+  "shengxi_1976_funding_total": 35.66,
+  "jiangping_2000_funding_total": 744.6,
+  "qingkun_1999_dike_investment_separate_gt": 80,
+  "zhoushi_panel_points": 88,
+  "assessments_count": 9,
+  "contemporary_contrasts_count": 5,
+  "disk_sha256_matched": 12,
+  "disk_sha256_mode": "verified_against_raw"
+}

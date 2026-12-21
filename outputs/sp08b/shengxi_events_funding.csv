@@ -1,0 +1,13 @@
+﻿record_group,case_id,period,category,fact_id,label,amount_or_share,unit,total_ref,share_pct,obs_ids,evidence_ids,caveat
+milestone,shengpu_shengxi,1958–1960,engineering_baseline,WM_08B_SX_01,108 kW / 1.7 m³/s / 志载抗雨约50mm,,,,,OBS_08B_SX_001;OBS_08B_SX_002,"[""EV_08B_SX_01""]",早期两站口径，禁算改善倍数
+milestone,shengpu_shengxi,1962–1999,township_agency_evolution,WG_08B_SX_01,1962企管→1964全民县社双重→1971下放→1982分电→1999共31人(定编13人),,,,,OBS_08B_SX_STAFF,"[""EV_08B_SX_02""]",镇级机构背景(bounded_scope)，不下推单站运行权
+milestone,shengpu_shengxi,1976年春,nested_project_upgrade,WM_007,北部4大队5000亩综合治理：3机房300kW/6.46m³/s、日抗雨181mm、21.4万工日、35.66万元,,,,,OBS_SX_002;OBS_SX_007;OBS_SX_008;OBS_SX_009,"[""EV_H07""]",局部项目口径≠全圩11217亩；中心河2.32 vs 3.23km双存(ISS_004)
+milestone,shengpu_shengxi,1985–1987,full_polder_upgrade,WM_08B_SX_02,全圩8座机房510kW / 8.84 m³/s / 志载日抗雨约210mm,,,,,OBS_08B_SX_003;OBS_08B_SX_004,"[""EV_08B_SX_01""]",全圩1987断面，志载标准非实测
+milestone,shengpu_shengxi,1999断面,station_ownership_snapshot,WM_010,全站8座(2国6集，逐站513kW/10.49m³/s vs 表2-3-1汇总511/10.04)；含排在用5座(1国4集),,,,,OBS_08B_SX_B38_KW;OBS_08B_SX_B38_FL,"[""EV_H09""]",保留513 vs 511kW冲突(ISS_005)；产权不推运行权
+funding_structure,shengpu_shengxi,1976年春,funding_county_subsidy,WM_007;WG_006,胜西1976·县补助,11.21,10k_cny,35.66 10k_cny,31.44,OBS_SX_003;OBS_SX_007,"[""EV_H07""]",建设期名义投资分项（不推日常运维或调度权；江平仅记原报比例不反推实付；青昆大堤80余万单列不混加）
+funding_structure,shengpu_shengxi,1976年春,funding_commune_brigade,WM_007;WG_007,胜西1976·社队投资,7.95,10k_cny,35.66 10k_cny,22.29,OBS_SX_004;OBS_SX_007,"[""EV_H07""]",建设期名义投资分项（不推日常运维或调度权；江平仅记原报比例不反推实付；青昆大堤80余万单列不混加）
+funding_structure,shengpu_shengxi,1976年春,funding_production_team,WM_007;WG_008,胜西1976·生产队集资,11.5,10k_cny,35.66 10k_cny,32.25,OBS_SX_005;OBS_SX_007,"[""EV_H07""]",建设期名义投资分项（不推日常运维或调度权；江平仅记原报比例不反推实付；青昆大堤80余万单列不混加）
+funding_structure,shengpu_shengxi,1976年春,funding_member_self_raised,WM_007;WG_009,胜西1976·社员自筹,5.0,10k_cny,35.66 10k_cny,14.02,OBS_SX_006;OBS_SX_007,"[""EV_H07""]",建设期名义投资分项（不推日常运维或调度权；江平仅记原报比例不反推实付；青昆大堤80余万单列不混加）
+funding_structure,qingpu_jiangping_modern,2000年底完成,市,WG_C01,江平2000·市投资比例,50,percent,744.6 10k_cny,50.00,OBS_SHARE_50;OBS_C_002,"[""EV_C01""]",建设期名义投资分项（不推日常运维或调度权；江平仅记原报比例不反推实付；青昆大堤80余万单列不混加）
+funding_structure,qingpu_jiangping_modern,2000年底完成,县,WG_C01,江平2000·县投资比例,30,percent,744.6 10k_cny,30.00,OBS_SHARE_30;OBS_C_002,"[""EV_C01""]",建设期名义投资分项（不推日常运维或调度权；江平仅记原报比例不反推实付；青昆大堤80余万单列不混加）
+funding_structure,qingpu_jiangping_modern,2000年底完成,镇,WG_C01,江平2000·镇自筹比例,20,percent,744.6 10k_cny,20.00,OBS_SHARE_20;OBS_C_002,"[""EV_C01""]",建设期名义投资分项（不推日常运维或调度权；江平仅记原报比例不反推实付；青昆大堤80余万单列不混加）
