@@ -1,0 +1,25 @@
+﻿group_id,wm_node,wg_node,cases,scope_note,structural_status,operational_status,outcome_status,paired_row_count,relation_ids,evidence_ids,outcome_ids,note
+HG_01,"Capital engineering
+consolidation projects","Multi-tier public &
+collective financing",Shengxi North (1976); Jiangping Main (2000); Sangtian (1960s/76),Project-level capital assembly only,evidenced,build_only,sangtian_counterex,8,REL_D_005; REL_D_009; REL_D_002; REL_D_003,EV_H07; EV_C01; EV_H03,OUT2_02; OUT2_15,Capital closure verifies funding mobilization only; Sangtian 1960s reported 'minimal effect'.
+HG_02,"Jiangping 6-village
+consolidation (1999–2000)","Town–county design &
+6-village committee","Jiangping Polder, Zhaotun, Qingpu (isolated from Qingkun dike)",Same-unit event; post-2000 stop-line,evidenced,unrecorded_post_2000,unrecorded_post_2000,3,REL_08B_001; REL_08B_003; REL_D_010,EV_08B_JP_02; EV_08B_JP_03; EV_08B_JP_04; EV_C01,OUT2_01; OUT2_11; OUT2_12; OUT2_17,Separate from Qingkun boundary dike & Qingpu county O&M deficit; post-2000 offline gazetteer unavailable.
+HG_03,"Qingkun regional
+boundary dike (7.1 km)","Zhaotun Town separate
+dike delivery (>0.8M CNY)","Qingsong regional boundary line, Zhaotun (1999–2000)",Concurrent regional dike (separate),evidenced,build_delivered,unrecorded_post_2000,1,REL_08B_002,EV_08B_JP_03,OUT2_17,Excluded from Jiangping 7.446M CNY main budget and kept distinct from Jiangping internal committee.
+HG_04,"Early small-polder
+dike repair (120+ units)","Sub-township relief
+committees & grain-for-work","Xietang 5 sub-townships (1950; pre-1959, not Sangtian)",Pre-1959 Xietang scope only,evidenced,relief_build_1950,unrecorded,1,REL_D_001,EV_H01,none_applicable,Strictly scoped to 1950 Xietang; NOT projected onto Sangtian (transferred into Xietang in April 1959).
+HG_05,"Drainage-capable fixed
+pump stations (1999)","Divergent state vs.
+collective ownership",Zhoushi (14/15 state) vs. Shengxi (4/5 collective),Static registry (≠ dispatch; town flood ≠ polder attribution),evidenced_divergent,town_flood_no_stn_log,polder_unrecorded_town_breach_ctx,5,REL_D_006; REL_D_007; REL_D_008,EV_H09; EV_H11; EV_H12,OUT2_07; OUT2_08; OUT2_13 (town-level context only); OUT2_18,Ownership registry does not verify dispatch authority; Zhoushi 1999 town-wide flood breach is NOT attributed to Miaojing/Genglou ownership.
+HG_06,"Localized pure-irrigation
+pump stations (1999)","Village collective
+asset ownership",Zhoushi Miaojing (6/6 collective); Sangtian (4 village stations),Explicit static ownership registry,evidenced,unrecorded,unrecorded,2,REL_D_008; REL_D_004,EV_H11; EV_H12; EV_H05,OUT2_18,Separated from REL_D_017 candidate cost hypothesis; Sangtian Beidahuang drainage pump ownership remains unrecorded.
+HG_07,"Single-station irrigation
+vs. polder drainage costs","Dual-scale accounting &
+1996–99 price convergence",Zhoushi Genglou & Miaojing panel (1989–1999),Candidate institutional link (REL_D_017),candidate_only,unrecorded,nominal_ledger_only,2,REL_D_017,EV_H13,OUT2_16,1996–99 identical nominal unit costs are an observed ledger fact; their institutional cause remains an unverified candidate hypothesis.
+HG_08,"Routine canal upkeep &
+station O&M custody","Township water agencies,
+rules & county O&M record",Shengpu & Zhoushi town rules; Qingpu 145-polder county record (2000),Bounded upper-tier scope (≠ Jiangping),bounded_scope_rule,county_om_deficit_qp,unrecorded,4,REL_08B_004; REL_08B_005; REL_D_012; REL_D_013,EV_08B_SX_02; EV_H10; EV_08B_ZS_02; EV_H14,OUT2_06 (county-wide Qingpu); OUT2_18,Qingpu 2000 off-season neglect & theft is a county-level record across 145 polders and is NOT inferred as failure of Jiangping's committee.
