@@ -1,0 +1,10 @@
+﻿mech_id,realization_state,case_label,wm_scope,wg_instrument,structural_status,operational_status,outcome_status
+CM_01,Statutory baseline,Taihu Basin (2011),Consolidation & external water area limits,Regulations Art. 45 (Decree 604),prescribed_law,not_assessed_from_trend,not_available
+CM_02,Reported action,"Wujiang Yunxi (2025) &
+SIP 31 stations (2025)",Urban flood/dispatch bottlenecks; 60% station repair,Multi-tier post-typhoon consultation; pre-flood retrofit,evidenced,consultation_and_repair_not_dispatch,not_available
+CM_03,Prescribed rule,"Shanghai Guidelines (2023) &
+Xibei Longtanbang (2022)",Zone dispatch + water exchange; 24h village flood targets,Tiered mandatory/recommended clauses; village chief roster,evidenced,unrecorded,not_available
+CM_04,Ex-ante plan / budget,"Shanghai Plan (2023-35) &
+Xiuzhou Budget (2024)","302->270 polders, +15.48% water area; 6-polder targets",Long-term governance reform + RCS linkage; 111.1M budget,evidenced,future_or_ex_ante,not_available
+CM_05,Signed contract,"SIP Lot B O&M
+(2027-2028 term)",33 bundled drainage + water-environment facilities,13.82M CNY public procurement service contract,evidenced,term_not_started,not_available

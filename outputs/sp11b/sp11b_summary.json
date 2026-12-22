@@ -1,0 +1,33 @@
+{
+  "stage": "SP-11B",
+  "branch": "sp-11b-scientific-visualization",
+  "baseline_sha": "e85e5c8299fd36683d3f10e113891f9d66c0587c",
+  "main_figures_count": 6,
+  "supplementary_figures_count": 1,
+  "all_svgs_editable": true,
+  "contact_sheet": {
+    "pdf_exists": true,
+    "pdf_bytes": 2647343,
+    "png_exists": true,
+    "png_bytes": 2504139
+  },
+  "supplementary_table_rows": {
+    "Table_S1": 21,
+    "Table_S2": 20,
+    "Table_S3": 55,
+    "Table_S4": 30
+  },
+  "verification_artifacts": {
+    "author_verification_queue_sp11b": 11,
+    "primary_archive_verification_index": 9
+  },
+  "figure_svg_text_counts": {
+    "Fig. 1": 66,
+    "Fig. 2": 134,
+    "Fig. 3": 120,
+    "Fig. 4": 125,
+    "Fig. 5": 107,
+    "Fig. 6": 141,
+    "Fig. S1": 31
+  }
+}

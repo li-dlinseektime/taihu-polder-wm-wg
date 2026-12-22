@@ -1,0 +1,16 @@
+﻿link_group_id,wm_node,wg_node,cases,merged_relation_ids,structural_status,operational_status,outcome_status,note
+HL_01,"Capital consolidation &
+upgrading projects","Multi-tier public &
+collective financing",Shengxi (1976); Jiangping (2000); Qingpu 119 polders; Sangtian (1960s/76),REL_D_005(x5); REL_D_009; REL_D_002; REL_D_003,evidenced,partial_construction_only,mixed_counterexample,Closed financing documented; Sangtian 1960s 'minimal effect'; closure != efficiency
+HL_02,"Perimeter dikes &
+cross-village enclosures","Town-county planning &
+inter-village committee",Jiangping (1999-2000) + separate Qingkun dike; Xietang (1950),REL_08B_001; REL_08B_002; REL_08B_003; REL_D_010; REL_D_001,evidenced,unrecorded_post_2000,unrecorded_post_2000,Event co-occurrence verified; post-2000 committee operation unrecorded
+HL_03,"Joint-polder drainage
+station clusters (1999)","Divergent state vs.
+collective ownership",Zhoushi (14/15 state) vs. Shengxi (4/5 collective),REL_D_006(x2); REL_D_007(x2); REL_D_008(drainage),evidenced_divergent,town_flood_only_no_station_log,counterexample_1999_breach,Ownership != dispatch authority; 1991/95 town pumping; 1999 Zhoushi breach
+HL_04,"Localized irrigation
+& dual-scale costs","Village collective stations
+& dual accounting units",Zhoushi Miaojing (6/6 collective irr.) & 1989-99 cost panel,REL_D_008(irrigation); REL_D_017(candidate),evidenced,unrecorded,nominal_ledger_only,1996-99 identical nominal costs remain unverified hypothesis
+HL_05,"Routine year-round
+O&M & gate dispatch","Township water agencies &
+formal contracting rules",Shengpu & Zhoushi (31-32 staff; 'five-fixed'); Qingpu 145 polders (2000),REL_08B_004; REL_08B_005; REL_D_012; REL_D_013,bounded_scope_rule,county_deficit_recorded,unrecorded,Qingpu 2000 off-season neglect & theft; station-level logs unrecorded
