@@ -1,0 +1,50 @@
+{
+  "baseline_sp09b_sha": "394400738185707ce1d44338c33339148bb1033d",
+  "inherited_sp10a_sha": "2223c70d3751c7a6ee443f934c5f1ad312d00cd8",
+  "inherited_sp10b_sha": "13e5d5ee06f9720405f8229e40f32708800e4980",
+  "core_literature_total": 36,
+  "literature_by_cluster": {
+    "closest_taihu_delta": 6,
+    "institutional_fit": 5,
+    "multilevel_governance": 6,
+    "iwrm_and_historical": 5,
+    "river_chief_system": 5,
+    "dutch_comparative": 9
+  },
+  "literature_by_bib_verification": {
+    "crossref_doi_verified": 29,
+    "publisher_catalog_verified": 2,
+    "chndoi_verified": 1,
+    "official_institutional_doc": 4
+  },
+  "literature_by_content_access": {
+    "abstract_and_metadata_verified": 29,
+    "toc_and_synopsis_verified": 1,
+    "research_lead_page_verified_plus_abstract": 2,
+    "abstract_and_table1_excerpt_verified": 1,
+    "abstract_and_policy_highlights_verified": 1,
+    "synopsis_and_official_summary_verified": 1,
+    "official_policy_summaries_verified": 1
+  },
+  "closest_comparison_rows": 8,
+  "regional_calibration_rows": 6,
+  "iwrm_matrix_rows": 6,
+  "iwrm_dimensions": [
+    "scale_coordination",
+    "task_differentiation",
+    "construction_om_linkage",
+    "multi_objective_management",
+    "cross_boundary_externalities",
+    "realization_status_and_outcome_verification"
+  ],
+  "dutch_reflection_rows": 5,
+  "author_checklist_total": 8,
+  "author_checklist_by_priority": {
+    "P0_mandatory_before_submission": 4,
+    "P1_recommended_for_precision": 3,
+    "P2_optional_offline_enhancement": 1
+  },
+  "external_model_quarantined": true,
+  "independent_monitoring_count_unchanged": 0,
+  "causal_net_effect_count_unchanged": 0
+}
