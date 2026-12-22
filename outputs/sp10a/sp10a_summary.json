@@ -1,0 +1,23 @@
+{
+  "sources_total": 23,
+  "sources_by_status": {
+    "primary_source_inspected": 7,
+    "verified_secondary_scholarship": 12,
+    "unverified_lead_not_retrieved": 2,
+    "rejected_inapplicable_citation": 2
+  },
+  "claims_audit_v2_total": 14,
+  "claims_by_verdict": {
+    "withdraw_and_replace": 5,
+    "retain_and_strengthen": 2,
+    "downgrade_and_reframe": 5,
+    "retain_with_revision": 2
+  },
+  "profiles_total": 5,
+  "quantitative_records_total": 14,
+  "quantitative_by_status": {
+    "primary_source_inspected": 13,
+    "verified_secondary_scholarship": 1
+  },
+  "changelog_total": 14
+}

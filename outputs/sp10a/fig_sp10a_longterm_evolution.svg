@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1238.4pt" height="619.2pt" viewBox="0 0 1238.4 619.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-22T15:21:10.325964</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 619.2 
+L 1238.4 619.2 
+L 1238.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.760374 231.718616 
+L 1218.50243 231.718616 
+Q 1223.051215 231.718616 1223.051215 228.656721 
+L 1223.051215 140.627218 
+Q 1223.051215 137.565323 1218.50243 137.565323 
+L 18.760374 137.565323 
+Q 14.211589 137.565323 14.211589 140.627218 
+L 14.211589 228.656721 
+Q 14.211589 231.718616 18.760374 231.718616 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #eff6ff; stroke: #93c5fd; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 18.760374 333.526649 
+L 1218.50243 333.526649 
+Q 1223.051215 333.526649 1223.051215 330.464754 
+L 1223.051215 238.607882 
+Q 1223.051215 235.545986 1218.50243 235.545986 
+L 18.760374 235.545986 
+Q 14.211589 235.545986 14.211589 238.607882 
+L 14.211589 330.464754 
+Q 14.211589 333.526649 18.760374 333.526649 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #fef3c7; stroke: #fcd34d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 18.760374 438.396578 
+L 1218.50243 438.396578 
+Q 1223.051215 438.396578 1223.051215 435.334683 
+L 1223.051215 340.415915 
+Q 1223.051215 337.354019 1218.50243 337.354019 
+L 18.760374 337.354019 
+Q 14.211589 337.354019 14.211589 340.415915 
+L 14.211589 435.334683 
+Q 14.211589 438.396578 18.760374 438.396578 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ecfdf5; stroke: #6ee7b7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 18.760374 530.25345 
+L 1218.50243 530.25345 
+Q 1223.051215 530.25345 1223.051215 527.191555 
+L 1223.051215 446.051318 
+Q 1223.051215 442.989422 1218.50243 442.989422 
+L 18.760374 442.989422 
+Q 14.211589 442.989422 14.211589 446.051318 
+L 14.211589 527.191555 
+Q 14.211589 530.25345 18.760374 530.25345 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 215.495327 136.034375 
+L 445.208972 136.034375 
+Q 448.620561 136.034375 448.620561 133.737953 
+L 448.620561 84.747621 
+Q 448.620561 82.451199 445.208972 82.451199 
+L 215.495327 82.451199 
+Q 212.083738 82.451199 212.083738 84.747621 
+L 212.083738 133.737953 
+Q 212.083738 136.034375 215.495327 136.034375 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #1e3a8a"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 215.495327 224.829351 
+L 445.208972 224.829351 
+Q 448.620561 224.829351 448.620561 222.532929 
+L 448.620561 146.75101 
+Q 448.620561 144.454588 445.208972 144.454588 
+L 215.495327 144.454588 
+Q 212.083738 144.454588 212.083738 146.75101 
+L 212.083738 222.532929 
+Q 212.083738 224.829351 215.495327 224.829351 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke: #2563eb; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 215.495327 326.637384 
+L 445.208972 326.637384 
+Q 448.620561 326.637384 448.620561 324.340962 
+L 448.620561 244.731673 
+Q 448.620561 242.435251 445.208972 242.435251 
+L 215.495327 242.435251 
+Q 212.083738 242.435251 212.083738 244.731673 
+L 212.083738 324.340962 
+Q 212.083738 326.637384 215.495327 326.637384 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke: #d97706; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 215.495327 431.507313 
+L 445.208972 431.507313 
+Q 448.620561 431.507313 448.620561 429.210891 
+L 448.620561 346.539706 
+Q 448.620561 344.243285 445.208972 344.243285 
+L 215.495327 344.243285 
+Q 212.083738 344.243285 212.083738 346.539706 
+L 212.083738 429.210891 
+Q 212.083738 431.507313 215.495327 431.507313 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke: #059669; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 215.495327 524.129659 
+L 445.208972 524.129659 
+Q 448.620561 524.129659 448.620561 521.833237 
+L 448.620561 451.409635 
+Q 448.620561 449.113213 445.208972 449.113213 
+L 215.495327 449.113213 
+Q 212.083738 449.113213 212.083738 451.409635 
+L 212.083738 521.833237 
+Q 212.083738 524.129659 215.495327 524.129659 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #f1f5f9; stroke: #64748b; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 462.266916 136.034375 
+L 698.803738 136.034375 
+Q 702.215327 136.034375 702.215327 133.737953 
+L 702.215327 84.747621 
+Q 702.215327 82.451199 698.803738 82.451199 
+L 462.266916 82.451199 
+Q 458.855327 82.451199 458.855327 84.747621 
+L 458.855327 133.737953 
+Q 458.855327 136.034375 462.266916 136.034375 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #0f766e"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 462.266916 224.829351 
+L 698.803738 224.829351 
+Q 702.215327 224.829351 702.215327 222.532929 
+L 702.215327 146.75101 
+Q 702.215327 144.454588 698.803738 144.454588 
+L 462.266916 144.454588 
+Q 458.855327 144.454588 458.855327 146.75101 
+L 458.855327 222.532929 
+Q 458.855327 224.829351 462.266916 224.829351 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke: #2563eb; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 462.266916 326.637384 
+L 698.803738 326.637384 
+Q 702.215327 326.637384 702.215327 324.340962 
+L 702.215327 244.731673 
+Q 702.215327 242.435251 698.803738 242.435251 
+L 462.266916 242.435251 
+Q 458.855327 242.435251 458.855327 244.731673 
+L 458.855327 324.340962 
+Q 458.855327 326.637384 462.266916 326.637384 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke: #d97706; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 462.266916 431.507313 
+L 698.803738 431.507313 
+Q 702.215327 431.507313 702.215327 429.210891 
+L 702.215327 346.539706 
+Q 702.215327 344.243285 698.803738 344.243285 
+L 462.266916 344.243285 
+Q 458.855327 344.243285 458.855327 346.539706 
+L 458.855327 429.210891 
+Q 458.855327 431.507313 462.266916 431.507313 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke: #059669; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 462.266916 524.129659 
+L 698.803738 524.129659 
+Q 702.215327 524.129659 702.215327 521.833237 
+L 702.215327 451.409635 
+Q 702.215327 449.113213 698.803738 449.113213 
+L 462.266916 449.113213 
+Q 458.855327 449.113213 458.855327 451.409635 
+L 458.855327 521.833237 
+Q 458.855327 524.129659 462.266916 524.129659 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #f1f5f9; stroke: #64748b; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 715.861682 136.034375 
+L 960.358879 136.034375 
+Q 963.770467 136.034375 963.770467 133.737953 
+L 963.770467 84.747621 
+Q 963.770467 82.451199 960.358879 82.451199 
+L 715.861682 82.451199 
+Q 712.450093 82.451199 712.450093 84.747621 
+L 712.450093 133.737953 
+Q 712.450093 136.034375 715.861682 136.034375 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #b45309"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 715.861682 224.829351 
+L 960.358879 224.829351 
+Q 963.770467 224.829351 963.770467 222.532929 
+L 963.770467 146.75101 
+Q 963.770467 144.454588 960.358879 144.454588 
+L 715.861682 144.454588 
+Q 712.450093 144.454588 712.450093 146.75101 
+L 712.450093 222.532929 
+Q 712.450093 224.829351 715.861682 224.829351 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke: #2563eb; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 715.861682 326.637384 
+L 960.358879 326.637384 
+Q 963.770467 326.637384 963.770467 324.340962 
+L 963.770467 244.731673 
+Q 963.770467 242.435251 960.358879 242.435251 
+L 715.861682 242.435251 
+Q 712.450093 242.435251 712.450093 244.731673 
+L 712.450093 324.340962 
+Q 712.450093 326.637384 715.861682 326.637384 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke: #d97706; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 715.861682 431.507313 
+L 960.358879 431.507313 
+Q 963.770467 431.507313 963.770467 429.210891 
+L 963.770467 346.539706 
+Q 963.770467 344.243285 960.358879 344.243285 
+L 715.861682 344.243285 
+Q 712.450093 344.243285 712.450093 346.539706 
+L 712.450093 429.210891 
+Q 712.450093 431.507313 715.861682 431.507313 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke: #059669; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 715.861682 524.129659 
+L 960.358879 524.129659 
+Q 963.770467 524.129659 963.770467 521.833237 
+L 963.770467 451.409635 
+Q 963.770467 449.113213 960.358879 449.113213 
+L 715.861682 449.113213 
+Q 712.450093 449.113213 712.450093 451.409635 
+L 712.450093 521.833237 
+Q 712.450093 524.129659 715.861682 524.129659 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #fef2f2; stroke: #b45309; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 980.828411 136.034375 
+L 1210.542056 136.034375 
+Q 1213.953645 136.034375 1213.953645 133.737953 
+L 1213.953645 84.747621 
+Q 1213.953645 82.451199 1210.542056 82.451199 
+L 980.828411 82.451199 
+Q 977.416822 82.451199 977.416822 84.747621 
+L 977.416822 133.737953 
+Q 977.416822 136.034375 980.828411 136.034375 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #6d28d9"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 980.828411 224.829351 
+L 1210.542056 224.829351 
+Q 1213.953645 224.829351 1213.953645 222.532929 
+L 1213.953645 146.75101 
+Q 1213.953645 144.454588 1210.542056 144.454588 
+L 980.828411 144.454588 
+Q 977.416822 144.454588 977.416822 146.75101 
+L 977.416822 222.532929 
+Q 977.416822 224.829351 980.828411 224.829351 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #2563eb; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 980.828411 326.637384 
+L 1210.542056 326.637384 
+Q 1213.953645 326.637384 1213.953645 324.340962 
+L 1213.953645 244.731673 
+Q 1213.953645 242.435251 1210.542056 242.435251 
+L 980.828411 242.435251 
+Q 977.416822 242.435251 977.416822 244.731673 
+L 977.416822 324.340962 
+Q 977.416822 326.637384 980.828411 326.637384 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 980.828411 431.507313 
+L 1210.542056 431.507313 
+Q 1213.953645 431.507313 1213.953645 429.210891 
+L 1213.953645 346.539706 
+Q 1213.953645 344.243285 1210.542056 344.243285 
+L 980.828411 344.243285 
+Q 977.416822 344.243285 977.416822 346.539706 
+L 977.416822 429.210891 
+Q 977.416822 431.507313 980.828411 431.507313 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #ffffff; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #059669; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 980.828411 524.129659 
+L 1210.542056 524.129659 
+Q 1213.953645 524.129659 1213.953645 521.833237 
+L 1213.953645 451.409635 
+Q 1213.953645 449.113213 1210.542056 449.113213 
+L 980.828411 449.113213 
+Q 977.416822 449.113213 977.416822 451.409635 
+L 977.416822 521.833237 
+Q 977.416822 524.129659 980.828411 524.129659 
+z
+" clip-path="url(#pbecd5e8175)" style="fill: #f3e8ff; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #7c3aed; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 970.593645 529.487976 
+L 970.593645 83.216673 
+" clip-path="url(#pbecd5e8175)" style="fill: none; stroke-dasharray: 1.8,2.97; stroke-dashoffset: 0; stroke: #dc2626; stroke-width: 1.8"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(30.132336 182.625491)">水力尺度与技术条件</text>
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(30.132336 191.505032)">(WM Scale &amp; Tech)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(30.132336 282.524297)">宏观干河 / 流域组织</text>
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(30.132336 291.403838)">(Macro WG Layer)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(30.132336 385.863359)">微观圩区组织与筹资</text>
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(30.132336 394.7429)">(Micro Polder WG)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(30.132336 484.609497)">证据颗粒度与量化锚点</text>
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(30.132336 493.489038)">(Evidence &amp; Anchors)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(277.7109 100.926615)">第一阶段｜晚唐—吴越—北宋</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(294.226525 111.752787)">(c. 8th–11th c. CE)</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(286.35215 122.682709)">国家组织塘浦与大型圩田</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(301.55215 177.033313)">大型塘浦圩田网格</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(296.751212 187.159157)">纵浦横塘 + 口门堰闸</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(279.95215 197.285001)">潮汐重力排水与大规模人工清淤</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(277.10215 277.150238)">吴越设都水营田使与数千人撩浅军</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(284.153337 286.892076)">北宋《农田水利约束》(1069)</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(284.20215 296.862445)">干支河浦由政权专职官署统摄</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(281.35215 380.654498)">大圩维护依托常备工程兵与官募</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(288.35215 390.305611)">北宋后期已现围湖占水矛盾</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(302.304025 399.893287)">(1119围裹华亭泖)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(292.40215 479.497321)">较低颗粒度历史分析证据</text>
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(288.064853 488.64292)">松江志(p.29): 撩浅军数千人</text>
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(288.904712 498.481215)">[撤回86年4水1旱绩效推论]</text>
+   </g>
+   <g id="patch_26">
+    <path d="M 448.349311 185.024706 
+Q 453.739486 185.024706 457.564413 185.024706 
+" style="fill: none; stroke: #475569; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 453.564413 183.024706 
+L 457.564413 185.024706 
+L 453.564413 187.024706 
+" style="fill: none; stroke: #475569; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 448.349311 387.875299 
+Q 453.739486 387.875299 457.564413 387.875299 
+" style="fill: none; stroke: #475569; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 453.564413 385.875299 
+L 457.564413 387.875299 
+L 453.564413 389.875299 
+" style="fill: none; stroke: #475569; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(527.894077 100.91474)">第二阶段｜南宋—明清—民国</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(545.035952 111.752787)">(c. 12th c. – 1949)</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(528.535327 122.686459)">细分小圩与官督民办分层共治</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(558.935327 177.054688)">双尺度分化：</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(530.135327 187.173219)">干河维持跨县尺度；微圩因人工</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(526.485827 197.167438)">戽救技术主动细分(1626分大为小)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(541.485327 272.315928)">国家从未退出干河治理：</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(523.928358 282.091047)">元1293动工13万人；明夏原吉/周忱</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(531.138741 291.953252)">蟠龙塘宋至民国官督疏浚17+次</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(555.685327 301.755551)">清雍正三县会浚</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(521.538999 375.682105)">官督绅领 + 基层职役(塘长/圩长/乡董)</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(528.035327 385.495641)">确立“照田派夫”与“业食佃力”</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(540.777515 395.052144)">(1626、1858青浦志实证)</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(521.830483 404.85857)">民国局部征工/工赈；1954前圩小堤薄</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(542.585327 474.718869)">较低颗粒度历史分析证据</text>
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(516.250507 484.253132)">青浦1932修土6.04万m³; 1947修142.3km</text>
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(533.662226 493.810037)">建国初青浦存2,195只分散圩头</text>
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(539.08789 503.256433)">[1954冲击非分权单因归咎]</text>
+   </g>
+   <g id="patch_28">
+    <path d="M 701.944077 185.024706 
+Q 707.334252 185.024706 711.159179 185.024706 
+" style="fill: none; stroke: #475569; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 707.159179 183.024706 
+L 711.159179 185.024706 
+L 707.159179 187.024706 
+" style="fill: none; stroke: #475569; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 701.944077 387.875299 
+Q 707.334252 387.875299 711.159179 387.875299 
+" style="fill: none; stroke: #475569; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 707.159179 385.875299 
+L 711.159179 387.875299 
+L 707.159179 389.875299 
+" style="fill: none; stroke: #475569; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(774.240905 100.934115)">第三阶段｜1950s–2000【主实证】</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(798.11028 112.051537)">联圩并圩、机电排灌与</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(810.11028 122.678334)">多层级混合治理</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(798.51028 171.991766)">机电排灌逆转尺度约束：</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(791.31028 182.09961)">分散小圩联并成跨村大型联圩</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(786.172405 192.236141)">但呈“排涝联圩/灌溉单站”分化</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(801.821718 202.347923)">与行政—水力边界错位</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(793.993765 272.295405)">国家/县级规划与大控制工程</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(793.511187 281.981774)">(如青松大控制7.1km青昆堤)</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(795.51028 291.94937)">乡镇水务专管机构平行演进</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(789.915148 301.667356)">(胜浦/周市1960–99, 31–32人)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(778.283796 375.674996)">多源建设筹资闭环(胜西76四源35.66万</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(777.290671 385.367125)">vs 江平00三级744.6万)；产权跨案分化</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(788.990515 395.069644)">(周市14国/1集 vs 胜西1国/4集)</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(774.332624 404.855289)">江平设6村管委会；桑田60s反例效果甚微</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(773.314429 474.595423)">高分辨率一手档案核心实证(SP-08B/09B)</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(759.330069 484.135617)">青浦1954淹25.3万亩→1985建成136圩(37.4万亩)</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(784.065491 493.805724)">周市1956 127→9联圩; 189条观测</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(797.471437 503.25266)">[日常调度日志缺失停止线]</text>
+   </g>
+   <g id="text_20">
+    <g id="patch_30">
+     <path d="M 950.193645 315.913411 
+L 990.993645 315.913411 
+Q 991.945645 315.913411 991.945645 314.961411 
+L 991.945645 300.039661 
+Q 991.945645 299.087661 990.993645 299.087661 
+L 950.193645 299.087661 
+Q 949.241645 299.087661 949.241645 300.039661 
+L 949.241645 314.961411 
+Q 949.241645 315.913411 950.193645 315.913411 
+z
+" style="fill: #ffffff; stroke: #dc2626; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(953.593645 305.742165)">非连续边界</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(950.193645 313.223227)">独立机制对照</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(1029.683359 100.94224)">第四阶段｜2000s–至今【独立对照】</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(1059.685234 112.012162)">城市化多目标耦合与</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(1063.685234 122.682084)">实现状态分层治理</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1066.885234 171.981079)">多目标耦合任务：</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1047.548734 182.120985)">防洪除涝 + 水利片统一调度 +</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1044.084296 192.246829)">非排涝期活水畅流 + 城市水环境</text>
+    <text style="font-size: 7.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1048.213609 202.219673)">(上海304圩仅137与规划同界)</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1036.092937 272.151741)">河长制(2007试点/2016全国)河道问责</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1043.209577 281.999524)">与市级专项导则(M05: 宜/应分档)</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1049.360507 291.809034)">及2023–2035规划(M04)并行</text>
+    <text style="font-size: 7.1px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1041.854476 301.667356)">吴江2025台风复盘多方座谈(M10)</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1046.685234 375.77234)">分层机制按实现状态严格区分：</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1040.674531 385.075094)">镇村预案(C1_2022书记首长指挥制)</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1050.319765 395.069644)">市场化购买服务合同(园区B标</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1045.549374 404.754664)">2027–28年1381.87万打包33处)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1045.080202 474.602431)">独立当代机制对照(禁拼历史同界)</text>
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1039.376382 484.142625)">上海137/304(45.1%)边界一致(M05)</text>
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1051.679406 493.825669)">独立实测水文/水质绩效=0条</text>
+    <text style="font-size: 6.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(1062.330202 503.25266)">[执行与履约效果待核]</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #475569" x="18.760374" y="562.403355" transform="rotate(-0 18.760374 562.403355)">数据与史源基础：outputs/sp10a/historical_wm_wg_profiles.csv（含前史共5阶段画像）与 historical_quantitative_records.csv（14条保留原单位之历史定量锚点，前史公元前5世纪–公元7世纪零星垦殖与3世纪东吴军屯已与第1期分离）。</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.9px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #475569" x="18.760374" y="582.305678" transform="rotate(-0 18.760374 582.305678)">核心方法论边界：不预设“集权→分权→集权”单向优劣演进；一、二期定位为较低颗粒度历史分析证据，第三期(1950s–2000)为主实证高分辨率锚点，第四期以虚线框标示独立当代对照（严禁拼接跨期圩区同界，不作跨朝代净绩效排名）。</text>
+   </g>
+  </g>
+  <g id="text_28">
+   <text style="font-weight: 700; font-size: 13.8px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f172a" x="619.2" y="30.159375" transform="rotate(-0 619.2 30.159375)">太湖流域圩区长时段 WM–WG 协同演变框架（非单一集权/分权线性演进 · SP-10A 重构版）</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbecd5e8175">
+   <rect x="10.8" y="74.030986" width="1216.8" height="528.177014"/>
+  </clipPath>
+ </defs>
+</svg>
