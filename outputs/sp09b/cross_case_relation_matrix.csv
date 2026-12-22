@@ -1,0 +1,8 @@
+﻿case_id,case_role,wm_facts_count,wg_facts_count,unique_relations_count,paired_wm_wg_edges_count,rel_explicit,rel_bounded_scope,rel_candidate,unpaired_wm_count,unpaired_wg_count,negative_tests_count,real_reported_action,real_prescribed,real_contracted,real_not_applicable,real_unknown,relation_ids,coverage_note
+kunshan_zhoushi,historical_core,6,11,5,8,2,2,1,1,4,3,0,2,0,2,1,"[""REL_08B_005"", ""REL_D_007"", ""REL_D_008"", ""REL_D_013"", ""REL_D_017""]",严格为证据覆盖与实现层级分布统计，严禁解读为适配高低或绩效评分。
+qingpu_jiangping_modern,historical_core_and_modern_contrast,12,9,8,8,5,1,2,5,1,3,5,3,0,0,0,"[""REL_08B_001"", ""REL_08B_002"", ""REL_08B_003"", ""REL_D_009"", ""REL_D_010"", ""REL_D_014"", ""REL_D_015"", ""REL_D_018""]",严格为证据覆盖与实现层级分布统计，严禁解读为适配高低或绩效评分。
+shengpu_shengxi,historical_core,8,9,4,9,2,2,0,5,0,1,1,2,0,1,0,"[""REL_08B_004"", ""REL_D_005"", ""REL_D_006"", ""REL_D_012""]",严格为证据覆盖与实现层级分布统计，严禁解读为适配高低或绩效评分。
+sip_modern_substitute,contemporary_contrast,2,2,1,2,1,0,0,1,0,0,0,0,1,0,0,"[""REL_D_011""]",严格为证据覆盖与实现层级分布统计，严禁解读为适配高低或绩效评分。
+wujiang_yunxi_modern,contemporary_contrast,1,1,1,1,1,0,0,0,0,1,1,0,0,0,0,"[""REL_08B_006""]",严格为证据覆盖与实现层级分布统计，严禁解读为适配高低或绩效评分。
+xibei_longtanbang_modern,contemporary_contrast,2,2,2,5,1,0,1,0,0,0,0,1,0,0,1,"[""REL_D_016"", ""REL_D_019""]",严格为证据覆盖与实现层级分布统计，严禁解读为适配高低或绩效评分。
+xietang_sangtian,historical_auxiliary_counterexample,5,4,4,4,4,0,0,1,0,2,3,0,0,1,0,"[""REL_D_001"", ""REL_D_002"", ""REL_D_003"", ""REL_D_004""]",严格为证据覆盖与实现层级分布统计，严禁解读为适配高低或绩效评分。

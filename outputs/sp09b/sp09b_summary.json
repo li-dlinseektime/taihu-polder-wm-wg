@@ -1,0 +1,58 @@
+{
+  "wm_facts_total": 36,
+  "wg_facts_total": 38,
+  "relations_total": 25,
+  "paired_table_rows_total": 55,
+  "paired_alignment_counts": {
+    "wg_only_unpaired": 5,
+    "wm_only_unpaired": 13,
+    "paired_bounded_scope": 5,
+    "paired_candidate": 8,
+    "paired_explicit": 24
+  },
+  "wm_coverage_complete": true,
+  "wg_coverage_complete": true,
+  "fit_synthesis_rows_total": 15,
+  "fit_synthesis_by_layer": {
+    "evidenced_structural_correspondence_or_conflict": 5,
+    "observed_institutional_configuration": 4,
+    "indeterminate_relation": 4,
+    "observed_outcome_or_performance": 1,
+    "operational_alignment_in_practice": 1
+  },
+  "fit_synthesis_by_dimension": {
+    "task_scale": 3,
+    "organizational_scope": 3,
+    "resource_configuration": 3,
+    "operational_responsibility": 2,
+    "multi_objective_coordination": 4
+  },
+  "outcome_inventory_rows_total": 14,
+  "outcome_inventory_by_category": {
+    "design_standard_or_reported_capacity": 5,
+    "historical_reported_outcome": 6,
+    "missing_outcome_evidence": 3
+  },
+  "measured_independent_performance_count": 0,
+  "claim_audit_rows_total": 16,
+  "claim_audit_by_verdict": {
+    "pass_with_minor_precision_upgrade": 3,
+    "requires_scope_hedge": 3,
+    "pass_as_written": 4,
+    "overreach_cross_case_as_temporal_shift": 2,
+    "overreach_ownership_or_rule_scope": 1,
+    "requires_competing_explanation": 1,
+    "overreach_evidence_support_as_fit_or_effect": 2
+  },
+  "claim_audit_by_type": {
+    "factual_description": 5,
+    "mechanism_explanation": 6,
+    "performance_judgement": 3,
+    "normative_recommendation": 2
+  },
+  "epistemic_invariants": {
+    "composite_fit_score": false,
+    "supported_equals_high_fit": false,
+    "indeterminate_equals_low_fit": false
+  }
+}
