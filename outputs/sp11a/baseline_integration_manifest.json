@@ -1,0 +1,58 @@
+{
+  "target_branch": "sp-11a-manuscript-integration",
+  "integration_method": "controlled_no_ff_merges_from_sp09b_common_baseline",
+  "source_baselines": {
+    "SP-09B": {
+      "branch": "sp-09b-fit-synthesis",
+      "sha": "394400738185707ce1d44338c33339148bb1033d"
+    },
+    "SP-10A": {
+      "branch": "sp-10a-historical-evidence",
+      "sha": "2223c70d3751c7a6ee443f934c5f1ad312d00cd8"
+    },
+    "SP-10B": {
+      "branch": "sp-10b-system-outcome",
+      "sha": "13e5d5ee06f9720405f8229e40f32708800e4980"
+    },
+    "SP-10C": {
+      "branch": "sp-10c-literature-iwrm",
+      "sha": "a17012be685c3f24bed2f20ed18f94c92fc1158c"
+    }
+  },
+  "merge_commits_recorded": [
+    {
+      "merge_commit_sha": "c498060b912f49aa19b09bad4380df88cb929604",
+      "subject": "merge(sp-11a): integrate sp-10c-literature-iwrm (a17012be)"
+    },
+    {
+      "merge_commit_sha": "3814df04a827cd99a7075112779c61af02dfae7f",
+      "subject": "merge(sp-11a): integrate sp-10b-system-outcome (13e5d5ee)"
+    },
+    {
+      "merge_commit_sha": "4c65263994dec0ec4420f860d25b980371defa21",
+      "subject": "merge(sp-11a): integrate sp-10a-historical-evidence (2223c70d)"
+    }
+  ],
+  "merge_conflicts_count": 0,
+  "conflict_resolution_note": "Zero merge conflicts across SP-10A, SP-10B, and SP-10C; non-overlapping folder namespaces preserved all prior outputs intact.",
+  "main_or_prior_branches_modified": false,
+  "frozen_and_prior_output_tree_hashes": {
+    "data/sp07d_pilot": "a37fb1da7cd64b3d6f3b19c8b5a121eb9f213c22d8d1f8f76467cddeef978169",
+    "data/sp07d_v02": "0003f3bf3c56a376f9a6d1c634b1b54b4113c3d1213026ce365defe12d5cf294",
+    "data/sp08b_core": "52ae86c83bb5a01d2341e9da8041da0486fe0a37e27fd65d0d2f98ac30145825",
+    "data/sp09a_revision": "2524220a510b94adada5b03d4eab7aea5250ecd67cf89932c428ca50c6137245",
+    "outputs/sp09b": "9d5cba1c0eea88afc48e0247375d10322e8bf6039afe3547939ca939584ada08",
+    "outputs/sp10a": "d0a286d3c20fe066859595becaadd022e3225f242d028c63778af2815965878f",
+    "outputs/sp10b": "b8ba626e6ca653732e1b3638aa55af9735bf45e030f7a704eda5c5ee2b5c43ad",
+    "outputs/sp10c": "921ffdb00376f370ab940cadeb4f965202351b101901d307b99bc58b2fca2f26"
+  },
+  "baseline_tests_verified_post_merge": 57,
+  "reproducibility_scripts_intact": [
+    "scripts/sp09a/run_sp09a.py",
+    "scripts/sp09b/run_sp09b.py",
+    "scripts/sp10a/run_sp10a.py",
+    "scripts/sp10b/run_sp10b.py",
+    "scripts/sp10c/run_sp10c.py",
+    "scripts/sp11a/build_sp11a_artifacts.py"
+  ]
+}

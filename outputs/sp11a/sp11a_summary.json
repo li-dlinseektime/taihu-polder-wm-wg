@@ -1,0 +1,24 @@
+{
+  "manuscript_total_words_incl_refs": 13366,
+  "manuscript_body_words_excl_refs": 11703,
+  "references_in_manuscript_count": 61,
+  "bibtex_entries_count": 61,
+  "verify_tags_in_manuscript_count": 9,
+  "correction_register_count": 13,
+  "author_queue_counts": {
+    "P0_mandatory_before_submission": 3,
+    "P1_recommended_for_precision": 4,
+    "P2_optional_offline_enhancement": 1,
+    "RESOLVED_in_SP11A": 1
+  },
+  "claim_map_rows": 12,
+  "revision_changelog_rows": 7,
+  "figure_table_plan_counts": {
+    "main_figure": 5,
+    "main_table": 4,
+    "supplementary_table": 2
+  },
+  "merge_conflicts_count": 0,
+  "independent_monitoring_count": 0,
+  "causal_net_effect_count": 0
+}
