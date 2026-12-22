@@ -1,0 +1,138 @@
+{
+  "source_manuscript": "docs/MANUSCRIPT_v2_EN.md",
+  "source_sha256": "715eed537b3ce05442d3c06bf7d960f9ab93aaf751dd433d005ffbd266dc8a3d",
+  "total_parsed_blocks": 210,
+  "translatable_blocks_en": 139,
+  "translated_blocks_zh": 139,
+  "block_parity_ok": true,
+  "counts_by_kind": {
+    "heading": 28,
+    "paragraph": 63,
+    "list_item": 44,
+    "table": 4
+  },
+  "hr_blocks": 9,
+  "reference_heading_block_id": 149,
+  "references_count": 61,
+  "table_checks": [
+    {
+      "table": "Table 1",
+      "block_id": 67,
+      "en_cols": 5,
+      "zh_cols": 5,
+      "en_data_rows": 7,
+      "zh_data_rows": 7,
+      "parity_ok": true
+    },
+    {
+      "table": "Table 2",
+      "block_id": 72,
+      "en_cols": 5,
+      "zh_cols": 5,
+      "en_data_rows": 5,
+      "zh_data_rows": 5,
+      "parity_ok": true
+    },
+    {
+      "table": "Table 3",
+      "block_id": 99,
+      "en_cols": 4,
+      "zh_cols": 4,
+      "en_data_rows": 4,
+      "zh_data_rows": 4,
+      "parity_ok": true
+    },
+    {
+      "table": "Table 4",
+      "block_id": 125,
+      "en_cols": 4,
+      "zh_cols": 4,
+      "en_data_rows": 5,
+      "zh_data_rows": 5,
+      "parity_ok": true
+    }
+  ],
+  "figure_checks": [
+    {
+      "id": "fig1",
+      "label_en": "Fig. 1",
+      "label_zh": "图 1",
+      "anchor_after_block": 30,
+      "png_path": "outputs/sp11c/figures/fig1_study_area.png",
+      "png_bytes": 789043,
+      "exists": true
+    },
+    {
+      "id": "fig2",
+      "label_en": "Fig. 2",
+      "label_zh": "图 2",
+      "anchor_after_block": 51,
+      "png_path": "outputs/sp11c/figures/fig2_historical_evolution.png",
+      "png_bytes": 724212,
+      "exists": true
+    },
+    {
+      "id": "fig3",
+      "label_en": "Fig. 3",
+      "label_zh": "图 3",
+      "anchor_after_block": 68,
+      "png_path": "outputs/sp11c/figures/fig3_regional_transformation.png",
+      "png_bytes": 526429,
+      "exists": true
+    },
+    {
+      "id": "fig4",
+      "label_en": "Fig. 4",
+      "label_zh": "图 4",
+      "anchor_after_block": 80,
+      "png_path": "outputs/sp11c/figures/fig4_jiangping_event.png",
+      "png_bytes": 785614,
+      "exists": true
+    },
+    {
+      "id": "fig5",
+      "label_en": "Fig. 5",
+      "label_zh": "图 5",
+      "anchor_after_block": 95,
+      "png_path": "outputs/sp11c/figures/fig5_cross_case_profiles.png",
+      "png_bytes": 649458,
+      "exists": true
+    },
+    {
+      "id": "fig6",
+      "label_en": "Fig. 6",
+      "label_zh": "图 6",
+      "anchor_after_block": 100,
+      "png_path": "outputs/sp11c/figures/fig6_historical_wm_wg_synthesis.png",
+      "png_bytes": 875844,
+      "exists": true
+    },
+    {
+      "id": "fig7",
+      "label_en": "Fig. 7",
+      "label_zh": "图 7",
+      "anchor_after_block": 107,
+      "png_path": "outputs/sp11c/figures/fig7_contemporary_mechanisms.png",
+      "png_bytes": 746910,
+      "exists": true
+    },
+    {
+      "id": "figs1",
+      "label_en": "Supplementary Fig. S1",
+      "label_zh": "补充图 S1",
+      "anchor_after_block": 147,
+      "png_path": "outputs/sp11c/figures/figs1_external_hydrodynamic_model.png",
+      "png_bytes": 198564,
+      "exists": true
+    }
+  ],
+  "total_embedded_png_bytes": 5296074,
+  "reading_aid_sections": 7,
+  "body_verify_tags_en": 4,
+  "body_verify_tags_zh": 4,
+  "year_diffs": [],
+  "pct_diffs": [],
+  "decimal_diffs": [],
+  "bilingual_md_bytes": 210651,
+  "reading_edition_html_bytes": 7330486
+}
