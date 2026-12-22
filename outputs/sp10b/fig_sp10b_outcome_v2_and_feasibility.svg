@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1238.4pt" height="460.8pt" viewBox="0 0 1238.4 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-22T15:40:21.794079</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 1238.4 460.8 
+L 1238.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 108.454545 409.750309 
+L 543.099822 409.750309 
+L 543.099822 86.364838 
+L 108.454545 86.364838 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 108.454545 130.674358 
+L 355.412089 130.674358 
+L 355.412089 101.064177 
+L 108.454545 101.064177 
+z
+" clip-path="url(#p6b15970c5a)" style="fill: #7c3aed; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 108.454545 183.54968 
+L 355.412089 183.54968 
+L 355.412089 153.9395 
+L 108.454545 153.9395 
+z
+" clip-path="url(#p6b15970c5a)" style="fill: #0284c7; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 108.454545 236.425002 
+L 404.803597 236.425002 
+L 404.803597 206.814822 
+L 108.454545 206.814822 
+z
+" clip-path="url(#p6b15970c5a)" style="fill: #d97706; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 108.454545 289.300325 
+L 108.454545 289.300325 
+L 108.454545 259.690144 
+L 108.454545 259.690144 
+z
+" clip-path="url(#p6b15970c5a)" style="fill: #dc2626; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 108.454545 342.175647 
+L 108.454545 342.175647 
+L 108.454545 312.565466 
+L 108.454545 312.565466 
+z
+" clip-path="url(#p6b15970c5a)" style="fill: #991b1b; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 108.454545 395.050969 
+L 306.02058 395.050969 
+L 306.02058 365.440789 
+L 108.454545 365.440789 
+z
+" clip-path="url(#p6b15970c5a)" style="fill: #475569; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 108.454545 409.750309 
+L 108.454545 86.364838 
+" clip-path="url(#p6b15970c5a)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #b0b0b0; stroke-opacity: 0.5; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="ma64f0dd995" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma64f0dd995" x="108.454545" y="409.750309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="108.454545" y="424.870426" transform="rotate(-0 108.454545 424.870426)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 157.846054 409.750309 
+L 157.846054 86.364838 
+" clip-path="url(#p6b15970c5a)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #b0b0b0; stroke-opacity: 0.5; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#ma64f0dd995" x="157.846054" y="409.750309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="157.846054" y="424.870426" transform="rotate(-0 157.846054 424.870426)">1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 207.237563 409.750309 
+L 207.237563 86.364838 
+" clip-path="url(#p6b15970c5a)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #b0b0b0; stroke-opacity: 0.5; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#ma64f0dd995" x="207.237563" y="409.750309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="207.237563" y="424.870426" transform="rotate(-0 207.237563 424.870426)">2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 256.629071 409.750309 
+L 256.629071 86.364838 
+" clip-path="url(#p6b15970c5a)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #b0b0b0; stroke-opacity: 0.5; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#ma64f0dd995" x="256.629071" y="409.750309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="256.629071" y="424.870426" transform="rotate(-0 256.629071 424.870426)">3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 306.02058 409.750309 
+L 306.02058 86.364838 
+" clip-path="url(#p6b15970c5a)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #b0b0b0; stroke-opacity: 0.5; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#ma64f0dd995" x="306.02058" y="409.750309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="306.02058" y="424.870426" transform="rotate(-0 306.02058 424.870426)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 355.412089 409.750309 
+L 355.412089 86.364838 
+" clip-path="url(#p6b15970c5a)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #b0b0b0; stroke-opacity: 0.5; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#ma64f0dd995" x="355.412089" y="409.750309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="355.412089" y="424.870426" transform="rotate(-0 355.412089 424.870426)">5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 404.803597 409.750309 
+L 404.803597 86.364838 
+" clip-path="url(#p6b15970c5a)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #b0b0b0; stroke-opacity: 0.5; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#ma64f0dd995" x="404.803597" y="409.750309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="404.803597" y="424.870426" transform="rotate(-0 404.803597 424.870426)">6</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 454.195106 409.750309 
+L 454.195106 86.364838 
+" clip-path="url(#p6b15970c5a)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #b0b0b0; stroke-opacity: 0.5; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#ma64f0dd995" x="454.195106" y="409.750309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="454.195106" y="424.870426" transform="rotate(-0 454.195106 424.870426)">7</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 503.586615 409.750309 
+L 503.586615 86.364838 
+" clip-path="url(#p6b15970c5a)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #b0b0b0; stroke-opacity: 0.5; stroke-width: 0.8"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#ma64f0dd995" x="503.586615" y="409.750309" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="503.586615" y="424.870426" transform="rotate(-0 503.586615 424.870426)">8</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 8.6px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="325.777184" y="438.664887" transform="rotate(-0 325.777184 438.664887)">Outcome Evidence Inventory v2 审计条目数（总计 20 项）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_19">
+      <defs>
+       <path id="m5f1384a728" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5f1384a728" x="108.454545" y="115.869268" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(12.358983 114.853276)">1. 工程能力 / 设计标准 /</text>
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(44.054545 123.818183)">规划与预算目标</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m5f1384a728" x="108.454545" y="168.74459" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(18.44492 167.720911)">2. 制度与工程执行记录</text>
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(10.515264 176.693505)">(含SP-10B新补县镇实录)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m5f1384a728" x="108.454545" y="221.619912" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(20.715295 220.555874)">3. 历史志书报告结果 /</text>
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(22.17592 229.577155)">名义成本台账(非因果)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m5f1384a728" x="108.454545" y="274.495234" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(39.541983 273.471556)">4. 独立水文/水质</text>
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(52.254545 282.451837)">监测实测数据</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m5f1384a728" x="108.454545" y="327.370557" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(26.64492 326.326378)">5. 可识别因果净效应</text>
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(39.770045 335.323315)">(防洪/减污/增产)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m5f1384a728" x="108.454545" y="380.245879" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(26.64492 379.194013)">6. 明确缺失的结果性</text>
+      <text style="font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(60.454545 388.19095)">证据停止线</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 108.454545 409.750309 
+L 108.454545 86.364838 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 108.454545 409.750309 
+L 543.099822 409.750309 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #7c3aed" x="363.31473" y="118.243291" transform="rotate(-0 363.31473 118.243291)">5 项</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0284c7" x="363.31473" y="171.118613" transform="rotate(-0 363.31473 171.118613)">5 项</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #d97706" x="412.706239" y="223.993936" transform="rotate(-0 412.706239 223.993936)">6 项</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #dc2626" x="116.357187" y="276.964966" transform="rotate(-0 116.357187 276.964966)">0 (实证库为 0!)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #991b1b" x="116.357187" y="329.840288" transform="rotate(-0 116.357187 329.840288)">0 (实证库为 0!)</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #475569" x="313.923222" y="382.619902" transform="rotate(-0 313.923222 382.619902)">4 项</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10.3px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="325.777184" y="76.364838" transform="rotate(-0 325.777184 76.364838)">A. 结果性证据盘点 v2（严分能力、执行、报告、监测与因果）</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_11">
+    <path d="M 557.268323 194.382253 
+L 1220.862998 194.382253 
+Q 1222.884099 194.382253 1222.884099 192.38193 
+L 1222.884099 135.039352 
+Q 1222.884099 133.03903 1220.862998 133.03903 
+L 557.268323 133.03903 
+Q 555.247222 133.03903 555.247222 135.039352 
+L 555.247222 192.38193 
+Q 555.247222 194.382253 557.268323 194.382253 
+z
+" clip-path="url(#pcb683257d9)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 566.026425 183.713866 
+L 681.902856 183.713866 
+Q 683.250256 183.713866 683.250256 182.380318 
+L 683.250256 145.040965 
+Q 683.250256 143.707416 681.902856 143.707416 
+L 566.026425 143.707416 
+Q 564.679025 143.707416 564.679025 145.040965 
+L 564.679025 182.380318 
+Q 564.679025 183.713866 566.026425 183.713866 
+z
+" clip-path="url(#pcb683257d9)" style="fill: #dcfce7; stroke: #15803d; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 557.268323 261.059669 
+L 1220.862998 261.059669 
+Q 1222.884099 261.059669 1222.884099 259.059347 
+L 1222.884099 201.716769 
+Q 1222.884099 199.716446 1220.862998 199.716446 
+L 557.268323 199.716446 
+Q 555.247222 199.716446 555.247222 201.716769 
+L 555.247222 259.059347 
+Q 555.247222 261.059669 557.268323 261.059669 
+z
+" clip-path="url(#pcb683257d9)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 566.026425 250.391283 
+L 681.902856 250.391283 
+Q 683.250256 250.391283 683.250256 249.057734 
+L 683.250256 211.718381 
+Q 683.250256 210.384833 681.902856 210.384833 
+L 566.026425 210.384833 
+Q 564.679025 210.384833 564.679025 211.718381 
+L 564.679025 249.057734 
+Q 564.679025 250.391283 566.026425 250.391283 
+z
+" clip-path="url(#pcb683257d9)" style="fill: #fef3c7; stroke: #b45309; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 557.268323 327.737086 
+L 1220.862998 327.737086 
+Q 1222.884099 327.737086 1222.884099 325.736764 
+L 1222.884099 268.394185 
+Q 1222.884099 266.393863 1220.862998 266.393863 
+L 557.268323 266.393863 
+Q 555.247222 266.393863 555.247222 268.394185 
+L 555.247222 325.736764 
+Q 555.247222 327.737086 557.268323 327.737086 
+z
+" clip-path="url(#pcb683257d9)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 566.026425 317.068699 
+L 681.902856 317.068699 
+Q 683.250256 317.068699 683.250256 315.735151 
+L 683.250256 278.395798 
+Q 683.250256 277.062249 681.902856 277.062249 
+L 566.026425 277.062249 
+Q 564.679025 277.062249 564.679025 278.395798 
+L 564.679025 315.735151 
+Q 564.679025 317.068699 566.026425 317.068699 
+z
+" clip-path="url(#pcb683257d9)" style="fill: #fef3c7; stroke: #b45309; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 557.268323 394.414503 
+L 1220.862998 394.414503 
+Q 1222.884099 394.414503 1222.884099 392.41418 
+L 1222.884099 335.071602 
+Q 1222.884099 333.071279 1220.862998 333.071279 
+L 557.268323 333.071279 
+Q 555.247222 333.071279 555.247222 335.071602 
+L 555.247222 392.41418 
+Q 555.247222 394.414503 557.268323 394.414503 
+z
+" clip-path="url(#pcb683257d9)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 566.026425 383.746116 
+L 681.902856 383.746116 
+Q 683.250256 383.746116 683.250256 382.412568 
+L 683.250256 345.073214 
+Q 683.250256 343.739666 681.902856 343.739666 
+L 566.026425 343.739666 
+Q 564.679025 343.739666 564.679025 345.073214 
+L 564.679025 382.412568 
+Q 564.679025 383.746116 566.026425 383.746116 
+z
+" clip-path="url(#pcb683257d9)" style="fill: #fee2e2; stroke: #b91c1c; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="553.899822" y="106.368063" transform="rotate(-0 553.899822 106.368063)">B. SP-10B 补证可行性裁决矩阵（GO / LIMITED GO / STOP）</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #15803d" transform="translate(607.660093 161.580563)">VERD_A</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #15803d" transform="translate(617.471906 170.421188)">GO</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="696.72426" y="149.493775" transform="rotate(-0 696.72426 149.493775)">Track A: 区域系统尺度工程量化证据</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 165.946541)">已直接获取青浦3截面(2,195→136→145)、松江(135)、周市(127→9 / 50站)、</text>
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 176.160262)">上海11片(现状302→规划270；137/304边界一致)与流域锚点(4,944圩)；</text>
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 186.43572)">零追加检索成本，仅需分辖域呈现，严禁跨区拼接趋势线。</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(605.41214 228.25798)">VERD_B1</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(598.888015 237.098605)">LIMITED GO</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="696.72426" y="216.175786" transform="rotate(-0 696.72426 216.175786)">Track B1: 江平2000年后运行结果与《青浦水务志（2001—2020）》</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 232.623957)">《青浦水务志(2001–2020)》2025-12线下发行无公开电子版；线上检索STOP。</text>
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 242.92094)">已从H00-02补得全县2000年“汛期有人、非汛期失管被盗”县级运行缺口实录；</text>
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 253.117102)">仅限作者后续线下借阅纸本定向核查江平2000年后运行记录。</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(605.41214 294.935396)">VERD_B2</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(598.888015 303.776021)">LIMITED GO</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="696.72426" y="282.873546" transform="rotate(-0 696.72426 282.873546)">Track B2: 胜西与周市实际运行、年度考核与灾情结果补证</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 299.023269)">已从H00-03(p.187)与V02补得周市/胜浦1991、1995、1999全镇开泵响应</text>
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 309.497536)">与1999周市重灾(破堤淹2村、淹近万亩、损&gt;500万)实录；</text>
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 319.804714)">单站集体合同与“五定奖赔”考核原件线上无公开，线上补证STOP。</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #b91c1c" transform="translate(605.41214 361.612813)">VERD_B3</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #b91c1c" transform="translate(613.051593 370.453438)">STOP</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="696.72426" y="349.530619" transform="rotate(-0 696.72426 349.530619)">Track B3: 当代选定圩区规则执行、工程运行与水环境监测结果</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 366.09717)">仅获X04园区31座泵闸维修与远控完成60%施工进度；</text>
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 376.164191)">M00-02秀洲1.111亿元属2024纯预算目标(严格隔离)；</text>
+    <text style="font-size: 7.25px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #334155" transform="translate(696.72426 386.450412)">运西/锡北/上海均缺公开运行与水质监测实测数据，果断裁决STOP。</text>
+   </g>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 700; font-size: 13.2px; font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f172a" x="619.2" y="20.29575" transform="rotate(-0 619.2 20.29575)">SP-10B 个案运行与结果证据盘点 v2 及分线可行性裁决</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6b15970c5a">
+   <rect x="108.454545" y="86.364838" width="434.645276" height="323.385471"/>
+  </clipPath>
+  <clipPath id="pcb683257d9">
+   <rect x="553.899822" y="86.364838" width="673.700178" height="323.385471"/>
+  </clipPath>
+ </defs>
+</svg>
