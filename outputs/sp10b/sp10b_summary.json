@@ -1,0 +1,81 @@
+{
+  "system_scale_inventory_count": 13,
+  "qingpu_2000_towns_count": 21,
+  "qingpu_2000_check": {
+    "printed": {
+      "polder_count": 145,
+      "arable_area_ha": 23754.52,
+      "lock_gates_count": 207,
+      "single_sluices_count": 273,
+      "dike_length_km": 850.4,
+      "revetment_length_km": 320.8,
+      "drainage_stations_count": 284,
+      "pump_units_count": 382,
+      "total_discharge_m3s": 422.55
+    },
+    "computed": {
+      "polder_count": 145,
+      "arable_area_ha": 23754.52,
+      "lock_gates_count": 207,
+      "single_sluices_count": 273,
+      "dike_length_km": 912.0,
+      "revetment_length_km": 320.8,
+      "drainage_stations_count": 284,
+      "pump_units_count": 382,
+      "total_discharge_m3s": 422.55
+    },
+    "discrepancies": {
+      "dike_length_km": {
+        "printed": 850.4,
+        "sum_of_21_rows": 912.0
+      }
+    }
+  },
+  "shanghai_zones_count": 11,
+  "shanghai_check": {
+    "printed": {
+      "existing_polder_count": 302,
+      "existing_area_km2": 1431.4,
+      "existing_water_area_km2": 71.7,
+      "existing_water_ratio_pct": 5.0,
+      "existing_pump_discharge_m3s": 2983.4,
+      "planned_polder_count": 270,
+      "planned_area_km2": 1420.8,
+      "planned_water_area_km2": 82.8,
+      "planned_water_ratio_pct": 5.8,
+      "planned_pump_discharge_m3s": 2923.6
+    },
+    "computed": {
+      "existing_polder_count": 302,
+      "existing_area_km2": 1431.4,
+      "existing_water_area_km2": 71.7,
+      "existing_pump_discharge_m3s": 2983.5,
+      "planned_polder_count": 270,
+      "planned_area_km2": 1420.8,
+      "planned_water_area_km2": 82.8,
+      "planned_pump_discharge_m3s": 2923.6
+    }
+  },
+  "shanghai_water_area_pct_change": 15.48,
+  "shanghai_pump_discharge_pct_change": -2.0,
+  "qingpu_2000_2004_program_shares_pct": {
+    "municipal": 49.93,
+    "district": 30.0,
+    "town": 20.07
+  },
+  "outcome_v2_total": 20,
+  "outcome_v2_by_category": {
+    "engineering_capacity_or_target": 5,
+    "institutional_execution_record": 5,
+    "historical_reported_outcome": 6,
+    "missing_outcome_evidence": 4
+  },
+  "monitoring_or_measured_count": 0,
+  "causal_effect_count": 0,
+  "verdicts": {
+    "VERD_A": "GO",
+    "VERD_B1": "LIMITED GO",
+    "VERD_B2": "LIMITED GO",
+    "VERD_B3": "STOP"
+  }
+}
