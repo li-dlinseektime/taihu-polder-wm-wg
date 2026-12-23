@@ -38,10 +38,10 @@
 
 ---
 
-## 3. Author Verification Progress Tracker (Part D — Updated After Author Round-2 Sign-Off)
+## 3. Author Verification Progress Tracker (Part D — 7/7 Complete Closure)
 
-- **Live Author Sign-Off Status:** **`6 / 7` complete (`VPK_01`–`VPK_06`: 100% of scanned gazetteer pages and archived Baihe 2026 PDF verified by author with 0 numeric discrepancies) + `1 / 7` partial (`VPK_07`: all V01/X01/X02 narrative excerpts verified; only 8 plain-text HTML rows of Table 2-3-2 awaiting final 10-second author glance)**. Zero items auto-approved.
-- **Author-Verified Primary Transcripts Received:** `SP13B_签核资料文字复原稿 (2).docx` (Parts 1–3 covering `《周市镇志》pp. 149–151`, `《青浦水利志》pp. 166–167, 182–183, 190–191`, `《松江县水利志》colophon & p. 4`, `白鹤 2026 PDF pp. 1, 3–4, 12`, and `V01/X01/X02` narrative excerpts — zero numeric discrepancies across the entire manuscript).
+- **Live Author Sign-Off Status:** **`7 / 7` complete (`VPK_01`–`VPK_07` 100% `human_verified_complete`; 0 partial, 0 pending)**. Every primary scanned gazetteer page, the archived 2026 Baihe official PDF, and the official digital archive HTML narratives & Table 2-3-2 rows have been verified directly by the author with **0 numeric discrepancies** (exact `VPK_04` verbatim quote calibrated).
+- **Author-Verified Primary Transcripts Archived Locally:** `SP13B_签核资料文字复原稿 (2).docx` (Parts 1–3) + direct Table 2-3-2 HTML sign-off (`VPK_07`).
 - **Local Visual Workbenches (Copyright-Safe, NOT Pushed to GitHub):**
   - Round-1 Workbench: `C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_WORKBENCH_LOCAL.html`
   - Round-2 Supplement Workbench: `C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_SUPPLEMENT_MISSING_PAGES.html`

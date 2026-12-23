@@ -537,8 +537,8 @@ def build_author_verification_tracker() -> list[dict]:
             "Author verified Baihe 2026 official PDF pp. 1, 3-4, 12 (Qingbai Fu [2026] No. 15, 11,486 mu, 3.00 m / 2.8 m triggers, Urban Construction Center, 2 Jiangsu Huaqiao polders, internal 8-vs-9 discrepancy); §8.4 filing confirmed on PDF pp. 32-33.",
         ),
         "VPK_07": (
-            "human_verified_partial",
-            "Author verified all V01/X01/X02 narrative excerpts (1975 4 joint polders, Shengxi 1976 35.66M + 21.4w gong, 1971 devolution, ditch custody, 52 sluices, Sangtian 1959/1963/1960s/1976-79): 0 discrepancies. Only 8 rows of HTML Table 2-3-2 (parsed directly from official plain-text HTML) queued for final author glance.",
+            "human_verified_complete",
+            "Author verified all V01/X01/X02 narrative excerpts (1975 4 joint polders, Shengxi 1976 35.66M + 21.4w gong, 1971 devolution, ditch custody, 52 sluices, Sangtian 1959/1963/1960s/1976-79) AND all 8 Shengxi station rows parsed verbatim from official HTML Table 2-3-2 (1959 state Yuejin & Hongqi; 1974-1985 6 collective; 140/422 kW = 33.2% drainage-capable vs 513 kW all 8 active): 0 discrepancies.",
         ),
     }
     for r in items:

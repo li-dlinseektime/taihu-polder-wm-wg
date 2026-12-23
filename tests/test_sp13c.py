@@ -46,8 +46,8 @@ class TestSP13CFinalEditing(unittest.TestCase):
         self.assertEqual(rc["historical_unique_relations"], 18)
         self.assertEqual(rc["contemporary_unique_relations"], 7)
         self.assertEqual(summary["peer_reviews_audited"], 3)
-        self.assertEqual(summary["human_verified_count"], 6)
-        self.assertEqual(summary["human_verified_partial_count"], 1)
+        self.assertEqual(summary["human_verified_count"], 7)
+        self.assertEqual(summary["human_verified_partial_count"], 0)
         self.assertEqual(summary["human_verified_pending_count"], 0)
 
     def test_manuscript_v3_1_scientific_fixes_and_editorial_restraint(self) -> None:

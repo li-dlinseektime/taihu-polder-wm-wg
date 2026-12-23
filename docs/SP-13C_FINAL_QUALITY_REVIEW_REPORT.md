@@ -20,7 +20,7 @@
 | **Relation-Level vs. Row-Level Exact Consistency** | Conflated | Conflated in prose | **16/5/4 rel. → 24/5/8 + 18 = 55 rows** | Pass (script-asserted in `build_sp13c_assets.py` & `test_sp13c.py`) |
 | **Core Literature Full-Text Verified** | 0/4 | 5/5 | **5/5** | Pass (including Cui & Sun 2022 exact 122 polders / 1,842 m³/s & DOI) |
 | **SP-12A Peer Reviews Read & Addressed** | 0/3 | 2/3 | **3/3** | Pass (DeepSeek + Gemini Neon + GPT verbatim) |
-| **Author Primary-Page Sign-Off (`human_verified`)** | 0 | 0 | **6/7 complete + 1/7 partial** | All 6 scanned/official PDF packages (`VPK_01`–`VPK_06`) & `VPK_07` narratives verified by author (0 numeric errors); only 8 plain-text HTML rows of Table 2-3-2 remaining |
+| **Author Primary-Page Sign-Off (`human_verified`)** | 0 | 0 | **7 / 7 complete** | **100% closed by author** across all 7 primary packages (`VPK_01`–`VPK_07`) with **0 numeric discrepancies** |
 
 ---
 
@@ -36,9 +36,9 @@
 
 ## 3. Readiness Verdict for Target-Journal Adaptation
 
-**Verdict: CONDITIONALLY READY (`有条件具备进入目标期刊适配阶段`).**
+**Verdict: READY FOR TARGET-JOURNAL ADAPTATION (`完全具备进入目标期刊适配阶段的条件`).**
 
-- **Scientifically & Structurally Ready:** All substantive scientific, methodological, bibliographic, and narrative issues raised across all three SP-12A independent peer reviews (DeepSeek, Gemini Neon, GPT) and Research Lead's SP-13C checks are resolved cleanly without expanding research scope.
-- **Two Concrete Pre-Submission Gates Remaining (Author Actions Only):**
-  1. **Complete 7-Item Author Primary-Page Sign-Off (`human_verified: 0 → 7`):** Open the local offline workbench (`AUTHOR_VERIFICATION_WORKBENCH_LOCAL.html`), verify the 7 embedded scanned-page excerpts (~5–10 minutes), record sign-off in `author_verification_progress_v3_1.csv`, and update the one-line sign-off status in `MANUSCRIPT_v3.1_EN.md` §§2.4 & 6.
-  2. **Target-Journal Formatting & Front-Matter:** Select target journal (e.g., *World Development*, *Water International*, *Land Use Policy*, *Journal of Hydrology*, or *Ecology and Society*), insert author/funding/CRediT metadata, convert citation style, and—if targeting a ≤8,000-word limit—trim ~1,000 words from §3.1–3.2 and Table 1 footnotes without dropping core micro-archival findings.
+- **Scientifically, Structurally & Empirically Closed:** All substantive issues across all three SP-12A independent peer reviews (DeepSeek, Gemini Neon, GPT), all SP-13C data checks, and all **`7/7` author primary-source sign-offs** are fully completed with zero numeric discrepancies.
+- **Remaining Submission Mechanics (Formatting Only):**
+  1. **Target-Journal Selection & Formatting:** Choose target journal (e.g., *International Journal of Water Resources Development*, *Water International*, *Land Use Policy*, *Ecology and Society*, or *Water Policy*), insert author/funding/CRediT front-matter, convert reference style, and—if targeting a ≤8,000-word limit—trim ~1,000–1,500 words from §3.1–3.2 and Table 1 footnotes without dropping core micro-archival evidence.
+  2. **Optional Bibliographic Detail:** Original print publication years for the digitized *Shengpu* and *Xietang* gazetteers (currently accurately disclosed as unstated in the official 2021 SIP Archives digital extracts) may optionally be checked if library print volumes are consulted.
