@@ -1,0 +1,69 @@
+{
+  "stage": "SP-14A",
+  "baseline_branch": "sp-13c-final-manuscript-editing",
+  "baseline_sha": "fb0bf3b87d83a8d771933268bd38d033f72c4202",
+  "bilingual_qc": {
+    "total_source_blocks": 228,
+    "pre_ref_blocks_translated": 165,
+    "en_paragraphs_and_items": 122,
+    "zh_paragraphs_and_items": 122,
+    "tables_checked": [
+      {
+        "block_id": "B067",
+        "rows": 8,
+        "cols": 5
+      },
+      {
+        "block_id": "B072",
+        "rows": 6,
+        "cols": 5
+      },
+      {
+        "block_id": "B105",
+        "rows": 6,
+        "cols": 4
+      },
+      {
+        "block_id": "B127",
+        "rows": 6,
+        "cols": 3
+      },
+      {
+        "block_id": "B131",
+        "rows": 4,
+        "cols": 4
+      }
+    ],
+    "embedded_figures": [
+      "Fig. 1",
+      "Fig. 2",
+      "Fig. 3",
+      "Fig. 4",
+      "Fig. 5",
+      "Fig. 6",
+      "Fig. 7",
+      "Fig. 8",
+      "Fig. S1"
+    ],
+    "references_preserved": 63,
+    "bilingual_md_path": "docs/MANUSCRIPT_v3.1_BILINGUAL.md",
+    "reading_html_path": "outputs/sp14a/MANUSCRIPT_v3.1_READING_EDITION.html"
+  },
+  "local_workbench_qc": {
+    "local_stable_dir": "E:/RISILIENCE RESEARCH desktop/SPAPER/SP14A_Author_Verification_Workbench",
+    "workbench_html": "E:/RISILIENCE RESEARCH desktop/SPAPER/SP14A_Author_Verification_Workbench/INDEX_AUTHOR_VERIFICATION_WORKBENCH.html",
+    "local_reading_edition_html": "E:/RISILIENCE RESEARCH desktop/SPAPER/SP14A_Author_Verification_Workbench/MANUSCRIPT_v3.1_READING_EDITION.html",
+    "local_reading_guide_html": "E:/RISILIENCE RESEARCH desktop/SPAPER/SP14A_Author_Verification_Workbench/SP14A_CHINESE_READING_GUIDE.html",
+    "copied_scan_assets_count": 12,
+    "img_refs_verified": 12,
+    "broken_img_refs": 0,
+    "export_functions_present": [
+      "exportJSON",
+      "exportCSV",
+      "saveState",
+      "loadState",
+      "resetAll"
+    ],
+    "github_scan_upload": false
+  }
+}
