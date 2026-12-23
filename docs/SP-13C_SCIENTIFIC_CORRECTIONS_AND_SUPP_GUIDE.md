@@ -38,10 +38,10 @@
 
 ---
 
-## 3. Author Verification Progress Tracker (Part D — Updated After Author Round-1 Sign-Off)
+## 3. Author Verification Progress Tracker (Part D — Updated After Author Round-2 Sign-Off)
 
-- **Live Author Sign-Off Status:** **`2 / 7` complete (`VPK_01`, `VPK_06`) + `4 / 7` partial (`VPK_02`, `VPK_03`, `VPK_04`, `VPK_05` — all rendered pages verified by author with 0 numeric discrepancies; missing adjacent pages newly staged) + `1 / 7` pending (`VPK_07` — verbatim HTML blocks newly staged)**. Zero items auto-approved.
-- **Author-Verified Primary Transcript Received:** `SP13B_签核资料文字复原稿.docx` (verified `《周市镇志》pp. 149–150`, `《青浦水利志》pp. 167, 182, 190`, `《松江县水利志》colophon 1993-09`, and `白鹤 2026 PDF pp. 1, 3–4, 12`; corrected `VPK_04` verbatim quote to `非汛期一般无人看守` and confirmed `南兴村`).
+- **Live Author Sign-Off Status:** **`6 / 7` complete (`VPK_01`–`VPK_06`: 100% of scanned gazetteer pages and archived Baihe 2026 PDF verified by author with 0 numeric discrepancies) + `1 / 7` partial (`VPK_07`: all V01/X01/X02 narrative excerpts verified; only 8 plain-text HTML rows of Table 2-3-2 awaiting final 10-second author glance)**. Zero items auto-approved.
+- **Author-Verified Primary Transcripts Received:** `SP13B_签核资料文字复原稿 (2).docx` (Parts 1–3 covering `《周市镇志》pp. 149–151`, `《青浦水利志》pp. 166–167, 182–183, 190–191`, `《松江县水利志》colophon & p. 4`, `白鹤 2026 PDF pp. 1, 3–4, 12`, and `V01/X01/X02` narrative excerpts — zero numeric discrepancies across the entire manuscript).
 - **Local Visual Workbenches (Copyright-Safe, NOT Pushed to GitHub):**
   - Round-1 Workbench: `C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_WORKBENCH_LOCAL.html`
-  - **Missing-Pages & `VPK_07` Supplement Workbench (NEW):** `C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_SUPPLEMENT_MISSING_PAGES.html` (embeds `周市 p.151`, `青浦 p.166`, `青浦 p.183`, `青浦 p.191`, `松江 p.4`, and verbatim `V01`/`X01`/`X02` HTML passages).
+  - Round-2 Supplement Workbench: `C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_SUPPLEMENT_MISSING_PAGES.html`

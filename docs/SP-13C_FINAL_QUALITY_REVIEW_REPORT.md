@@ -20,7 +20,7 @@
 | **Relation-Level vs. Row-Level Exact Consistency** | Conflated | Conflated in prose | **16/5/4 rel. → 24/5/8 + 18 = 55 rows** | Pass (script-asserted in `build_sp13c_assets.py` & `test_sp13c.py`) |
 | **Core Literature Full-Text Verified** | 0/4 | 5/5 | **5/5** | Pass (including Cui & Sun 2022 exact 122 polders / 1,842 m³/s & DOI) |
 | **SP-12A Peer Reviews Read & Addressed** | 0/3 | 2/3 | **3/3** | Pass (DeepSeek + Gemini Neon + GPT verbatim) |
-| **Author Primary-Page Sign-Off (`human_verified`)** | 0 | 0 | **2/7 complete + 4/7 partial** | Round-1 pages verified by author (0 numeric errors); 5 missing adjacent pages + `VPK_07` HTML staged in supplement workbench |
+| **Author Primary-Page Sign-Off (`human_verified`)** | 0 | 0 | **6/7 complete + 1/7 partial** | All 6 scanned/official PDF packages (`VPK_01`–`VPK_06`) & `VPK_07` narratives verified by author (0 numeric errors); only 8 plain-text HTML rows of Table 2-3-2 remaining |
 
 ---
 

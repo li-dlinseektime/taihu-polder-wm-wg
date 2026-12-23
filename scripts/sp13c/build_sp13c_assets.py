@@ -517,28 +517,28 @@ def build_author_verification_tracker() -> list[dict]:
             "Author verified all 4 tables (88 cells) and all 4 footnotes on Zhoushi p. 149 (SP13B_签核资料文字复原稿.docx): 0 numeric discrepancies; separate irrigation vs. drainage rows confirmed.",
         ),
         "VPK_02": (
-            "human_verified_partial",
-            "Author verified Zhoushi p. 150 fixed stations table & footnote (28 state / 6 collective, Putang 1-30 kW, Zhuanglou retired): 0 discrepancies. Missing p. 151 small collective stations staged in supplement HTML workbench.",
+            "human_verified_complete",
+            "Author verified both Zhoushi p. 150 (fixed stations, Putang 1-30 kW, Zhuanglou retired, 28 state / 6 collective) and p. 151 (16 small collective stations, Miaojing 5 stations = 831 mu, Dongming 1995, 1956 127->9 consolidation): 0 discrepancies.",
         ),
         "VPK_03": (
-            "human_verified_partial",
-            "Author verified Qingpu p. 182 (746.93 ha baseline, 1999 flood, 7.1 km Qingkun dike) & p. 190 Table 5-3-2 (8 new Jiangping sluices, Jiangjia unlisted, Nanxing confirmed 南兴村): 0 discrepancies. Missing pp. 183 & 191 staged in supplement HTML workbench.",
+            "human_verified_complete",
+            "Author verified Qingpu pp. 182-183 (746.93 ha baseline, 1999 flood, 7.1 km Qingkun dike, 180.2 mm design, 744.6M CNY 50/30/20%, 6-village committee, 2000 benefits) and pp. 190-191 (8 new Jiangping sluices, Jiangjia unlisted, 4 pre-2000 sluices incl. p.191 #108 Jinliangou Old 1994, Nanxing confirmed 南兴村): 0 discrepancies.",
         ),
         "VPK_04": (
-            "human_verified_partial",
-            "Author verified Qingpu p. 167 (1985 136 polders; 2000 145 polders / 40,592 ha / 850.4 km / 480 gates / 284 stations / 422.55 m3/s) and corrected exact verbatim O&M quote (非汛期一般无人看守). Missing p. 166 (2000-2004 119 polders / 7,470M CNY) staged in supplement HTML workbench.",
+            "human_verified_complete",
+            "Author verified Qingpu p. 166 (2000-2004 119 polders, 7,470M CNY = 3,730/2,241/1,499M, Year-2000 1,805M / 36 polders) and p. 167 (1985 136 polders; 2000 145 polders / 40,592 ha / 850.4 km / 480 gates / 284 stations / 422.55 m3/s; exact verbatim O&M quote): 0 discrepancies.",
         ),
         "VPK_05": (
-            "human_verified_partial",
-            "Author verified Songjiang colophon (September 1993, Shanghai Scientific & Technical Publishers, ISBN 7-5323-3302-7/S·369): 0 discrepancies. Missing p. 4 overview staged in supplement HTML workbench.",
+            "human_verified_complete",
+            "Author verified Songjiang colophon (September 1993, Shanghai Scientific & Technical Publishers, ISBN 7-5323-3302-7/S·369) and p. 4 overview (714 irr / 333 drn stations, >1,000->135 polders, 482 sluices, 233.5617M CNY across all county water works): 0 discrepancies.",
         ),
         "VPK_06": (
             "human_verified_complete",
             "Author verified Baihe 2026 official PDF pp. 1, 3-4, 12 (Qingbai Fu [2026] No. 15, 11,486 mu, 3.00 m / 2.8 m triggers, Urban Construction Center, 2 Jiangsu Huaqiao polders, internal 8-vs-9 discrepancy); §8.4 filing confirmed on PDF pp. 32-33.",
         ),
         "VPK_07": (
-            "pending_author_signoff",
-            "Original V01/X01/X02 HTML excerpts were absent from round-1 workbench; verbatim parsed HTML blocks now staged in AUTHOR_VERIFICATION_SUPPLEMENT_MISSING_PAGES.html for direct author verification.",
+            "human_verified_partial",
+            "Author verified all V01/X01/X02 narrative excerpts (1975 4 joint polders, Shengxi 1976 35.66M + 21.4w gong, 1971 devolution, ditch custody, 52 sluices, Sangtian 1959/1963/1960s/1976-79): 0 discrepancies. Only 8 rows of HTML Table 2-3-2 (parsed directly from official plain-text HTML) queued for final author glance.",
         ),
     }
     for r in items:
