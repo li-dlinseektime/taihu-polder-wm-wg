@@ -38,9 +38,10 @@
 
 ---
 
-## 3. Author Verification Progress Tracker (Part D — Honest Live Status)
+## 3. Author Verification Progress Tracker (Part D — Updated After Author Round-1 Sign-Off)
 
-- **Completed Author Sign-Offs:** **`0 / 7`** (`human_verified_count = 0`; zero items auto-approved).
-- **Available Local Visual Workbench (Copyright-Safe, NOT Pushed to GitHub):**  
-  `C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_WORKBENCH_LOCAL.html`
-- **Tracked Items (`outputs/sp13c/author_verification_package/author_verification_progress_v3_1.csv`):** `VPK_01` (Zhoushi p. 149 cost ledger), `VPK_02` (Zhoushi pp. 150–151 stations), `VPK_03` (Qingpu pp. 182–183 & 190–191 Jiangping), `VPK_04` (Qingpu pp. 166–168 county O&M), `VPK_05` (Songjiang colophon 1993 & p. 4), `VPK_06` (Baihe 2026 PDF §§2.3.1 & 4.4.2), `VPK_07` (Shengpu & Xietang digital archive records, updated with `Yuejin & Hongqi`, `1974–1985`, 1963 merge, and 1999 52-sluice repair).
+- **Live Author Sign-Off Status:** **`2 / 7` complete (`VPK_01`, `VPK_06`) + `4 / 7` partial (`VPK_02`, `VPK_03`, `VPK_04`, `VPK_05` — all rendered pages verified by author with 0 numeric discrepancies; missing adjacent pages newly staged) + `1 / 7` pending (`VPK_07` — verbatim HTML blocks newly staged)**. Zero items auto-approved.
+- **Author-Verified Primary Transcript Received:** `SP13B_签核资料文字复原稿.docx` (verified `《周市镇志》pp. 149–150`, `《青浦水利志》pp. 167, 182, 190`, `《松江县水利志》colophon 1993-09`, and `白鹤 2026 PDF pp. 1, 3–4, 12`; corrected `VPK_04` verbatim quote to `非汛期一般无人看守` and confirmed `南兴村`).
+- **Local Visual Workbenches (Copyright-Safe, NOT Pushed to GitHub):**
+  - Round-1 Workbench: `C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_WORKBENCH_LOCAL.html`
+  - **Missing-Pages & `VPK_07` Supplement Workbench (NEW):** `C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_SUPPLEMENT_MISSING_PAGES.html` (embeds `周市 p.151`, `青浦 p.166`, `青浦 p.183`, `青浦 p.191`, `松江 p.4`, and verbatim `V01`/`X01`/`X02` HTML passages).

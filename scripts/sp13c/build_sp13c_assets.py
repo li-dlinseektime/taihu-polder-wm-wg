@@ -506,18 +506,53 @@ def build_supplementary_tables_v3_1() -> None:
 
 
 # =============================================================================
-# 5. AUTHOR VERIFICATION PROGRESS TRACKER (HONEST STATUS: human_verified = 0)
+# 5. AUTHOR VERIFICATION PROGRESS TRACKER (HONEST LIVE STATUS AFTER ROUND-1 SIGN-OFF)
 # =============================================================================
 def build_author_verification_tracker() -> list[dict]:
     items = read_csv(REPO_ROOT / "outputs" / "sp13b" / "author_verification_package" / "author_verification_items_v3.csv")
     cols = list(items[0].keys()) + ["author_signoff_status", "author_notes"]
+    status_map = {
+        "VPK_01": (
+            "human_verified_complete",
+            "Author verified all 4 tables (88 cells) and all 4 footnotes on Zhoushi p. 149 (SP13B_签核资料文字复原稿.docx): 0 numeric discrepancies; separate irrigation vs. drainage rows confirmed.",
+        ),
+        "VPK_02": (
+            "human_verified_partial",
+            "Author verified Zhoushi p. 150 fixed stations table & footnote (28 state / 6 collective, Putang 1-30 kW, Zhuanglou retired): 0 discrepancies. Missing p. 151 small collective stations staged in supplement HTML workbench.",
+        ),
+        "VPK_03": (
+            "human_verified_partial",
+            "Author verified Qingpu p. 182 (746.93 ha baseline, 1999 flood, 7.1 km Qingkun dike) & p. 190 Table 5-3-2 (8 new Jiangping sluices, Jiangjia unlisted, Nanxing confirmed 南兴村): 0 discrepancies. Missing pp. 183 & 191 staged in supplement HTML workbench.",
+        ),
+        "VPK_04": (
+            "human_verified_partial",
+            "Author verified Qingpu p. 167 (1985 136 polders; 2000 145 polders / 40,592 ha / 850.4 km / 480 gates / 284 stations / 422.55 m3/s) and corrected exact verbatim O&M quote (非汛期一般无人看守). Missing p. 166 (2000-2004 119 polders / 7,470M CNY) staged in supplement HTML workbench.",
+        ),
+        "VPK_05": (
+            "human_verified_partial",
+            "Author verified Songjiang colophon (September 1993, Shanghai Scientific & Technical Publishers, ISBN 7-5323-3302-7/S·369): 0 discrepancies. Missing p. 4 overview staged in supplement HTML workbench.",
+        ),
+        "VPK_06": (
+            "human_verified_complete",
+            "Author verified Baihe 2026 official PDF pp. 1, 3-4, 12 (Qingbai Fu [2026] No. 15, 11,486 mu, 3.00 m / 2.8 m triggers, Urban Construction Center, 2 Jiangsu Huaqiao polders, internal 8-vs-9 discrepancy); §8.4 filing confirmed on PDF pp. 32-33.",
+        ),
+        "VPK_07": (
+            "pending_author_signoff",
+            "Original V01/X01/X02 HTML excerpts were absent from round-1 workbench; verbatim parsed HTML blocks now staged in AUTHOR_VERIFICATION_SUPPLEMENT_MISSING_PAGES.html for direct author verification.",
+        ),
+    }
     for r in items:
-        if r["pack_id"] == "VPK_06":
+        pid = r["pack_id"]
+        if pid == "VPK_04":
+            r["verbatim_excerpt"] = "只有少数圩区能做到常年管理，制度健全，人员落实，效益显著。多数圩区仅在汛期落实专人管理，非汛期一般无人看守，水利设施被盗现象时有发生。"
+        elif pid == "VPK_06":
+            r["printed_and_pdf_page"] = "PDF pp. 1, 3–4 (§2.3.1), 12 (§4.4.2), 32–33 (§8.4)"
             r["crop_filename_local"] = "VPK_06_baihe_2026_p12_nesting.png"
-        if r["pack_id"] == "VPK_07":
+        elif pid == "VPK_07":
             r["key_values_to_sign_off"] = "Shengxi 1976 4-source 356,600 CNY + 214,000 gong; 1971 devolution; 1999 8 active stations (1959 state Yuejin & Hongqi; 1974–1985 6 collective); Shengpu winter–spring ditch custody (huaduan baogan) & 1999 52-sluice repair; Sangtian 1959 transfer, 1963 4,200-labor merge, 1960s minimal effect -> 1976 3-year rebuild."
-        r["author_signoff_status"] = "pending_author_signoff"
-        r["author_notes"] = "Local offline HTML workbench ready; awaiting author primary-page inspection (not auto-approved)."
+        st, note = status_map[pid]
+        r["author_signoff_status"] = st
+        r["author_notes"] = note
     write_csv(VPK_DIR / "author_verification_progress_v3_1.csv", cols, items)
     return items
 
@@ -544,8 +579,11 @@ def main() -> None:
         "v3_1_figures_count": len(fig_manifest),
         "v3_1_figures": fig_manifest,
         "author_verification_items_total": len(vpk_rows),
-        "human_verified_count": 0,
+        "human_verified_count": sum(1 for r in vpk_rows if r["author_signoff_status"] == "human_verified_complete"),
+        "human_verified_partial_count": sum(1 for r in vpk_rows if r["author_signoff_status"] == "human_verified_partial"),
+        "human_verified_pending_count": sum(1 for r in vpk_rows if r["author_signoff_status"] == "pending_author_signoff"),
         "local_html_workbench": "C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_WORKBENCH_LOCAL.html",
+        "local_html_supplement_missing_pages": "C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_SUPPLEMENT_MISSING_PAGES.html",
     }
     (OUT_DIR / "sp13c_summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
     print("SP-13C asset pipeline completed.")
