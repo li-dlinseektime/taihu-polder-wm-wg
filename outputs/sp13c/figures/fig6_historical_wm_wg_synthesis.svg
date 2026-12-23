@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="728.64pt" height="413.568pt" viewBox="0 0 728.64 413.568" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T14:11:04.292542</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 413.568 
+L 728.64 413.568 
+L 728.64 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.7712 50.632788 
+L 257.184 50.632788 
+L 257.184 29.123217 
+L 10.7712 29.123217 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #1e3a5f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 264.3264 50.632788 
+L 389.3184 50.632788 
+L 389.3184 29.123217 
+L 264.3264 29.123217 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #1e3a5f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 396.4608 50.632788 
+L 542.88 50.632788 
+L 542.88 29.123217 
+L 396.4608 29.123217 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #1e3a5f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 550.0224 50.632788 
+L 717.8688 50.632788 
+L 717.8688 29.123217 
+L 550.0224 29.123217 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #1e3a5f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 10.7712 91.997347 
+L 717.8688 91.997347 
+L 717.8688 53.941952 
+L 10.7712 53.941952 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #f8fafc; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 267.683328 90.75641 
+L 385.961472 90.75641 
+Q 386.81856 90.75641 386.81856 85.792663 
+L 386.81856 60.146636 
+Q 386.81856 55.182889 385.961472 55.182889 
+L 267.683328 55.182889 
+Q 266.82624 55.182889 266.82624 60.146636 
+L 266.82624 85.792663 
+Q 266.82624 90.75641 267.683328 90.75641 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #2563eb; fill-opacity: 0.094118; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 399.817728 90.75641 
+L 539.523072 90.75641 
+Q 540.38016 90.75641 540.38016 85.792663 
+L 540.38016 60.146636 
+Q 540.38016 55.182889 539.523072 55.182889 
+L 399.817728 55.182889 
+Q 398.96064 55.182889 398.96064 60.146636 
+L 398.96064 85.792663 
+Q 398.96064 90.75641 399.817728 90.75641 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #0d9488; fill-opacity: 0.094118; stroke: #0d9488; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 553.379328 90.75641 
+L 714.511872 90.75641 
+Q 715.36896 90.75641 715.36896 85.792663 
+L 715.36896 60.146636 
+Q 715.36896 55.182889 714.511872 55.182889 
+L 553.379328 55.182889 
+Q 552.52224 55.182889 552.52224 60.146636 
+L 552.52224 85.792663 
+Q 552.52224 90.75641 553.379328 90.75641 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #d97706; fill-opacity: 0.094118; stroke: #d97706; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 10.7712 133.361907 
+L 717.8688 133.361907 
+L 717.8688 95.306512 
+L 10.7712 95.306512 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #ffffff; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 267.683328 132.12097 
+L 385.961472 132.12097 
+Q 386.81856 132.12097 386.81856 127.157223 
+L 386.81856 101.511196 
+Q 386.81856 96.547449 385.961472 96.547449 
+L 267.683328 96.547449 
+Q 266.82624 96.547449 266.82624 101.511196 
+L 266.82624 127.157223 
+Q 266.82624 132.12097 267.683328 132.12097 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #2563eb; fill-opacity: 0.094118; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 399.817728 132.12097 
+L 539.523072 132.12097 
+Q 540.38016 132.12097 540.38016 127.157223 
+L 540.38016 101.511196 
+Q 540.38016 96.547449 539.523072 96.547449 
+L 399.817728 96.547449 
+Q 398.96064 96.547449 398.96064 101.511196 
+L 398.96064 127.157223 
+Q 398.96064 132.12097 399.817728 132.12097 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #64748b; fill-opacity: 0.094118; stroke: #64748b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 553.379328 132.12097 
+L 714.511872 132.12097 
+Q 715.36896 132.12097 715.36896 127.157223 
+L 715.36896 101.511196 
+Q 715.36896 96.547449 714.511872 96.547449 
+L 553.379328 96.547449 
+Q 552.52224 96.547449 552.52224 101.511196 
+L 552.52224 127.157223 
+Q 552.52224 132.12097 553.379328 132.12097 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #d97706; fill-opacity: 0.094118; stroke: #d97706; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 10.7712 174.726466 
+L 717.8688 174.726466 
+L 717.8688 136.671072 
+L 10.7712 136.671072 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #f8fafc; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 267.683328 173.48553 
+L 385.961472 173.48553 
+Q 386.81856 173.48553 386.81856 168.521782 
+L 386.81856 142.875755 
+Q 386.81856 137.912008 385.961472 137.912008 
+L 267.683328 137.912008 
+Q 266.82624 137.912008 266.82624 142.875755 
+L 266.82624 168.521782 
+Q 266.82624 173.48553 267.683328 173.48553 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #2563eb; fill-opacity: 0.094118; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 399.817728 173.48553 
+L 539.523072 173.48553 
+Q 540.38016 173.48553 540.38016 168.521782 
+L 540.38016 142.875755 
+Q 540.38016 137.912008 539.523072 137.912008 
+L 399.817728 137.912008 
+Q 398.96064 137.912008 398.96064 142.875755 
+L 398.96064 168.521782 
+Q 398.96064 173.48553 399.817728 173.48553 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #0d9488; fill-opacity: 0.094118; stroke: #0d9488; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 553.379328 173.48553 
+L 714.511872 173.48553 
+Q 715.36896 173.48553 715.36896 168.521782 
+L 715.36896 142.875755 
+Q 715.36896 137.912008 714.511872 137.912008 
+L 553.379328 137.912008 
+Q 552.52224 137.912008 552.52224 142.875755 
+L 552.52224 168.521782 
+Q 552.52224 173.48553 553.379328 173.48553 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #ffffff; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 10.7712 216.091026 
+L 717.8688 216.091026 
+L 717.8688 178.035631 
+L 10.7712 178.035631 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #ffffff; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 267.683328 214.850089 
+L 385.961472 214.850089 
+Q 386.81856 214.850089 386.81856 209.886342 
+L 386.81856 184.240315 
+Q 386.81856 179.276568 385.961472 179.276568 
+L 267.683328 179.276568 
+Q 266.82624 179.276568 266.82624 184.240315 
+L 266.82624 209.886342 
+Q 266.82624 214.850089 267.683328 214.850089 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #2563eb; fill-opacity: 0.094118; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 399.817728 214.850089 
+L 539.523072 214.850089 
+Q 540.38016 214.850089 540.38016 209.886342 
+L 540.38016 184.240315 
+Q 540.38016 179.276568 539.523072 179.276568 
+L 399.817728 179.276568 
+Q 398.96064 179.276568 398.96064 184.240315 
+L 398.96064 209.886342 
+Q 398.96064 214.850089 399.817728 214.850089 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #0d9488; fill-opacity: 0.094118; stroke: #0d9488; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 553.379328 214.850089 
+L 714.511872 214.850089 
+Q 715.36896 214.850089 715.36896 209.886342 
+L 715.36896 184.240315 
+Q 715.36896 179.276568 714.511872 179.276568 
+L 553.379328 179.276568 
+Q 552.52224 179.276568 552.52224 184.240315 
+L 552.52224 209.886342 
+Q 552.52224 214.850089 553.379328 214.850089 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #ffffff; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 10.7712 257.455585 
+L 717.8688 257.455585 
+L 717.8688 219.400191 
+L 10.7712 219.400191 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #f8fafc; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 267.683328 256.214649 
+L 385.961472 256.214649 
+Q 386.81856 256.214649 386.81856 251.250902 
+L 386.81856 225.604875 
+Q 386.81856 220.641127 385.961472 220.641127 
+L 267.683328 220.641127 
+Q 266.82624 220.641127 266.82624 225.604875 
+L 266.82624 251.250902 
+Q 266.82624 256.214649 267.683328 256.214649 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #2563eb; fill-opacity: 0.094118; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 399.817728 256.214649 
+L 539.523072 256.214649 
+Q 540.38016 256.214649 540.38016 251.250902 
+L 540.38016 225.604875 
+Q 540.38016 220.641127 539.523072 220.641127 
+L 399.817728 220.641127 
+Q 398.96064 220.641127 398.96064 225.604875 
+L 398.96064 251.250902 
+Q 398.96064 256.214649 399.817728 256.214649 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #64748b; fill-opacity: 0.094118; stroke: #64748b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 553.379328 256.214649 
+L 714.511872 256.214649 
+Q 715.36896 256.214649 715.36896 251.250902 
+L 715.36896 225.604875 
+Q 715.36896 220.641127 714.511872 220.641127 
+L 553.379328 220.641127 
+Q 552.52224 220.641127 552.52224 225.604875 
+L 552.52224 251.250902 
+Q 552.52224 256.214649 553.379328 256.214649 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #d97706; fill-opacity: 0.094118; stroke: #d97706; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 10.7712 298.820145 
+L 717.8688 298.820145 
+L 717.8688 260.76475 
+L 10.7712 260.76475 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #ffffff; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 267.683328 297.579208 
+L 385.961472 297.579208 
+Q 386.81856 297.579208 386.81856 292.615461 
+L 386.81856 266.969434 
+Q 386.81856 262.005687 385.961472 262.005687 
+L 267.683328 262.005687 
+Q 266.82624 262.005687 266.82624 266.969434 
+L 266.82624 292.615461 
+Q 266.82624 297.579208 267.683328 297.579208 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #2563eb; fill-opacity: 0.094118; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 399.817728 297.579208 
+L 539.523072 297.579208 
+Q 540.38016 297.579208 540.38016 292.615461 
+L 540.38016 266.969434 
+Q 540.38016 262.005687 539.523072 262.005687 
+L 399.817728 262.005687 
+Q 398.96064 262.005687 398.96064 266.969434 
+L 398.96064 292.615461 
+Q 398.96064 297.579208 399.817728 297.579208 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #ffffff; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 553.379328 297.579208 
+L 714.511872 297.579208 
+Q 715.36896 297.579208 715.36896 292.615461 
+L 715.36896 266.969434 
+Q 715.36896 262.005687 714.511872 262.005687 
+L 553.379328 262.005687 
+Q 552.52224 262.005687 552.52224 266.969434 
+L 552.52224 292.615461 
+Q 552.52224 297.579208 553.379328 297.579208 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #ffffff; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 10.7712 340.184705 
+L 717.8688 340.184705 
+L 717.8688 302.12931 
+L 10.7712 302.12931 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #f8fafc; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 267.683328 338.943768 
+L 385.961472 338.943768 
+Q 386.81856 338.943768 386.81856 333.980021 
+L 386.81856 308.333994 
+Q 386.81856 303.370247 385.961472 303.370247 
+L 267.683328 303.370247 
+Q 266.82624 303.370247 266.82624 308.333994 
+L 266.82624 333.980021 
+Q 266.82624 338.943768 267.683328 338.943768 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #dc2626; fill-opacity: 0.094118; stroke: #dc2626; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 399.817728 338.943768 
+L 539.523072 338.943768 
+Q 540.38016 338.943768 540.38016 333.980021 
+L 540.38016 308.333994 
+Q 540.38016 303.370247 539.523072 303.370247 
+L 399.817728 303.370247 
+Q 398.96064 303.370247 398.96064 308.333994 
+L 398.96064 333.980021 
+Q 398.96064 338.943768 399.817728 338.943768 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #ffffff; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 553.379328 338.943768 
+L 714.511872 338.943768 
+Q 715.36896 338.943768 715.36896 333.980021 
+L 715.36896 308.333994 
+Q 715.36896 303.370247 714.511872 303.370247 
+L 553.379328 303.370247 
+Q 552.52224 303.370247 552.52224 308.333994 
+L 552.52224 333.980021 
+Q 552.52224 338.943768 553.379328 338.943768 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #d97706; fill-opacity: 0.094118; stroke: #d97706; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 10.7712 381.549264 
+L 717.8688 381.549264 
+L 717.8688 343.493869 
+L 10.7712 343.493869 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #ffffff; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 267.683328 380.308327 
+L 385.961472 380.308327 
+Q 386.81856 380.308327 386.81856 375.34458 
+L 386.81856 349.698553 
+Q 386.81856 344.734806 385.961472 344.734806 
+L 267.683328 344.734806 
+Q 266.82624 344.734806 266.82624 349.698553 
+L 266.82624 375.34458 
+Q 266.82624 380.308327 267.683328 380.308327 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #7c3aed; fill-opacity: 0.094118; stroke: #7c3aed; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 399.817728 380.308327 
+L 539.523072 380.308327 
+Q 540.38016 380.308327 540.38016 375.34458 
+L 540.38016 349.698553 
+Q 540.38016 344.734806 539.523072 344.734806 
+L 399.817728 344.734806 
+Q 398.96064 344.734806 398.96064 349.698553 
+L 398.96064 375.34458 
+Q 398.96064 380.308327 399.817728 380.308327 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #0d9488; fill-opacity: 0.094118; stroke: #0d9488; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 553.379328 380.308327 
+L 714.511872 380.308327 
+Q 715.36896 380.308327 715.36896 375.34458 
+L 715.36896 349.698553 
+Q 715.36896 344.734806 714.511872 344.734806 
+L 553.379328 344.734806 
+Q 552.52224 344.734806 552.52224 349.698553 
+L 552.52224 375.34458 
+Q 552.52224 380.308327 553.379328 380.308327 
+z
+" clip-path="url(#paae79d3a3e)" style="fill: #dc2626; fill-opacity: 0.094118; stroke: #dc2626; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="133.9776" y="41.95644" transform="rotate(-0 133.9776 41.95644)">Historical Unit / Governance Task Group (1950–2000)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="326.8224" y="41.95644" transform="rotate(-0 326.8224 41.95644)">1. Structural Alignment</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="469.6704" y="41.95644" transform="rotate(-0 469.6704 41.95644)">2. Operational Practice</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="633.9456" y="41.95644" transform="rotate(-0 633.9456 41.95644)">3. Outcome / Context Record</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 70.451193)">1. Capital Consolidation Projects</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 79.333216)">(Shengxi 1976, Jiangping 2000, Sangtian)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(301.916197 70.689425)">Explicit pairing</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(302.488837 78.731257)">(4 rel., 8 rows)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(448.340845 70.689425)">Construction</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(455.250744 78.731257)">reported</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(594.63492 66.668509)">Mixed: Shengxi/JP built;</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(582.597428 74.710341)">Sangtian 1963 merge &amp; 1960s</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(594.321905 82.752173)">minimal → 1976 rebuild</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 111.815752)">2. Jiangping 6-Village Consolidation</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 120.697776)">(Qingpu, 1999–2000)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(301.916197 112.053985)">Explicit pairing</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(302.488837 120.095817)">(3 rel., 3 rows)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(436.883322 108.033069)">Committee formed;</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(444.784088 116.074901)">post-2000 logs</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(450.534572 124.116733)">unrecorded</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(595.490217 108.033069)">Design 180.2 mm/24h;</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(591.682733 116.074901)">2000 crop/factory report;</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(596.77578 124.116733)">post-2000 unrecorded</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 153.180312)">3. Qingkun Regional Boundary Dike</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 162.062335)">(7.1 km separate regional works)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(301.916197 153.418544)">Explicit pairing</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(304.233978 161.460376)">(1 rel., 1 row)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(451.398244 153.418806)">Completed</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(448.074939 161.460115)">(&gt;0.8M CNY)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(596.126194 153.418544)">Separate regional dike</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(597.088795 161.460376)">(excl. from JP 7.446M)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 194.544871)">4. Early Xietang Small-Polder Repair</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 203.426895)">(1950 pre-transfer context)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(301.916197 194.783104)">Explicit pairing</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(304.233978 202.824936)">(1 rel., 1 row)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(451.158509 194.783104)">Relief work</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(455.250744 202.824936)">reported</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(595.903209 194.783104)">Isolated from Sangtian</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(591.484873 202.824936)">(1959 transfer boundary)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 235.909431)">5. 1999 Drainage-Capable Stations</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 244.791454)">(Miaojing, Genglou &amp; Shengxi)</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(301.916197 236.147663)">Explicit pairing</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(300.813838 244.189496)">(3 rel.*, 5 rows)</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(446.462752 232.126486)">1991/95 town</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(448.082267 240.168318)">mobilization;</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(443.827767 248.21015)">dispatch unrec.</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(589.101139 232.126747)">Zhoushi 1999 town breach</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(591.36867 240.168579)">(town context, not polder</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(602.391741 248.210412)">station attribution)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 277.273991)">6. Pure-Irrigation Stations</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 286.156014)">(Miaojing 1999; Sangtian village)</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(301.916197 277.512223)">Explicit pairing</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(300.813838 285.554055)">(2 rel.*, 2 rows)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(440.168416 273.491569)">Miaojing 6/7 coll.;</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(439.544478 281.533401)">Sangtian 4 village</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(435.590955 289.574709)">(1999 status unrec.)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(593.559256 277.512223)">No independent yield or</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(597.713256 285.554055)">water-efficiency audit</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 318.63855)">7. Zhoushi Dual-Scale Cost Panel</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 327.520574)">(1989–1999 nominal fee vs. kWh/mu)</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(300.74108 318.876783)">Ledger fact + 1</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(288.491072 326.918615)">candidate link (2 rows)</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(450.42622 318.876783)">Tariff edicts</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(450.534572 326.918615)">unrecorded</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(586.514311 314.855867)">Observed +0.12/+0.03/0.00</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(587.1796 322.897699)">nominal spread vs. kWh/mu</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(591.291202 330.939531)">(pricing cause candidate)</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 360.00311)">8. Routine O&amp;M &amp; Canal Custody</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(15.77088 368.885133)">(Shengpu/Zhoushi; cross-county Qingpu)</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(300.699728 360.241342)">Upper-tier rules</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(302.488837 368.283174)">(4 rel., 4 rows)</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(436.254673 356.220426)">Shengpu ditch O&amp;M</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(435.954744 364.262258)">&amp; 52 sluices (1999);</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(446.978861 372.30409)">Zhoushi rules</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(594.738038 356.220426)">Cross-county evidence:</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(593.8796 364.262258)">Qingpu 2000 off-season</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(588.871873 372.30409)">neglect/theft (145 polders)</text>
+   </g>
+   <g id="text_37">
+    <text style="font-style: italic; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #4a5568" transform="translate(10.7712 391.054138)">*Summarizes 18 unique historical core relations (13 explicit, 4 bounded-scope, 1 candidate) expanding to 26 paired rows (Miaojing station relation spans Groups 5 &amp; 6).</text>
+    <text style="font-style: italic; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #4a5568" transform="translate(10.7712 399.336025)">Dashed cells denote unrecorded archival evidence rather than low institutional fit; complete ID-level crosswalk in Supplementary Table S5.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paae79d3a3e">
+   <rect x="7.2" y="7.2" width="714.24" height="399.168"/>
+  </clipPath>
+ </defs>
+</svg>

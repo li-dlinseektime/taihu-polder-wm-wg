@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="750.96pt" height="374.76pt" viewBox="0 0 750.96 374.76" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T14:11:07.625604</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 374.76 
+L 750.96 374.76 
+L 750.96 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.98496 268.751613 
+L 427.77576 268.751613 
+Q 434.4048 268.751613 434.4048 263.520581 
+L 434.4048 24.055548 
+Q 434.4048 18.824516 427.77576 18.824516 
+L 18.98496 18.824516 
+Q 12.35592 18.824516 12.35592 24.055548 
+L 12.35592 263.520581 
+Q 12.35592 268.751613 18.98496 268.751613 
+z
+" clip-path="url(#p37044f008d)" style="fill: #eef5fb; stroke: #2b6cb0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 33.71616 256.545871 
+L 413.04456 256.545871 
+Q 419.6736 256.545871 419.6736 251.314839 
+L 419.6736 90.31529 
+Q 419.6736 85.084258 413.04456 85.084258 
+L 33.71616 85.084258 
+Q 27.08712 85.084258 27.08712 90.31529 
+L 27.08712 251.314839 
+Q 27.08712 256.545871 33.71616 256.545871 
+z
+" clip-path="url(#p37044f008d)" style="fill: #dcebf7; stroke: #2c5282; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 49.92048 246.083806 
+L 396.84024 246.083806 
+Q 403.46928 246.083806 403.46928 240.852774 
+L 403.46928 165.293419 
+Q 403.46928 160.062387 396.84024 160.062387 
+L 49.92048 160.062387 
+Q 43.29144 160.062387 43.29144 165.293419 
+L 43.29144 240.852774 
+Q 43.29144 246.083806 49.92048 246.083806 
+z
+" clip-path="url(#p37044f008d)" style="fill: #fef5e7; stroke: #c05621; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 18.98496 358.841613 
+L 427.77576 358.841613 
+Q 434.4048 358.841613 434.4048 353.610581 
+L 434.4048 280.376129 
+Q 434.4048 275.145097 427.77576 275.145097 
+L 18.98496 275.145097 
+Q 12.35592 275.145097 12.35592 280.376129 
+L 12.35592 353.610581 
+Q 12.35592 358.841613 18.98496 358.841613 
+z
+" clip-path="url(#p37044f008d)" style="fill: #f0fff4; stroke: #2f855a; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 459.44784 148.437871 
+L 731.97504 148.437871 
+Q 738.60408 148.437871 738.60408 143.206839 
+L 738.60408 24.055548 
+Q 738.60408 18.824516 731.97504 18.824516 
+L 459.44784 18.824516 
+Q 452.8188 18.824516 452.8188 24.055548 
+L 452.8188 143.206839 
+Q 452.8188 148.437871 459.44784 148.437871 
+z
+" clip-path="url(#p37044f008d)" style="fill: #f7fafc; stroke: #2b6cb0; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 459.44784 256.545871 
+L 731.97504 256.545871 
+Q 738.60408 256.545871 738.60408 251.314839 
+L 738.60408 160.643613 
+Q 738.60408 155.412581 731.97504 155.412581 
+L 459.44784 155.412581 
+Q 452.8188 155.412581 452.8188 160.643613 
+L 452.8188 251.314839 
+Q 452.8188 256.545871 459.44784 256.545871 
+z
+" clip-path="url(#p37044f008d)" style="fill: #fff5f5; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #c53030; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 459.44784 358.841613 
+L 731.97504 358.841613 
+Q 738.60408 358.841613 738.60408 353.610581 
+L 738.60408 268.751613 
+Q 738.60408 263.520581 731.97504 263.520581 
+L 459.44784 263.520581 
+Q 452.8188 263.520581 452.8188 268.751613 
+L 452.8188 353.610581 
+Q 452.8188 358.841613 459.44784 358.841613 
+z
+" clip-path="url(#p37044f008d)" style="fill: #faf5ff; stroke-dasharray: 1.4,2.31; stroke-dashoffset: 0; stroke: #6b46c1; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e4e8c" x="24.14088" y="34.517613" transform="rotate(-0 24.14088 34.517613)">TIER 1: Qingsong Grand Control Zone (Primary Control Envelope)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="24.14088" y="47.885806" transform="rotate(-0 24.14088 47.885806)">• Regional flood-control zone covering northwestern Baihe Town</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="24.14088" y="60.382161" transform="rotate(-0 24.14088 60.382161)">• Wusong River perimeter: 2 district-managed + 16 town-managed control pump-gates</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="24.14088" y="72.878516" transform="rotate(-0 24.14088 72.878516)">• Town totals (§2.3.1): 17,770 mu controlled area; 19 pump-gates (30 units, 30.55 m³/s); 53.3 km dikes</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a365d" x="38.87208" y="100.777355" transform="rotate(-0 38.87208 100.777355)">TIER 2: Jiangping Polder (Secondary Polder)  [Pre-Drawdown: 3.00 m]</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="38.87208" y="114.145548" transform="rotate(-0 38.87208 114.145548)">• Largest secondary polder in Baihe: 11,486 mu (= 765.73 ha) in 2026 official plan</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="38.87208" y="126.641903" transform="rotate(-0 38.87208 126.641903)">• Prescribed trigger (§4.4.2): Start pumps to pre-draw interior water level at 3.00 m</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="38.87208" y="139.138258" transform="rotate(-0 38.87208 139.138258)">• Contrast: 5 smaller Qingsong Tier-2 polders (Hongqi, Caijiabang, Xugou, Weilou,</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="38.87208" y="151.634613" transform="rotate(-0 38.87208 151.634613)">  Zhoujing) trigger pre-drawdown earlier at 2.90 m due to smaller channel storage</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9c4221" x="55.0764" y="175.755484" transform="rotate(-0 55.0764 175.755484)">TIER 3: Renzi Polder (Nested Inside Jiangping)  [Pump Start: 2.80 m]</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="55.0764" y="189.123677" transform="rotate(-0 55.0764 189.123677)">• Spans Jiangnan &amp; Taiping villages; low ground elevation 2.9–3.2 m</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="55.0764" y="201.620032" transform="rotate(-0 55.0764 201.620032)">• Localized inner waterlogging risk prior to external river warning stages</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="55.0764" y="214.116387" transform="rotate(-0 55.0764 214.116387)">• Prescribed trigger (§4.4.2): Start pumps when Jiangping interior level reaches 2.8 m</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="55.0764" y="226.612742" transform="rotate(-0 55.0764 226.612742)">• Outside automatic scope of Shanghai 2023 Voluntary Guidelines (Tier-1 &amp; Tier-2 only)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #22543d" x="24.14088" y="290.838194" transform="rotate(-0 24.14088 290.838194)">Cross-Boundary &amp; Outer-Zone Polders (§4.4.2, Baihe 2026 Plan)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="24.14088" y="304.206387" transform="rotate(-0 24.14088 304.206387)">• 2 Baihe Tier-2 polders physically inside Jiangsu Huaqiao Grand Polder → operated by</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="24.14088" y="316.702742" transform="rotate(-0 24.14088 316.702742)">  Jiangsu Province under a bilateral joint flood-control agreement</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="24.14088" y="329.199097" transform="rotate(-0 24.14088 329.199097)">• 1 Tier-2 polder (Zhupu, 268 mu) outside Qingsong closes gates when Dongdaying pumps</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="24.14088" y="341.695452" transform="rotate(-0 24.14088 341.695452)">• Internal document discrepancy retained: §2.3.1 cites 8 Tier-2 polders vs. §4.4.2 lists 9</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a365d" x="464.60376" y="34.517613" transform="rotate(-0 464.60376 34.517613)">Prescribed Governance Chain (Qingbai Fu [2026] No. 15)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="47.885806" transform="rotate(-0 464.60376 47.885806)">• District tier: Qingpu District Flood Control HQ</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="60.382161" transform="rotate(-0 464.60376 60.382161)">  (receives town plan revisions &amp; filings, §8.4.1–8.4.2)</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="72.878516" transform="rotate(-0 464.60376 72.878516)">• Town lead: Baihe Urban Construction Center</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="85.374871" transform="rotate(-0 464.60376 85.374871)">  guides polder drainage, monitors Xiaozhaotun Port</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="97.871226" transform="rotate(-0 464.60376 97.871226)">  (2.8 / 3.0 / 3.2 m alerts), triggers pre-drawdown</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="110.367581" transform="rotate(-0 464.60376 110.367581)">• Village tier: Village flood leads execute directives</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="122.863935" transform="rotate(-0 464.60376 122.863935)">• Realization state: Prescribed rule (no dispatch logs)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b2c2c" x="464.60376" y="171.105677" transform="rotate(-0 464.60376 171.105677)">Superseded 2022 Official Plan (Unarchived)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="184.473871" transform="rotate(-0 464.60376 184.473871)">• Qingbai Fu [2022] No. 12 was formally promulgated</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="196.970226" transform="rotate(-0 464.60376 196.970226)">  (22 Jun 2022) but portal URLs now return HTTP 404</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="209.466581" transform="rotate(-0 464.60376 209.466581)">• Unarchived 2022-only clauses excluded from findings:</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="221.962935" transform="rotate(-0 464.60376 221.962935)">  - 11,204 mu figure (vs. 11,486 mu in 2026 PDF)</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="234.45929" transform="rotate(-0 464.60376 234.45929)">  - Taiping Village dedicated manager &amp; Water Station</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="246.955645" transform="rotate(-0 464.60376 246.955645)">    filing wording (absent from archived 2026 PDF)</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #553c9a" x="464.60376" y="279.213677" transform="rotate(-0 464.60376 279.213677)">Jiangping Reported Area Across Four Documents</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="292.581871" transform="rotate(-0 464.60376 292.581871)">• End-1999 pre-consolidation baseline (Gazetteer):</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="305.078226" transform="rotate(-0 464.60376 305.078226)">  746.93 ha (≈11,204 mu; regional total area, p. 182)</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="317.574581" transform="rotate(-0 464.60376 317.574581)">• 2022 official plan (HTTP 404): 11,204 mu (unarchived)</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="330.070935" transform="rotate(-0 464.60376 330.070935)">• 2023 planning opinion: 7.82 km² (11,730 mu)</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="342.56729" transform="rotate(-0 464.60376 342.56729)">• 2026 official plan (archived): 11,486 mu (765.73 ha)</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7.05px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2d3748" x="464.60376" y="355.063645" transform="rotate(-0 464.60376 355.063645)">→ Shared name does not imply static surveyed boundary</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 452.292005 88.571613 
+Q 443.611527 88.571613 436.719904 88.571613 
+" style="fill: none; stroke: #2b6cb0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 440.719904 90.571613 
+L 436.719904 88.571613 
+L 440.719904 86.571613 
+" style="fill: none; stroke: #2b6cb0; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 453.064934 125.025937 
+Q 436.246623 146.693649 420.250952 167.30152 
+" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #2c5282; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 424.283509 165.368005 
+L 420.250952 167.30152 
+L 421.123674 162.915365 
+" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #2c5282; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p37044f008d">
+   <rect x="7.2" y="7.2" width="736.56" height="360.36"/>
+  </clipPath>
+ </defs>
+</svg>

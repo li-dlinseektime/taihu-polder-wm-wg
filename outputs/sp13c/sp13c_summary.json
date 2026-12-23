@@ -1,0 +1,94 @@
+{
+  "stage": "SP-13C",
+  "baseline_branch": "sp-13b-manuscript-v3",
+  "baseline_sha": "847f5fdf8cc8601e22e43c81b3531dc44bd4cb57",
+  "peer_reviews_audited": 3,
+  "peer_reviews_list": [
+    "SP-12A_PEER_REVIEW-dsh.md (DeepSeek)",
+    "sp_12a_independent_peer_review-neon.md (Gemini Neon)",
+    "SP-12A_INDEPENDENT_SCIENTIFIC_PEER_REVIEW-6.3astray.md (GPT)"
+  ],
+  "relation_recomputation": {
+    "total_db_rows": 55,
+    "core_relations_total": 25,
+    "core_relations_by_class": {
+      "explicit": 16,
+      "bounded_scope": 5,
+      "candidate": 4
+    },
+    "expanded_paired_rows_total": 37,
+    "expanded_rows_by_class": {
+      "paired_explicit": 24,
+      "paired_bounded_scope": 5,
+      "paired_candidate": 8,
+      "wm_only_unpaired": 13,
+      "wg_only_unpaired": 5
+    },
+    "historical_unique_relations": 18,
+    "contemporary_unique_relations": 7,
+    "historical_paired_rows_by_class": {
+      "paired_bounded_scope": 4,
+      "paired_candidate": 2,
+      "paired_explicit": 20
+    },
+    "contemporary_paired_rows_by_class": {
+      "paired_bounded_scope": 1,
+      "paired_candidate": 6,
+      "paired_explicit": 4
+    },
+    "contextual_out_of_db_docs": 3,
+    "baihe_2026_verified_relations": 3
+  },
+  "scientific_corrections_logged": 8,
+  "v3_1_figures_count": 9,
+  "v3_1_figures": {
+    "fig1_study_area": {
+      "svg": "outputs/sp13c/figures/fig1_study_area.svg",
+      "pdf": "outputs/sp13c/figures/fig1_study_area.pdf",
+      "png": "outputs/sp13c/figures/fig1_study_area.png"
+    },
+    "fig2_historical_evolution": {
+      "svg": "outputs/sp13c/figures/fig2_historical_evolution.svg",
+      "pdf": "outputs/sp13c/figures/fig2_historical_evolution.pdf",
+      "png": "outputs/sp13c/figures/fig2_historical_evolution.png"
+    },
+    "fig3_regional_transformation": {
+      "svg": "outputs/sp13c/figures/fig3_regional_transformation.svg",
+      "pdf": "outputs/sp13c/figures/fig3_regional_transformation.pdf",
+      "png": "outputs/sp13c/figures/fig3_regional_transformation.png"
+    },
+    "fig4_jiangping_event": {
+      "svg": "outputs/sp13c/figures/fig4_jiangping_event.svg",
+      "pdf": "outputs/sp13c/figures/fig4_jiangping_event.pdf",
+      "png": "outputs/sp13c/figures/fig4_jiangping_event.png"
+    },
+    "fig5_cross_case_profiles": {
+      "svg": "outputs/sp13c/figures/fig5_cross_case_profiles.svg",
+      "pdf": "outputs/sp13c/figures/fig5_cross_case_profiles.pdf",
+      "png": "outputs/sp13c/figures/fig5_cross_case_profiles.png"
+    },
+    "figs1_external_hydrodynamic_model": {
+      "svg": "outputs/sp13c/figures/figs1_external_hydrodynamic_model.svg",
+      "pdf": "outputs/sp13c/figures/figs1_external_hydrodynamic_model.pdf",
+      "png": "outputs/sp13c/figures/figs1_external_hydrodynamic_model.png"
+    },
+    "fig6_historical_wm_wg_synthesis": {
+      "svg": "outputs/sp13c/figures/fig6_historical_wm_wg_synthesis.svg",
+      "pdf": "outputs/sp13c/figures/fig6_historical_wm_wg_synthesis.pdf",
+      "png": "outputs/sp13c/figures/fig6_historical_wm_wg_synthesis.png"
+    },
+    "fig7_contemporary_mechanisms": {
+      "svg": "outputs/sp13c/figures/fig7_contemporary_mechanisms.svg",
+      "pdf": "outputs/sp13c/figures/fig7_contemporary_mechanisms.pdf",
+      "png": "outputs/sp13c/figures/fig7_contemporary_mechanisms.png"
+    },
+    "fig8_baihe_nested_governance": {
+      "svg": "outputs/sp13c/figures/fig8_baihe_nested_governance.svg",
+      "pdf": "outputs/sp13c/figures/fig8_baihe_nested_governance.pdf",
+      "png": "outputs/sp13c/figures/fig8_baihe_nested_governance.png"
+    }
+  },
+  "author_verification_items_total": 7,
+  "human_verified_count": 0,
+  "local_html_workbench": "C:/Users/tmpph/.gemini/antigravity/brain/cbe42285-3d3f-44d4-9faf-6f87a4d1f6b6/scratch/sp13b_author_verification_pack/AUTHOR_VERIFICATION_WORKBENCH_LOCAL.html"
+}
