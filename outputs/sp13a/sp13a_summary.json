@@ -1,0 +1,39 @@
+{
+  "stage": "SP-13A",
+  "baseline_branch": "sp-11c-manuscript-refinement",
+  "baseline_sha": "237e1885246111934c767a6b6cae73a624e46056",
+  "literature_verified_count": 5,
+  "literature_full_text_verified": 3,
+  "baihe_2022_status": "http_404_removed_online_readable_not_archived",
+  "baihe_2026_status": "full_pdf_verified_online",
+  "baihe_2026_pdf_sha256": "2f78366e4ab092ac70dfcea525a55e673935f6dd9d57f3277da5c607823487ab",
+  "stations_1999_total_listed": 31,
+  "stations_1999_active": 30,
+  "zhoushi_panel_years": 11,
+  "correction_register_entries": 6,
+  "reconciliation_entries": 33,
+  "author_verification_items": 9,
+  "figures": {
+    "fig_sp13a_baihe_nested_governance": {
+      "svg": "outputs/sp13a/figures/fig_sp13a_baihe_nested_governance.svg",
+      "pdf": "outputs/sp13a/figures/fig_sp13a_baihe_nested_governance.pdf",
+      "png": "outputs/sp13a/figures/fig_sp13a_baihe_nested_governance.png"
+    },
+    "fig_sp13a_fig5_calibrated": {
+      "svg": "outputs/sp13a/figures/fig_sp13a_fig5_calibrated.svg",
+      "pdf": "outputs/sp13a/figures/fig_sp13a_fig5_calibrated.pdf",
+      "png": "outputs/sp13a/figures/fig_sp13a_fig5_calibrated.png"
+    },
+    "fig_sp13a_fig6_calibrated": {
+      "svg": "outputs/sp13a/figures/fig_sp13a_fig6_calibrated.svg",
+      "pdf": "outputs/sp13a/figures/fig_sp13a_fig6_calibrated.pdf",
+      "png": "outputs/sp13a/figures/fig_sp13a_fig6_calibrated.png"
+    },
+    "fig_sp13a_fig7_calibrated": {
+      "svg": "outputs/sp13a/figures/fig_sp13a_fig7_calibrated.svg",
+      "pdf": "outputs/sp13a/figures/fig_sp13a_fig7_calibrated.pdf",
+      "png": "outputs/sp13a/figures/fig_sp13a_fig7_calibrated.png"
+    }
+  },
+  "human_verified_count": 0
+}
