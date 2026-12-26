@@ -1,7 +1,7 @@
 # SP-15B｜Incremental Author Verification Package (Newly Elevated Core Evidence Only)
 
 - **Scope:** Covers **ONLY** the 5 newly added or newly elevated core institutional evidence items (`NVPK_01`–`NVPK_05`) introduced during SP-15A/SP-15B. Does **not** repeat the 7 primary-source packages (`VPK_01`–`VPK_07`) already completed and signed off by the author (`7/7`, 0 numeric discrepancies).
-- **Verification Status Policy:** All 5 items below are honestly set to **`pending_author_verification`** until the author inspects the local original-page renders and signs off. None are pre-marked as `human_verified`.
+- **Verification Status:** **CLOSED (`5/5 human_verified_complete`, 2026-12-26T09:41:41Z)** based directly on the author's exported sign-off file (`sp15b_incremental_author_signoff.json`, 0 factual discrepancies). Combined with the prior `7/7` baseline sign-off (`VPK_01`–`VPK_07`), all **`12/12` primary-source packages** in `MANUSCRIPT_v4_EN.md` are human-verified by the author. Manuscript-scoping self-check items (`NVPK_02` #3 and `NVPK_03` #2, flagged by the author as manuscript-level checks) were independently audited against `MANUSCRIPT_v4_EN.md` with 100% compliance.
 - **Local Visual Workbench (Copyright-Safe, Local Disk Only — NOT Pushed to GitHub):**  
   `E:\RISILIENCE RESEARCH desktop\SPAPER\SP15B_Incremental_Author_Verification_Pack\INDEX_SP15B_INCREMENTAL_VERIFICATION.html`
 - **Machine-Readable Queue:** `outputs/sp15b/sp15b_incremental_verification_queue.csv`
@@ -12,11 +12,11 @@
 
 | Pack ID | Priority | Primary Source | Exact Pages | Manuscript v4 Anchor | Local Page Scans | Status |
 | :--- | :---: | :--- | :--- | :--- | :---: | :---: |
-| **`NVPK_01`** | **P0** | `H00-03_周市镇志.pdf` | Printed pp. 154–155 (PDF pp. 188–189) | §4.3.1, §4.3.2, §4.3.3, Fig. 5C, Fig. 6, Table 3 | 2 PNGs | `pending_author_verification` |
-| **`NVPK_02`** | **P0** | `H00-02_青浦水利志_XFZ35565.pdf` | Printed pp. 303–304 (PDF pp. 339–340) | §4.3.1, Fig. 6, Table 3 | 2 PNGs | `pending_author_verification` |
-| **`NVPK_03`** | **P0** | `Baihe 2026 Official Emergency Plan PDF (Qingbai Fu [2026] No. 15)` | PDF pp. 4, 6, 11, 14, 24, 28, 31 (newly elevated authority/dispatch/fiscal clauses) | §4.4, Table 3, Fig. 6, Fig. 7 | 7 PNGs | `pending_author_verification` |
-| **`NVPK_04`** | **P0** | `吴江长三角生态绿色一体化发展示范区圩区工程管理思考_崔昊杰.pdf (Cui & Sun, 2022)` | Printed pp. 66–67 (PDF pp. 2–3) | §1, §4.4, §5.1, Table 3, Fig. 6 | 2 PNGs | `pending_author_verification` |
-| **`NVPK_05`** | **P1** | `V01_胜浦镇志_水利.html (SIP Digital Archive)` | Section 4 Management Agency (B94–B101, verbatim digital archive text) | §4.3.1, Fig. 6, Table 3 | 0 PNGs | `pending_author_verification` |
+| **`NVPK_01`** | **P0** | `H00-03_周市镇志.pdf` | Printed pp. 154–155 (PDF pp. 188–189) | §4.3.1, §4.3.2, §4.3.3, Fig. 5C, Fig. 6, Table 3 | 2 PNGs | `human_verified_complete` |
+| **`NVPK_02`** | **P0** | `H00-02_青浦水利志_XFZ35565.pdf` | Printed pp. 303–304 (PDF pp. 339–340) | §4.3.1, Fig. 6, Table 3 | 2 PNGs | `human_verified_complete` |
+| **`NVPK_03`** | **P0** | `Baihe 2026 Official Emergency Plan PDF (Qingbai Fu [2026] No. 15)` | PDF pp. 4, 6, 11, 14, 24, 28, 31 (newly elevated authority/dispatch/fiscal clauses) | §4.4, Table 3, Fig. 6, Fig. 7 | 7 PNGs | `human_verified_complete` |
+| **`NVPK_04`** | **P0** | `吴江长三角生态绿色一体化发展示范区圩区工程管理思考_崔昊杰.pdf (Cui & Sun, 2022)` | Printed pp. 66–67 (PDF pp. 2–3) | §1, §4.4, §5.1, Table 3, Fig. 6 | 2 PNGs | `human_verified_complete` |
+| **`NVPK_05`** | **P1** | `V01_胜浦镇志_水利.html (SIP Digital Archive)` | Section 4 Management Agency (B94–B101, verbatim digital archive text) | §4.3.1, Fig. 6, Table 3 | 0 PNGs | `human_verified_complete` |
 
 ### NVPK_01 (P0) — `H00-03_周市镇志.pdf` (Printed pp. 154–155 (PDF pp. 188–189))
 - **Manuscript v4 Anchor:** §4.3.1, §4.3.2, §4.3.3, Fig. 5C, Fig. 6, Table 3

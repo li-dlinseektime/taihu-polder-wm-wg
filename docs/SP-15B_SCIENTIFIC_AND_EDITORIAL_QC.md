@@ -3,7 +3,7 @@
 - **Stage:** SP-15B (`sp-15b-manuscript-v4`)
 - **Evaluated Draft:** `docs/MANUSCRIPT_v4_EN.md`
 - **Comparison Baseline:** `docs/MANUSCRIPT_v3.1_EN.md` (SP-13C) & `sp-15a-claim-synthesis-pilot` (`296aefdeed59c86c8a78fa8151414568baf7fa03`)
-- **Status:** Scientifically reconstructed, visually verified, and programmatically audited; **final author and supervisor sign-off on the 5 newly elevated incremental evidence packages (`NVPK_01`–`NVPK_05`) remains an explicit acceptance gate prior to submission.**
+- **Status:** Scientifically reconstructed, visually verified, programmatically audited, and **author primary-source verification is now 100% closed (`7/7` baseline + `5/5` SP-15B incremental = `12/12` packages signed off by author on 2026-12-26 with `0` numeric discrepancies)**; full-manuscript author and supervisor prose review precedes target-journal submission.
 
 ---
 
@@ -21,7 +21,7 @@
 | **Monetary Unit-Conversion Traps (`1173.34` or `493.50 million`)** | N/A | **0** (`11.73M CNY` & `4.94M CNY` [42.1%] verified) | **PASS** (see Erratum §2 below) |
 | **Observation-Cutoff Slips (`2011–2028` as observed window)** | Present | **0** (`2026` cutoff; `2027–28` future contract; `2035` plan) | **PASS** |
 | **Main / Supplementary Figures Built & Visually Inspected** | 8 Main + 1 Supp | **7 Main + 3 Supp (30 SVG/PDF/PNG files + contact sheet)** | **PASS (zero overlap, zero clipping after polish)** |
-| **Human Verification Status (Honest Disclosure)** | `7/7` baseline complete | **`7/7` baseline complete + `5/5` incremental (`NVPK_01`–`NVPK_05`) `pending_author_verification`** | **PASS (zero premature `human_verified` marking)** |
+| **Human Verification Status (Honest Disclosure)** | `7/7` baseline complete | **`7/7` baseline + `5/5` incremental (`NVPK_01`–`NVPK_05`) = `12/12` `human_verified_complete` (2026-12-26, 0 numeric discrepancies)** | **PASS (sourced directly from author-exported `sp15b_incremental_author_signoff.json`)** |
 
 ---
 
@@ -58,6 +58,6 @@ All modified and newly created figures were rendered to editable SVG, vector PDF
 
 - **Local Stable Directory (Copyrighted Scans Excluded from GitHub):**  
   `E:\RISILIENCE RESEARCH desktop\SPAPER\SP15B_Incremental_Author_Verification_Pack\INDEX_SP15B_INCREMENTAL_VERIFICATION.html`
-- **Coverage:** Strictly limited to the **5 newly elevated core evidence packages (`NVPK_01`–`NVPK_05`)** with **13 newly rendered high-resolution original-page PNG scans** (`0` broken links; `5/5` default radio state = `pending`; JS `exportJSON()` / `exportCSV()` verified).
+- **Coverage & Real Sign-Off Closure:** Strictly limited to the **5 newly elevated core evidence packages (`NVPK_01`–`NVPK_05`)** with **13 newly rendered high-resolution original-page PNG scans** (`0` broken links; JS `exportJSON()` / `exportCSV()` verified). On **2026-12-26 (`09:41:41 UTC`)**, the author exported `sp15b_incremental_author_signoff.json` marking **`5/5` packages `approved`** (`0` factual discrepancies). Two checklist items asking about internal manuscript scoping (`NVPK_02` #3 and `NVPK_03` #2) were properly flagged by the author as manuscript self-checks and independently verified against `MANUSCRIPT_v4_EN.md` (`100%` compliant).
 - **Non-Duplication:** Does NOT ask the author to re-verify the already completed `VPK_01`–`VPK_07` (`7/7` signed off in SP-13C).
 - **Copyright & Repository Hygiene:** `0` copyrighted scan PNGs (`VPK_*.png` / `NVPK_*.png`) exist anywhere inside the Git repository; frozen manuscripts (`v1`–`v3.1`), frozen `data/`, prior SP-13C/SP-14A/SP-15A deliverables, and `main` remain 100% unmodified.

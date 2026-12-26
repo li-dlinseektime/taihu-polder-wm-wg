@@ -108,13 +108,14 @@ class TestSP15BDeliverables(unittest.TestCase):
             self.assertIn(tok, body, f"Uncited reference token '{tok}' from: {r[:80]}")
             self.assertIn(yr, body, f"Missing year '{yr}' for reference: {r[:80]}")
 
-    def test_incremental_verification_queue_honest_pending_and_no_scans_in_repo(self):
+    def test_incremental_verification_queue_signed_off_and_no_scans_in_repo(self):
         q_path = REPO_ROOT / "outputs/sp15b/sp15b_incremental_verification_queue.csv"
         with q_path.open(encoding="utf-8-sig", newline="") as f:
             rows = list(csv.DictReader(f))
         self.assertEqual([r["pack_id"] for r in rows], ["NVPK_01", "NVPK_02", "NVPK_03", "NVPK_04", "NVPK_05"])
         for r in rows:
-            self.assertEqual(r["verification_status"], "pending_author_verification", f"{r['pack_id']} must not be pre-marked human_verified!")
+            self.assertEqual(r["verification_status"], "human_verified_complete")
+            self.assertEqual(r["author_signoff_timestamp_utc"], "2026-12-26T09:41:41.449Z")
 
         # Zero copyrighted scan PNGs anywhere inside the Git repository
         self.assertEqual(list(REPO_ROOT.rglob("NVPK_*.png")), [])
