@@ -1,0 +1,19 @@
+﻿site_id,label_short,category,precision_tier,lat,lon,osm_ref,period_scope
+S_JP,"Jiangping
+(Zhaotun, Qingpu)",historical_core,approximate_town_centroid,31.2583,121.0777,"node/14165420338 (Zhaotun, Qingpu)",1999-2000
+S_SX,"Shengxi
+(Shengpu, Suzhou)",historical_core,approximate_town_centroid,31.3064,120.8172,relation/7363883 (Shengpu Subdistrict),1958-1999
+S_ZS,"Miaojing & Genglou
+(Zhoushi, Kunshan)",historical_core,approximate_town_centroid,31.4844,120.9378,"node/1919072105 (Zhoushi Town, Kunshan)",1956-1999
+S_ST,"Sangtian
+(Xietang, Suzhou)",historical_counterexample,approximate_town_centroid,31.2781,120.7841,node/4942585167 (Xietang Subdistrict),1950-1988
+S_YX,"Yunxi Urban Polder
+(Wujiang, Suzhou)",contemporary_mechanism,district_centroid,31.1415,120.6407,relation/4591879 (Wujiang District),2025
+S_LT,"Longtanbang
+(Xibei, Wuxi)",contemporary_mechanism,town_centroid,31.6677,120.4413,relation/17054658 (Xibei Town),2022-2024
+S_SIP,"Suzhou Industrial Park
+(Lot B & 5 urban polders)",contemporary_mechanism,district_centroid,31.3247,120.7193,relation/7363894 (SIP),2025-2028
+S_XZ,"Xiuzhou
+(Jiaxing, 2024 targets)",contemporary_mechanism,district_centroid,30.7668,120.7049,relation/4590588 (Xiuzhou District),2024
+S_SH,"Shanghai Municipality
+(2023 Guidelines / 2035 Plan)",contemporary_municipal,municipal_center,31.2313,121.47,relation/913067 (Shanghai),2023-2035

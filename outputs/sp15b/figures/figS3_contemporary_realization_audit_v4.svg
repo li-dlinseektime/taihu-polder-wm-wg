@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756.36pt" height="391.176pt" viewBox="0 0 756.36 391.176" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-26T15:38:08.687193</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 391.176 
+L 756.36 391.176 
+L 756.36 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 8.0586 56.189288 
+L 172.557 56.189288 
+L 172.557 33.712597 
+L 8.0586 33.712597 
+z
+" clip-path="url(#pa284e33808)" style="fill: #1e3a5f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 177.79104 56.189288 
+L 322.101 56.189288 
+L 322.101 33.712597 
+L 177.79104 33.712597 
+z
+" clip-path="url(#pa284e33808)" style="fill: #1e3a5f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 327.33504 56.189288 
+L 527.724 56.189288 
+L 527.724 33.712597 
+L 327.33504 33.712597 
+z
+" clip-path="url(#pa284e33808)" style="fill: #1e3a5f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 532.95804 56.189288 
+L 748.3014 56.189288 
+L 748.3014 33.712597 
+L 532.95804 33.712597 
+z
+" clip-path="url(#pa284e33808)" style="fill: #1e3a5f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 8.0586 99.413695 
+L 748.3014 99.413695 
+L 748.3014 60.511729 
+L 8.0586 60.511729 
+z
+" clip-path="url(#pa284e33808)" style="fill: #f8fafc; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 11.498112 96.820231 
+L 169.117488 96.820231 
+Q 169.865208 96.820231 169.865208 92.49779 
+L 169.865208 67.427634 
+Q 169.865208 63.105193 169.117488 63.105193 
+L 11.498112 63.105193 
+Q 10.750392 63.105193 10.750392 67.427634 
+L 10.750392 92.49779 
+Q 10.750392 96.820231 11.498112 96.820231 
+z
+" clip-path="url(#pa284e33808)" style="fill: #1e3a8a; fill-opacity: 0.12549; stroke: #1e3a8a; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 8.0586 142.638102 
+L 748.3014 142.638102 
+L 748.3014 103.736136 
+L 8.0586 103.736136 
+z
+" clip-path="url(#pa284e33808)" style="fill: #ffffff; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 11.498112 140.044637 
+L 169.117488 140.044637 
+Q 169.865208 140.044637 169.865208 135.722197 
+L 169.865208 110.652041 
+Q 169.865208 106.3296 169.117488 106.3296 
+L 11.498112 106.3296 
+Q 10.750392 106.3296 10.750392 110.652041 
+L 10.750392 135.722197 
+Q 10.750392 140.044637 11.498112 140.044637 
+z
+" clip-path="url(#pa284e33808)" style="fill: #0f766e; fill-opacity: 0.12549; stroke: #0f766e; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 8.0586 185.862508 
+L 748.3014 185.862508 
+L 748.3014 146.960542 
+L 8.0586 146.960542 
+z
+" clip-path="url(#pa284e33808)" style="fill: #f8fafc; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 11.498112 183.269044 
+L 169.117488 183.269044 
+Q 169.865208 183.269044 169.865208 178.946603 
+L 169.865208 153.876447 
+Q 169.865208 149.554007 169.117488 149.554007 
+L 11.498112 149.554007 
+Q 10.750392 149.554007 10.750392 153.876447 
+L 10.750392 178.946603 
+Q 10.750392 183.269044 11.498112 183.269044 
+z
+" clip-path="url(#pa284e33808)" style="fill: #0d9488; fill-opacity: 0.12549; stroke: #0d9488; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 8.0586 229.086915 
+L 748.3014 229.086915 
+L 748.3014 190.184949 
+L 8.0586 190.184949 
+z
+" clip-path="url(#pa284e33808)" style="fill: #ffffff; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 11.498112 226.493451 
+L 169.117488 226.493451 
+Q 169.865208 226.493451 169.865208 222.17101 
+L 169.865208 197.100854 
+Q 169.865208 192.778414 169.117488 192.778414 
+L 11.498112 192.778414 
+Q 10.750392 192.778414 10.750392 197.100854 
+L 10.750392 222.17101 
+Q 10.750392 226.493451 11.498112 226.493451 
+z
+" clip-path="url(#pa284e33808)" style="fill: #2563eb; fill-opacity: 0.12549; stroke: #2563eb; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 8.0586 272.311322 
+L 748.3014 272.311322 
+L 748.3014 233.409356 
+L 8.0586 233.409356 
+z
+" clip-path="url(#pa284e33808)" style="fill: #f8fafc; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 11.498112 269.717858 
+L 169.117488 269.717858 
+Q 169.865208 269.717858 169.865208 265.395417 
+L 169.865208 240.325261 
+Q 169.865208 236.00282 169.117488 236.00282 
+L 11.498112 236.00282 
+Q 10.750392 236.00282 10.750392 240.325261 
+L 10.750392 265.395417 
+Q 10.750392 269.717858 11.498112 269.717858 
+z
+" clip-path="url(#pa284e33808)" style="fill: #7c3aed; fill-opacity: 0.12549; stroke: #7c3aed; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 8.0586 315.535729 
+L 748.3014 315.535729 
+L 748.3014 276.633763 
+L 8.0586 276.633763 
+z
+" clip-path="url(#pa284e33808)" style="fill: #ffffff; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 11.498112 312.942264 
+L 169.117488 312.942264 
+Q 169.865208 312.942264 169.865208 308.619824 
+L 169.865208 283.549668 
+Q 169.865208 279.227227 169.117488 279.227227 
+L 11.498112 279.227227 
+Q 10.750392 279.227227 10.750392 283.549668 
+L 10.750392 308.619824 
+Q 10.750392 312.942264 11.498112 312.942264 
+z
+" clip-path="url(#pa284e33808)" style="fill: #d97706; fill-opacity: 0.12549; stroke: #d97706; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 8.0586 358.760136 
+L 748.3014 358.760136 
+L 748.3014 319.858169 
+L 8.0586 319.858169 
+z
+" clip-path="url(#pa284e33808)" style="fill: #f8fafc; stroke: #e2e8f0; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 11.498112 356.166671 
+L 169.117488 356.166671 
+Q 169.865208 356.166671 169.865208 351.844231 
+L 169.865208 326.774075 
+Q 169.865208 322.451634 169.117488 322.451634 
+L 11.498112 322.451634 
+Q 10.750392 322.451634 10.750392 326.774075 
+L 10.750392 351.844231 
+Q 10.750392 356.166671 11.498112 356.166671 
+z
+" clip-path="url(#pa284e33808)" style="fill: #dc2626; fill-opacity: 0.12549; stroke: #dc2626; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0f172a" x="8.0586" y="17.287322" transform="rotate(-0 8.0586 17.287322)">Supplementary Figure S3. Realization-State Audit of Contemporary Taihu Polder Documents (Observation Cutoff: 2026)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="90.3078" y="47.02938" transform="rotate(-0 90.3078 47.02938)">Realization State</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="249.94602" y="47.02938" transform="rotate(-0 249.94602 47.02938)">Evidence Provenance</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="427.52952" y="47.02938" transform="rotate(-0 427.52952 47.02938)">Contemporary Instruments (2011–2026 obs.)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="640.62972" y="47.02938" transform="rotate(-0 640.62972 47.02938)">Documented Scope &amp; Interpretive Limit</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e3a8a" x="90.3078" y="81.807325" transform="rotate(-0 90.3078 81.807325)">1. Statutory Baseline</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 77.648454)">Contextual Statute</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 85.810313)">(National decree)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 77.61469)">Taihu Basin Regulations</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 85.896038)">Arts. 39–40 &amp; 45 (Decree No. 604, 2011)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 77.682487)">Binding national framework; aggregate</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 85.724319)">1997–2020 trends do not test compliance</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 7.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0f766e" x="90.3078" y="125.031732" transform="rotate(-0 90.3078 125.031732)">2. Reported Consultation</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 120.872861)">Paired Database</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 129.03472)">(1 explicit rel., 1 row)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 120.838828)">Wujiang Yunxi Urban Polder</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 129.120714)">Post-Typhoon Co-may Review (Aug 2025)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 120.906894)">Single problem-triggered multi-tier review;</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 128.948726)">distinct from standing mechanism or dispatch</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 7.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0d9488" x="90.3078" y="168.256139" transform="rotate(-0 90.3078 168.256139)">3. Reported Repair Progress</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 164.097533)">Contextual Agency</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 172.258861)">Progress Report</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 164.063234)">Suzhou Industrial Park</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 172.345121)">31 Gate-Pump Stations (Mar 2025)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 164.131301)">60% of pre-flood repair work volume only</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 172.173133)">(automation reported separately; ≠ flood outcome)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 7.1px; font-family: 'DejaVu Sans'; fill: #2563eb" transform="translate(47.252402 207.219575)">4. Prescribed Rules &amp;</text>
+    <text style="font-weight: 700; font-size: 7.1px; font-family: 'DejaVu Sans'; fill: #2563eb" transform="translate(51.957816 215.741516)">    Technical Guides</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 207.321674)">1 explicit DB rel. + Guide</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 215.483534)">+ Baihe 2026 PDF (3 rel.)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 207.287641)">Shanghai 2023 Voluntary Guide,</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 215.569528)">Wuxi Xibei 2022, Baihe 2026 Plan*</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 207.355708)">Formal dispatch triggers &amp; nested duties</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 215.39754)">(Shanghai guide voluntary); execution logs unrec.</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 7.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #7c3aed" x="90.3078" y="254.704952" transform="rotate(-0 90.3078 254.704952)">5. Ex-Ante Plans &amp; Budgets</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 250.546081)">1 bounded-scope DB rel.</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 258.707941)">+ Contextual Budget</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 250.512048)">Shanghai 2023–35 Plan (+15.48% water)</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 258.793935)">&amp; Jiaxing Xiuzhou 2024 Targets</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 250.580114)">Pre-implementation 2035 spatial &amp; fiscal targets</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 258.621946)">(unverified realization ≠ non-execution)</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 7.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #d97706" x="90.3078" y="297.929359" transform="rotate(-0 90.3078 297.929359)">6. Signed Future Contract</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 293.770488)">Paired Database</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 301.932347)">(1 explicit rel., 2 rows)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 293.736455)">Suzhou Industrial Park Lot B O&amp;M</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 302.018341)">(33 facilities; 2027–2028 term)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 293.804521)">Contract signed Dec 2026 (13.82M CNY);</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 301.846353)">service execution falls in future 2027–2028 term</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 7.1px; font-family: 'DejaVu Sans'; fill: #dc2626" transform="translate(38.489448 336.892795)">7. Candidate / Unarchived</text>
+    <text style="font-weight: 700; font-size: 7.1px; font-family: 'DejaVu Sans'; fill: #dc2626" transform="translate(74.884714 345.414737)">    Links</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 336.994895)">Paired Database</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #334155" transform="translate(182.27736 345.156754)">(3 candidate rel., 6 rows)</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 336.960862)">Shanghai 2023→Jiangping scope;</text>
+    <text style="font-weight: 700; font-size: 6.9px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(331.82136 345.242748)">Xibei Flood–EOD; Baihe 2022 Official Plan†</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 337.028928)">Scope-candidate links &amp; formerly issued 2022</text>
+    <text style="font-size: 6.7px; font-family: 'DejaVu Sans'; fill: #374151" transform="translate(537.44436 345.07076)">plan (HTTP 404, unarchived); excl. from findings</text>
+   </g>
+   <g id="text_34">
+    <text style="font-style: italic; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #4a5568" transform="translate(8.0586 370.913747)">*Observation cutoff is 2026 (SIP Lot B covers future 2027–2028 term; Shanghai Plan targets 2035). †Qingbai Fu [2022] No. 12 was formally issued then removed online (HTTP 404).</text>
+    <text style="font-style: italic; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #4a5568" transform="translate(8.0586 379.075607)">Covers all 7 contemporary DB relations (11 rows) + 3 contextual documents + 3 Baihe 2026 relations (Table S5).</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa284e33808">
+   <rect x="4.32" y="4.32" width="747.72" height="382.536"/>
+  </clipPath>
+ </defs>
+</svg>
