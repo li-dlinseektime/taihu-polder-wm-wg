@@ -1,0 +1,66 @@
+{
+  "source_manuscript": "docs/MANUSCRIPT_v4.1_EN.md",
+  "total_source_blocks": 222,
+  "pre_ref_blocks_translated": 159,
+  "en_paragraphs_and_items": 118,
+  "zh_paragraphs_and_items": 118,
+  "tables_checked": [
+    {
+      "block_id": "B063",
+      "rows": 8,
+      "cols": 5,
+      "cells": 40
+    },
+    {
+      "block_id": "B075",
+      "rows": 6,
+      "cols": 5,
+      "cells": 30
+    },
+    {
+      "block_id": "B106",
+      "rows": 6,
+      "cols": 6,
+      "cells": 36
+    },
+    {
+      "block_id": "B120",
+      "rows": 6,
+      "cols": 3,
+      "cells": 18
+    },
+    {
+      "block_id": "B124",
+      "rows": 4,
+      "cols": 4,
+      "cells": 16
+    }
+  ],
+  "total_table_cells_bilingual": 140,
+  "embedded_figures_count": 10,
+  "embedded_figures": [
+    "Fig. 1",
+    "Fig. 2",
+    "Fig. 3",
+    "Fig. 4",
+    "Fig. 5",
+    "Fig. 6",
+    "Fig. 7",
+    "Fig. S1",
+    "Fig. S2",
+    "Fig. S3"
+  ],
+  "references_preserved": 63,
+  "annotatable_blocks": 130,
+  "terminology_entries": 16,
+  "companion_notes_entries": 8,
+  "key_numeric_anchors_checked": 23,
+  "missing_numeric_anchors": [],
+  "bilingual_md_path": "docs/MANUSCRIPT_v4.1_BILINGUAL.md",
+  "reading_html_path": "outputs/sp15c/MANUSCRIPT_v4.1_READING_EDITION.html",
+  "reading_html_bytes": 11341577,
+  "local_author_copies": [
+    "E:\\RISILIENCE RESEARCH desktop\\SPAPER\\SP15C_Author_Ready_Edition\\MANUSCRIPT_v4.1_READING_EDITION.html",
+    "E:\\RISILIENCE RESEARCH desktop\\SPAPER\\SP15C_Author_Ready_Edition\\MANUSCRIPT_v4.1_EN.md"
+  ]
+}
