@@ -1,0 +1,32 @@
+﻿polder,town,station_name,year_snapshot,build_year,era_vs_1971,rebuild_or_note,raw_function_term,function_group,raw_ownership_term,ownership_group,operational_status,installed_kw,flow_m3s,irrigated_area_mu,evidence_id
+Shengxi Joint Polder,Shengpu Town (Wu County),Xiangyang (向阳),1999,1974,post_1971,1988 rebuild,纯灌,pure_irrigation,集体,collective,active,30.0,0.45,350,EV_H09
+Shengxi Joint Polder,Shengpu Town (Wu County),Hongqi (红旗),1999,1959,pre_1971,1963/78/87 rebuild,纯灌,pure_irrigation,国有,state,active,30.0,0.45,400,EV_H09
+Shengxi Joint Polder,Shengpu Town (Wu County),Wangfang (旺坊),1999,1974,post_1971,1986/98 rebuild,排灌结合,dual_drainage_irrigation,集体,collective,active,60.0,0.9,250,EV_H09
+Shengxi Joint Polder,Shengpu Town (Wu County),Yuejin (跃进),1999,1959,pre_1971,1981/83 rebuild,排灌结合,dual_drainage_irrigation,国有,state,active,140.0,2.45,650,EV_H09
+Shengxi Joint Polder,Shengpu Town (Wu County),Chuangxin (创新),1999,1977,post_1971,,纯灌,pure_irrigation,集体,collective,active,31.0,0.44,500,EV_H09
+Shengxi Joint Polder,Shengpu Town (Wu County),Shengxi (胜西),1999,1985,post_1971,2000 rebuild,纯排,pure_drainage,集体,collective,active,30.0,2.0,,EV_H09
+Shengxi Joint Polder,Shengpu Town (Wu County),Qingxi (庆西),1999,1976,post_1971,,纯排,pure_drainage,集体,collective,active,118.0,2.0,,EV_H09
+Shengxi Joint Polder,Shengpu Town (Wu County),Gupu (沽浦),1999,1976,post_1971,,纯排,pure_drainage,集体,collective,active,74.0,1.8,,EV_H09
+Genglou Joint Polder,Zhoushi Town (Kunshan),Yijiabang (一家浜),1999,1962,pre_1971,1997 rebuild,灌排,dual_drainage_irrigation,国营,state,active,50.0,,582,EV_H11
+Genglou Joint Polder,Zhoushi Town (Kunshan),Gengbei (更北),1999,1965,pre_1971,1984 rebuild,灌排,dual_drainage_irrigation,国营,state,active,59.0,,142,EV_H11
+Genglou Joint Polder,Zhoushi Town (Kunshan),Lanjing (兰泾),1999,1967,pre_1971,1981 rebuild,单排,pure_drainage,国营,state,active,30.0,,680,EV_H11
+Genglou Joint Polder,Zhoushi Town (Kunshan),Genglou (更楼),1999,1958,pre_1971,1988 rebuild,灌排,dual_drainage_irrigation,国营,state,active,67.0,,1248,EV_H11
+Genglou Joint Polder,Zhoushi Town (Kunshan),Sunjiaqiao (孙家桥),1999,1965,pre_1971,,灌排,dual_drainage_irrigation,国营,state,active,14.0,,434,EV_H11
+Genglou Joint Polder,Zhoushi Town (Kunshan),Lougubang (娄古浜),1999,1976,post_1971,,灌排,dual_drainage_irrigation,集体,collective,active,30.0,,903,EV_H11
+Genglou Joint Polder,Zhoushi Town (Kunshan),Nanjianjiao (南尖角),1999,1978,post_1971,engine-driven 37 hp,单排,pure_drainage,国营,state,active_engine_37hp,,,,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Lianqin (联勤),1999,1984,post_1971,,灌排,dual_drainage_irrigation,国营,state,active,30.0,,567,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Putang (浦塘),1999,1965,pre_1971,1992 rebuild; visual OCR fix 1-30 kW,灌排,dual_drainage_irrigation,国营,state,active,30.0,,860,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Zhangjing (章泾),1999,1988,post_1971,,单灌,pure_irrigation,集体,collective,active,30.0,,589,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Dongmiaojing (东庙泾),1999,1967,pre_1971,1987 rebuild,灌排,dual_drainage_irrigation,国营,state,active,28.0,,805,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Ximiaojing (西庙泾),1999,1958,pre_1971,1989 rebuild,灌排,dual_drainage_irrigation,国营,state,active,75.0,,607,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Dongming (东明),1999,1963,pre_1971,1977 rebuild,灌排,dual_drainage_irrigation,国营,state,active,22.0,,564,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Xuchang (许昌),1999,1987,post_1971,,单灌,pure_irrigation,国营,state,active,22.0,,370,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Wangjiabang (王家浜),1999,1970,pre_1971,,灌排,dual_drainage_irrigation,国营,state,active,28.0,,246,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Shengli (胜利),1999,1960,pre_1971,1984 rebuild,灌排,dual_drainage_irrigation,国营,state,active,77.0,,813,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Zhuanglou (庄娄),1999,1963,pre_1971,1977 rebuild; retired (已报废),灌排,dual_drainage_irrigation,国营,state,retired,22.0,,,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Shidonghe (市东河),1999,1975,post_1971,1991 rebuild,单排,pure_drainage,国营,state,active,55.0,,,EV_H11
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Pingzhuang small (平庄小电灌),1999,1994,post_1971,village small electric,单灌,pure_irrigation,集体,collective,active,7.5,,93,EV_H12
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Zhujiawan small (朱家湾小电灌),1999,1994,post_1971,village small electric,单灌,pure_irrigation,集体,collective,active,15.0,,270,EV_H12
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Dongming small (东明小电灌),1999,1995,post_1971,village small electric; OCR fix 1995,单灌,pure_irrigation,集体,collective,active,7.5,,178,EV_H12
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Yangzhuang-1 small (杨庄1小电灌),1999,1996,post_1971,village small electric,单灌,pure_irrigation,集体,collective,active,7.5,,120,EV_H12
+Miaojing Joint Polder,Zhoushi Town (Kunshan),Yangzhuang-2 small (杨庄2小电灌),1999,1996,post_1971,village small electric,单灌,pure_irrigation,集体,collective,active,7.5,,170,EV_H12

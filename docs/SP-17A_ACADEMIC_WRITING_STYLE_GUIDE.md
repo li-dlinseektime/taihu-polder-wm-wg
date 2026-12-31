@@ -1,9 +1,9 @@
 # SP-17A｜Project-Level Academic Writing Style Guide (Manuscript v5 Calibration)
 
-- **Stage:** SP-17A Addendum (`sp-17a-revision-blueprint`)
-- **Governing Rulings:** Research Lead Cumulative Decision Log v0.2 (`D12`–`D13`, `D26`–`D34`)
+- **Stage:** SP-17A Addendum (calibrated in SP-17B on `sp-17b-manuscript-v5`)
+- **Governing Rulings:** Research Lead Cumulative Decision Log (`D12`–`D13`, `D26`–`D40`)
 - **Evaluated Baseline:** `docs/MANUSCRIPT_v4.1_EN.md` (`sp-15c-author-ready` @ `6478f0ec31eb43fd50cdae6bcc87f5081beeb554`)
-- **Reproducible Diagnostics:** `outputs/sp17a/sp17a_exemplar_style_metrics.csv`
+- **Reproducible Exploratory Diagnostics:** `outputs/sp17b/sp17b_verified_exemplar_metrics.csv` (`scripts/sp17b/verify_exemplars_and_style.py`)
 
 ---
 
@@ -17,28 +17,28 @@ Six of the eight exemplars were published or accepted prior to 2022 (`2020–202
 | :--- | :--- | :--- | :--- |
 | **EX01** | **Nolf, C., Xie, Y., Vannoorbeeck, F., & Chen, B.** *Delta management in evolution: A comparative review of the Yangtze River Delta and Rhine–Meuse–Scheldt Delta.* | *Asia-Pacific Journal of Regional Science* (2021; online Oct 2020; **Pre-2022**) | **Supervisor/Co-author baseline:** Long-term historical delta regime evolution and China–Netherlands comparative water management prose. |
 | **EX02** | **Wang, Y.-W., Pendlebury, J., & Nolf, C.** *The water heritage of China: The polders of Tai Lake Basin as continuing landscape.* | *Planning Perspectives* (2023; online Nov 2022) | **Co-author Taihu polder baseline:** Historical narrative of Taihu *tangpu*, Ming–Qing *jing-bang* micro-polders, 1950s joint polders, and urban polder decline. |
-| **EX03** | **Hong, Q., Zhang, H., Chen, B., Nijhuis, S., & Xie, Y.\*** *Where to go green and who benefits? Coordinated green infrastructure planning for cross-regional flood risk management.* | *International Journal of Disaster Risk Reduction* (2025; Grant `LQ21E080016`) | **Supervisor-guided (`Yuting Xie*`) empirical baseline:** Multi-jurisdictional YRD flood-risk framing, quantitative prose density, and calm forward-looking Limitations (`§4.3`). |
-| **EX04** | **Wilder, M., Varady, R. G., Gerlak, A. K., et al.** *Hydrodiplomacy and adaptive governance at the U.S.–Mexico border: 75 years of tradition and innovation in transboundary water management.* | *Environmental Science & Policy* (2020; **Pre-2022**) | **Target-journal (*ESP*) pure documentary/historical exemplar:** 75-year institutional reconstruction (zero interviews) showing confident non-defensive historical prose. |
-| **EX05** | **Urfels, A., McDonald, A. J., Krupnik, T. J., et al.** *Drivers of groundwater utilization in water-limited rice production systems in Nepal.* | *Water International* (2020; **Pre-2022**) | **Target-journal (*WI*) pump-irrigation exemplar:** Clean integration of quantitative pump/energy metrics with institutional bottlenecks and action-oriented Discussion pathways. |
-| **EX06** | **Liefferink, D., Wiering, M., Crabbé, A., & Hegger, D.** *Explaining stability and change: Comparing EU Water Framework Directive implementation across five Member States.* | *Water Policy* (2021; **Pre-2022**) | **Target-journal (*WP*) comparative matrix exemplar:** Demonstrates clean division of labor between compact comparative institutional tables and analytical prose. |
-| **EX07** | **Lam, W. F., Chang, C.-Y., & Lee, W.-C.** *Bureaucratising co-production: Institutional adaptation of Irrigation Associations in Taiwan.* | *Water Alternatives* (2021; **Pre-2022**) | **East Asian historical-institutional exemplar:** Multi-era evolution of farmer–state hydraulic organizations under rapid urbanization without binary oversimplification. |
-| **EX08** | **Wang, R., Wan, J., & Liu, J.** *Institutional bricolage in irrigation governance in rural northwest China: Diversity, legitimacy, and persistence.* | *Water Alternatives* (2021; **Pre-2022**) | **Chinese local water-governance exemplar:** Translates Chinese county/township/village water institutions into natural international English with minimal pinyin clutter. |
+| **EX03** | **Hong, Q., Zhang, H., Chen, B., Nijhuis, S., & Xie, Y.\*** *Where to go green and who benefits? Coordinated green infrastructure planning for cross-regional flood risk management.* | *International Journal of Disaster Risk Reduction*, 130, 105856 (2025; Grant `LQ21E080016`) | **Supervisor-guided (`Yuting Xie*`) empirical baseline:** Multi-jurisdictional YRD flood-risk framing, quantitative prose density, and calm forward-looking Limitations (`§4.3`). |
+| **EX04** | **Wilder, M. O., Varady, R. G., Gerlak, A. K., Mumme, S. P., Flessa, K. W., Zuniga-Teran, A. A., Scott, C. A., Pineda Pablos, N., & Megdal, S. B.** *Hydrodiplomacy and adaptive governance at the U.S.–Mexico border: 75 years of tradition and innovation in transboundary water management.* | *Environmental Science & Policy*, 112, 189–202 (2020; **Pre-2022**) | **Target-journal (*ESP*) pure documentary/historical exemplar:** 75-year institutional reconstruction (zero interviews) showing confident non-defensive historical prose. |
+| **EX05** | **Urfels, A., McDonald, A. J., Krupnik, T. J., & van Oel, P. R.** *Drivers of groundwater utilization in water-limited rice production systems in Nepal.* | *Water International*, 45(1), 39–59 (2020; **Pre-2022**) | **Target-journal (*WI*) pump-irrigation exemplar:** Clean integration of quantitative pump/energy metrics with institutional bottlenecks and action-oriented Discussion pathways. |
+| **EX06** | **Liefferink, D., Graversgaard, M., Ørsted Nielsen, H., Boezeman, D., Crabbé, A., Wiering, M., & Kaufmann, M.** *How Hercules cleans up the Augean stables: Differentiated implementation of the EU Water Framework Directive.* | *Water Policy*, 23(4), 1000–1016 (2021; **Pre-2022**) | **Target-journal (*WP*) comparative matrix exemplar:** Demonstrates clean division of labor between compact comparative institutional tables and analytical prose. |
+| **EX07** | **Lam, W.-F., Tang, C.-P., & Tang, S.-K.** *Bureaucratising co-production: Institutional adaptation of irrigation associations in Taiwan.* | *Water Alternatives*, 14(2), 435–452 (2021; **Pre-2022**) | **East Asian historical-institutional exemplar:** Multi-era evolution of farmer–state hydraulic organizations under rapid urbanization without binary oversimplification. |
+| **EX08** | **Wang, R. Y., Chen, T., & Wang, O. B.** *Institutional bricolage in irrigation governance in rural northwest China: Diversity, legitimacy, and persistence.* | *Water Alternatives*, 14(2), 350–370 (2021; **Pre-2022**) | **Chinese local water-governance exemplar:** Translates Chinese county/township/village water institutions into natural international English with minimal pinyin clutter. |
 
 ---
 
 ## 2. Empirical Diagnosis: Structural & Stylistic Gaps Between `Manuscript v4.1` and Published Exemplars
 
-Full-text diagnostic extraction (`outputs/sp17a/sp17a_exemplar_style_metrics.csv`, main prose excluding tables and bibliography) reveals why `Manuscript v4.1` triggered repeated author feedback regarding heavy parentheses, em-dashes, defensive disclaimers, and list-like density:
+Full-text diagnostic extraction (`outputs/sp17b/sp17b_verified_exemplar_metrics.csv`, dynamically computed by `scripts/sp17b/verify_exemplars_and_style.py` across JATS XML clean prose for `EX04`–`EX05` and exploratory publisher-PDF extraction for `EX01`–`EX03`, `EX06`–`EX08`) reveals why `Manuscript v4.1` triggered repeated author feedback regarding heavy parentheses, em-dashes, defensive disclaimers, and list-like density. Per `D38` and `D39`, because publisher PDF extractions unavoidably retain minor embedded captions or table strings alongside prose, these figures serve **strictly as exploratory diagnostic locators rather than formal stylistic evaluation thresholds**:
 
-| Diagnostic Metric *(Used as diagnostic locators, NOT rigid quotas per `D34`)* | 8-Exemplar Range (`EX01`–`EX08`) | 8-Exemplar Median | `Manuscript v4.1` (Frozen) | Diagnostic Gap Ratio |
+| Exploratory Diagnostic Metric *(Locators only, NOT rigid evaluation thresholds per `D34`/`D38`/`D39`)* | 8-Exemplar Range (`EX01`–`EX08`) | 8-Exemplar Median | `Manuscript v4.1` (Frozen) | Exploratory Ratio |
 | :--- | :---: | :---: | :---: | :---: |
-| **Mean sentence length (words/sentence)** | 25.4 – 38.3 *(journal XML/clean PDFs: 25.4–27.4)* | **27.3** | **46.3** | **1.7× longer** |
-| **Share of long sentences (>35 words)** | 18.1% – 35.9% | **22.1%** | **59.7%** | **2.7× higher** |
-| **Total parentheses per 1,000 words** | 10.8 – 28.8 | **16.8** | **41.9** | **2.5× denser** |
-| **Heavy parentheses (≥10 words inside `(...)`) per 1,000 words** | 0.22 – 1.60 *(almost all multi-ref citations)* | **1.27** | **7.13** | **5.6× denser** |
+| **Mean sentence length (words/sentence)** | 25.4 – 38.3 *(JATS XML / clean PDFs: 25.4–29.5)* | **27.3** | **46.3** | **1.7× longer** |
+| **Share of long sentences (>35 words)** | 18.1% – 35.5% | **22.1%** | **59.7%** | **2.7× higher** |
+| **Total parentheses per 1,000 words** | 9.8 – 28.8 | **16.7** | **41.9** | **2.5× denser** |
+| **Heavy parentheses (≥10 words inside `(...)`) per 1,000 words** | 0.22 – 1.60 *(almost all multi-ref citations)* | **1.17** | **7.13** | **6.1× denser** |
 | **Em-dashes (`—`) per 1,000 words** | 0.44 – 5.91 *(Nolf/Xie 2021: 1.17)* | **2.09** | **6.46** | **3.1× denser** |
-| **`"rather than"` contrastive constructions per 1,000 words** | 0.00 – 0.50 *(Nolf/Xie 2021: 0.00; Wang/Nolf 2023: 0.00)* | **0.19** | **2.34** *(21x in prose)* | **12.3× denser** |
-| **Negative-caveat markers (`does not / cannot / unverified / unobserved / standalone`) per 1,000 words** | 0.00 – 1.57 | **0.59** | **1.78** *(plus dense table caveat columns)* | **3.0× denser** |
+| **`"rather than"` contrastive constructions per 1,000 words** | 0.00 – 0.50 *(Nolf/Xie 2021: 0.00; Wang/Nolf 2023: 0.00)* | **0.16** | **2.34** *(21× in prose)* | **14.6× denser** |
+| **Negative-caveat markers (`does not / cannot / unverified / unobserved / standalone`) per 1,000 words** | 0.00 – 1.57 | **0.48** | **1.78** *(plus dense table caveat columns)* | **3.7× denser** |
 
 Six concrete writing pathologies explain these disparities:
 

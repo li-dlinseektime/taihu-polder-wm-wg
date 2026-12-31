@@ -1,0 +1,41 @@
+{
+  "source_manuscript": "docs/MANUSCRIPT_v5_EN.md",
+  "total_source_blocks": 187,
+  "pre_ref_blocks_translated": 114,
+  "en_paragraphs_and_items": 76,
+  "zh_paragraphs_and_items": 76,
+  "tables_checked": [
+    {
+      "block_id": "B017",
+      "rows": 7,
+      "cols": 4,
+      "cells": 28
+    },
+    {
+      "block_id": "B069",
+      "rows": 6,
+      "cols": 5,
+      "cells": 30
+    }
+  ],
+  "total_table_cells_bilingual": 58,
+  "embedded_figures_count": 7,
+  "embedded_figures": [
+    "Fig. 1",
+    "Fig. 2",
+    "Fig. 3",
+    "Fig. 4",
+    "Fig. 5",
+    "Fig. 6",
+    "Fig. S1"
+  ],
+  "references_preserved": 73,
+  "annotatable_blocks": 84,
+  "terminology_entries": 12,
+  "companion_notes_entries": 5,
+  "key_numeric_anchors_checked": 25,
+  "missing_numeric_anchors_in_zh": [],
+  "bilingual_md_path": "docs/MANUSCRIPT_v5_BILINGUAL.md",
+  "reading_html_path": "outputs/sp17b/MANUSCRIPT_v5_READING_EDITION.html",
+  "reading_html_bytes": 6767150
+}

@@ -1,0 +1,5 @@
+﻿metric,unit,y1997,y2020,pct_change,source
+Polder count,count,4944,3195,-35.4,Liu & Cai (2023) Fig. 2
+Enclosed polder area,km2,14542,17717,21.8,Liu & Cai (2023) Fig. 2
+Total drainage discharge,m3/s,10332,20664,100.0,Liu & Cai (2023) Fig. 2
+Urban/township polder area share,% of area,40.0,82.0,105.0,Liu & Cai (2023) Fig. 3 (reported area share)
