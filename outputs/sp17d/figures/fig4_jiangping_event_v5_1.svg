@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="524.06022pt" height="358.235101pt" viewBox="0 0 524.06022 358.235101" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2027-01-01T20:11:37.375077</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 358.235101 
+L 524.06022 358.235101 
+L 524.06022 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.408239 76.018458 
+L 94.99578 76.018458 
+L 94.99578 47.098071 
+L 44.408239 47.098071 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #f1f5f9; stroke-dasharray: 2.405,1.04; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 44.408239 130.84669 
+L 94.99578 130.84669 
+L 94.99578 81.44103 
+L 44.408239 81.44103 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #ebf3f6; stroke: #1b4965; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 44.408239 191.700003 
+L 94.99578 191.700003 
+L 94.99578 142.294343 
+L 44.408239 142.294343 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #f9f1e4; stroke: #c87d28; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 100.722671 130.84669 
+L 179.467427 130.84669 
+L 179.467427 81.44103 
+L 100.722671 81.44103 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #f8fafc; stroke: #4a5568; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 100.722671 191.700003 
+L 179.467427 191.700003 
+L 179.467427 142.294343 
+L 100.722671 142.294343 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #faf9f6; stroke: #4a5568; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 185.671559 130.84669 
+L 264.416315 130.84669 
+L 264.416315 81.44103 
+L 185.671559 81.44103 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #f8e6e3; stroke: #b84a39; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 185.671559 191.700003 
+L 264.416315 191.700003 
+L 264.416315 142.294343 
+L 185.671559 142.294343 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #fcf6f5; stroke: #b84a39; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 270.620447 130.84669 
+L 354.614854 130.84669 
+L 354.614854 81.44103 
+L 270.620447 81.44103 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #eff7f9; stroke: #1b4965; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 270.620447 191.700003 
+L 354.614854 191.700003 
+L 354.614854 142.294343 
+L 270.620447 142.294343 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #fbf5ea; stroke: #1b4965; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 360.818986 130.84669 
+L 436.223055 130.84669 
+L 436.223055 81.44103 
+L 360.818986 81.44103 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #eff7f9; stroke: #2a7b88; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 360.818986 191.700003 
+L 436.223055 191.700003 
+L 436.223055 142.294343 
+L 360.818986 142.294343 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #fbf5ea; stroke: #2a7b88; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 270.620447 76.018458 
+L 436.223055 76.018458 
+L 436.223055 47.098071 
+L 270.620447 47.098071 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #f8fafc; stroke-dasharray: 2.775,1.2; stroke-dashoffset: 0; stroke: #475569; stroke-width: 0.75; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 446.722356 191.700003 
+L 517.354016 191.700003 
+L 517.354016 81.44103 
+L 446.722356 81.44103 
+z
+" clip-path="url(#pcb820b0907)" style="fill: #f8fafc; stroke-dasharray: 0.7,1.155; stroke-dashoffset: 0; stroke: #94a3b8; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 442.427187 193.507527 
+L 442.427187 44.688039 
+" clip-path="url(#pcb820b0907)" style="fill: none; stroke-dasharray: 1.2,1.98; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 1.2"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #475569" transform="translate(57.034978 56.58055)">Regional</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #475569" transform="translate(49.200291 63.11094)">boundary dike</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #475569" transform="translate(55.363884 69.641331)">(separate)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1b4965" transform="translate(61.067072 94.060411)">Water</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1b4965" transform="translate(50.449603 100.917198)">Management</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1b4965" transform="translate(62.00715 107.774108)">(WM)</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1b4965" transform="translate(53.7699 114.631018)">Physical &amp;</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1b4965" transform="translate(51.850861 121.487928)">engineering</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #8a5210" transform="translate(61.067072 154.913785)">Water</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #8a5210" transform="translate(51.495502 161.770572)">Governance</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #8a5210" transform="translate(62.180892 168.627359)">(WG)</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #8a5210" transform="translate(46.080455 175.484269)">Planning, funds</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #8a5210" transform="translate(47.828705 182.34118)">&amp; organization</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #4a5568" transform="translate(111.720486 31.587093)">1. Pre-1999 Dikes &amp;</text>
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #4a5568" transform="translate(105.344186 38.04123)">End-1999 Area Baseline</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 88.932576)">End-1999 6-village profile:</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 95.070213)">746.93 ha total (arable</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 101.20785)">558.7 ha; water 51.1 ha).</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 107.320365)">Pre-1999: 3 villages partial</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 113.670893)">dikes; 3 undefended.</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 149.727104)">Fragmented village dikes</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 155.846805)">(former Renzi &amp; Loutan</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 161.933295)">polders); no pre-2000</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 167.986574)">inter-village committee</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(103.347496 174.073063)">recorded in gazetteer.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #b84a39" transform="translate(198.892503 30.96873)">2. June–July 1999</text>
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #b84a39" transform="translate(197.027324 37.461304)">Meiyu Flood Shock</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 88.907455)">Meiyu rain 686.6 mm</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 95.070213)">(Zhaotun peak 3.93 m).</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 101.749443)">Farmland flooded ~1 wk</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 107.345486)">(~50 cm), 4 factories halted;</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 113.515057)">~2.0M CNY reported loss.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 150.300632)">Zhaotun Town Gov.</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 155.846805)">led emergency flood</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 161.900084)">response; gazetteer cites</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 168.548179)">border-river siltation &amp;</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(188.296384 174.106274)">unfinished regional dike.</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 225.043937 138.743492 
+Q 225.043937 136.571894 225.043937 134.400297 
+" style="fill: none; stroke: #b84a39; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 226.443937 135.943492 
+L 225.043937 138.743492 
+L 223.643937 135.943492 
+" style="fill: none; stroke: #b84a39; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 223.643937 137.200297 
+L 225.043937 134.400297 
+L 226.443937 137.200297 
+" style="fill: none; stroke: #b84a39; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1b4965" transform="translate(277.081701 30.997077)">3. Joint-Polder Design &amp;</text>
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1b4965" transform="translate(275.195381 37.461304)">Construction (1999–2000)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 88.932576)">Merged Renzi &amp; Loutan:</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 95.077025)">15.6 km dikes, 5 pump</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 101.370498)">stations, 3 culverts,</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 107.320365)">8 new 4 m single sluices.</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 113.458002)">20-yr drainage design:</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 119.62076)">180.2 mm / 24 h (0.5 m pre-draw).</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 149.727104)">Town–county design.</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 155.845528)">Main expenditure:</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 161.933295)">7.446M CNY (50% city /</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 168.019785)">30% county / 20% town;</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 174.607845)">cf. 49.9/30.0/20.1% across</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(273.245272 180.192764)">2000–04 119 polders).</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 312.61765 138.743492 
+Q 312.61765 136.571894 312.61765 134.400297 
+" style="fill: none; stroke: #1b4965; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 314.01765 135.943492 
+L 312.61765 138.743492 
+L 311.21765 135.943492 
+" style="fill: none; stroke: #1b4965; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 311.21765 137.200297 
+L 312.61765 134.400297 
+L 314.01765 137.200297 
+" style="fill: none; stroke: #1b4965; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #2a7b88" transform="translate(368.1602 31.587093)">4. End-2000 Works &amp;</text>
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #2a7b88" transform="translate(369.186962 37.461304)">6-Village Committee</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 89.440959)">Main works recorded</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 95.070213)">end-2000 (2.7 km bank</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 101.20785)">protection added 2001).</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 107.320365)">2000 entry reports:</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 113.515057)">+230 ha cash crops &amp;</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 119.652693)">50 factories protected.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 149.727104)">Polder management</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 155.846805)">committee formed by</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 161.933295)">beneficiary village cadres</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 168.019785)">serving 6 villages (gate</text>
+    <text style="font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #1a202c" transform="translate(363.443811 174.106274)">rules, staff &amp; fee-sharing).</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 398.52102 138.743492 
+Q 398.52102 136.571894 398.52102 134.400297 
+" style="fill: none; stroke: #2a7b88; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 399.92102 135.943492 
+L 398.52102 138.743492 
+L 397.12102 135.943492 
+" style="fill: none; stroke: #2a7b88; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 397.12102 137.200297 
+L 398.52102 134.400297 
+L 399.92102 137.200297 
+" style="fill: none; stroke: #2a7b88; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 181.94661 106.14386 
+Q 182.569827 106.14386 182.186814 106.14386 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 178.986814 104.54386 
+L 182.186814 106.14386 
+L 178.986814 107.74386 
+z
+" style="fill: #64748b; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 181.94661 166.997173 
+Q 182.569827 166.997173 182.186814 166.997173 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 178.986814 165.397173 
+L 182.186814 166.997173 
+L 178.986814 168.597173 
+z
+" style="fill: #64748b; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 266.895498 106.14386 
+Q 267.518715 106.14386 267.135702 106.14386 
+" style="fill: none; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 263.935702 104.54386 
+L 267.135702 106.14386 
+L 263.935702 107.74386 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 266.895498 166.997173 
+Q 267.518715 166.997173 267.135702 166.997173 
+" style="fill: none; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 263.935702 165.397173 
+L 267.135702 166.997173 
+L 263.935702 168.597173 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 357.094036 106.14386 
+Q 357.717254 106.14386 357.334241 106.14386 
+" style="fill: none; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 354.134241 104.54386 
+L 357.334241 106.14386 
+L 354.134241 107.74386 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 357.094036 166.997173 
+Q 357.717254 166.997173 357.334241 166.997173 
+" style="fill: none; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 354.134241 165.397173 
+L 357.334241 166.997173 
+L 354.134241 168.597173 
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(273.961134 53.859242)">Separate regional project (outside 7.446M CNY budget):</text>
+    <text style="font-weight: 700; font-size: 5.45px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(273.961134 59.741144)">Qingkun Boundary Dike (7.1 km)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 5.25px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #4a5568" transform="translate(273.961134 68.461014)">Zhaotun Town completed Jiangsu–Shanghai regional control dike</text>
+    <text style="font-size: 5.25px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #4a5568" transform="translate(273.961134 74.127067)">(60,000 m³ earthwork; 14.87 ha occupied; &gt;0.80M CNY).</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #475569" transform="translate(464.096522 30.882546)">Entry Scope</text>
+    <text style="font-weight: 700; font-size: 6.15px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #475569" transform="translate(462.555658 37.576196)">(pp. 182–183)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 5.55px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(455.970096 112.58888)">Cited Jiangping entry</text>
+    <text style="font-size: 5.55px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(451.188858 119.467953)">covers 1999–2000 works</text>
+    <text style="font-size: 5.55px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(451.881307 125.297729)">(+2001 bank protection).</text>
+    <text style="font-size: 5.55px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(482.038186 130.216092)"/>
+    <text style="font-size: 5.55px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(453.343385 138.006579)">Subsequent gate/pump</text>
+    <text style="font-size: 5.55px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(460.441315 144.327183)">dispatch logs and</text>
+    <text style="font-size: 5.55px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(463.221518 150.715428)">inter-village fee</text>
+    <text style="font-size: 5.55px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(458.44028 157.587564)">settlements are not</text>
+    <text style="font-size: 5.55px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #334155" transform="translate(461.266444 163.390458)">included in entry.</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: start; fill: #1a202c" x="44.408239" y="14.851308" transform="rotate(-0 44.408239 14.851308)">A</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: start; fill: #1a202c" x="57.770986" y="14.663029" transform="rotate(-0 57.770986 14.663029)">Event-level WM–WG reconstruction for Jiangping Joint Polder, Zhaotun Town, Qingpu (1999–2000)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_24">
+    <path d="M 42.499276 333.592441 
+L 519.74022 333.592441 
+L 519.74022 238.016016 
+L 42.499276 238.016016 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_2">
+      <defs>
+       <path id="me75f8f6aa9" d="M 0 0 
+L 0 3 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#me75f8f6aa9" x="64.192046" y="333.592441" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(51.483612 345.191355)">Nanshan</text>
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(45.305261 352.102561)">(undefended)</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#me75f8f6aa9" x="145.135218" y="333.592441" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(137.194742 345.191355)">Caijia</text>
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(126.248433 352.102685)">(undefended)</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#me75f8f6aa9" x="226.078391" y="333.592441" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(216.01761 345.191355)">Taiping</text>
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(210.19843 352.102685)">(partial old)</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#me75f8f6aa9" x="307.021563" y="333.592441" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(294.726872 345.191355)">Wuxiang</text>
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(291.141602 352.102685)">(partial old)</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#me75f8f6aa9" x="387.964736" y="333.592441" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(376.316454 345.191355)">Nanxing</text>
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(372.084775 352.102685)">(partial old)</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#me75f8f6aa9" x="468.907908" y="333.592441" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(458.141682 345.191355)">Jiangjia</text>
+      <text style="font-size: 6.35px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif" transform="translate(450.021123 352.102685)">(undefended)</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <path d="M 42.499276 333.592441 
+L 519.74022 333.592441 
+" clip-path="url(#pfc8a95256c)" style="fill: none; stroke-dasharray: 0.45,0.7425; stroke-dashoffset: 0; stroke: #dce3ea; stroke-opacity: 0.45; stroke-width: 0.45"/>
+     </g>
+     <g id="line2d_9">
+      <defs>
+       <path id="m0145bddade" d="M 0 0 
+L -3 0 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m0145bddade" x="42.499276" y="333.592441" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: end" x="35.999276" y="336.213339" transform="rotate(-0 35.999276 336.213339)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <path d="M 42.499276 308.767395 
+L 519.74022 308.767395 
+" clip-path="url(#pfc8a95256c)" style="fill: none; stroke-dasharray: 0.45,0.7425; stroke-dashoffset: 0; stroke: #dce3ea; stroke-opacity: 0.45; stroke-width: 0.45"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m0145bddade" x="42.499276" y="308.767395" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: end" x="35.999276" y="311.388294" transform="rotate(-0 35.999276 311.388294)">1</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_12">
+      <path d="M 42.499276 283.94235 
+L 519.74022 283.94235 
+" clip-path="url(#pfc8a95256c)" style="fill: none; stroke-dasharray: 0.45,0.7425; stroke-dashoffset: 0; stroke: #dce3ea; stroke-opacity: 0.45; stroke-width: 0.45"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m0145bddade" x="42.499276" y="283.94235" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: end" x="35.999276" y="286.563248" transform="rotate(-0 35.999276 286.563248)">2</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14">
+      <path d="M 42.499276 259.117304 
+L 519.74022 259.117304 
+" clip-path="url(#pfc8a95256c)" style="fill: none; stroke-dasharray: 0.45,0.7425; stroke-dashoffset: 0; stroke: #dce3ea; stroke-opacity: 0.45; stroke-width: 0.45"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m0145bddade" x="42.499276" y="259.117304" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: end" x="35.999276" y="261.738203" transform="rotate(-0 35.999276 261.738203)">3</text>
+     </g>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: middle" x="26.458979" y="285.804228" transform="rotate(-90 26.458979 285.804228)">4 m single sluices (count)</text>
+    </g>
+   </g>
+   <g id="patch_25">
+    <path d="M 64.192046 333.592441 
+L 91.712724 333.592441 
+L 91.712724 259.117304 
+L 64.192046 259.117304 
+z
+" clip-path="url(#pfc8a95256c)" style="fill: #2a7b88"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 145.135218 333.592441 
+L 172.655897 333.592441 
+L 172.655897 283.94235 
+L 145.135218 283.94235 
+z
+" clip-path="url(#pfc8a95256c)" style="fill: #2a7b88"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 198.557712 333.592441 
+L 226.078391 333.592441 
+L 226.078391 283.94235 
+L 198.557712 283.94235 
+z
+" clip-path="url(#pfc8a95256c)" style="fill: #94a3b8"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 226.078391 333.592441 
+L 253.599069 333.592441 
+L 253.599069 283.94235 
+L 226.078391 283.94235 
+z
+" clip-path="url(#pfc8a95256c)" style="fill: #1b4965"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 307.021563 333.592441 
+L 334.542242 333.592441 
+L 334.542242 308.767395 
+L 307.021563 308.767395 
+z
+" clip-path="url(#pfc8a95256c)" style="fill: #1b4965"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 360.444057 333.592441 
+L 387.964736 333.592441 
+L 387.964736 283.94235 
+L 360.444057 283.94235 
+z
+" clip-path="url(#pfc8a95256c)" style="fill: #94a3b8"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 439.768366 332.599439 
+L 498.04745 332.599439 
+L 498.04745 306.533141 
+L 439.768366 306.533141 
+z
+" clip-path="url(#pfc8a95256c)" style="fill: #f8fafc; stroke-dasharray: 3.145,1.36; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 42.499276 333.592441 
+L 42.499276 238.016016 
+" style="fill: none; stroke: #475569; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 42.499276 333.592441 
+L 519.74022 333.592441 
+" style="fill: none; stroke: #475569; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: middle; fill: #2a7b88" x="77.952385" y="255.700246" transform="rotate(-0 77.952385 255.700246)">3</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: middle; fill: #2a7b88" x="158.895558" y="280.525292" transform="rotate(-0 158.895558 280.525292)">2</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: middle; fill: #475569" x="212.318051" y="280.567381" transform="rotate(-0 212.318051 280.567381)">2</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1b4965" x="239.83873" y="280.525292" transform="rotate(-0 239.83873 280.525292)">2</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1b4965" x="320.781903" y="305.350337" transform="rotate(-0 320.781903 305.350337)">1</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: middle; fill: #475569" x="374.204396" y="280.567381" transform="rotate(-0 374.204396 280.567381)">2</text>
+   </g>
+   <g id="text_39">
+    <text style="font-style: italic; font-size: 5.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #4a5568" transform="translate(394.387302 322.593375)">0 new</text>
+    <text style="font-style: italic; font-size: 5.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #4a5568" transform="translate(395.305544 328.563346)">listed</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 5.65px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #475569" transform="translate(454.154787 318.069048)">No entry in</text>
+    <text style="font-weight: 700; font-size: 5.65px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; fill: #475569" transform="translate(454.360924 324.73533)">Table 5-3-2</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: start; fill: #1a202c" x="4.32" y="230.219028" transform="rotate(-0 4.32 230.219028)">B</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: middle" x="281.119748" y="233.016016" transform="rotate(-0 281.119748 233.016016)">Schematic village distribution of 4 m single sluices (not to geographic scale)</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_34">
+     <path d="M 337.772314 267.941622 
+L 515.64522 267.941622 
+Q 516.81522 267.941622 516.81522 266.771622 
+L 516.81522 242.111016 
+Q 516.81522 240.941016 515.64522 240.941016 
+L 337.772314 240.941016 
+Q 336.602314 240.941016 336.602314 242.111016 
+L 336.602314 266.771622 
+Q 336.602314 267.941622 337.772314 267.941622 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cbd5e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_35">
+     <path d="M 338.942314 247.539976 
+L 350.642314 247.539976 
+L 350.642314 243.444976 
+L 338.942314 243.444976 
+z
+" style="fill: #2a7b88"/>
+    </g>
+    <g id="text_43">
+     <text style="font-size: 5.85px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: start" x="355.322314" y="247.539976" transform="rotate(-0 355.322314 247.539976)">New 2000 4 m sluices — previously undefended village</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 338.942314 255.955178 
+L 350.642314 255.955178 
+L 350.642314 251.860178 
+L 338.942314 251.860178 
+z
+" style="fill: #94a3b8"/>
+    </g>
+    <g id="text_44">
+     <text style="font-size: 5.85px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: start" x="355.322314" y="255.955178" transform="rotate(-0 355.322314 255.955178)">Listed pre-2000 4 m sluices (1988–1994; total = 4)</text>
+    </g>
+    <g id="patch_37">
+     <path d="M 338.942314 264.37038 
+L 350.642314 264.37038 
+L 350.642314 260.27538 
+L 338.942314 260.27538 
+z
+" style="fill: #1b4965"/>
+    </g>
+    <g id="text_45">
+     <text style="font-size: 5.85px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', sans-serif; text-anchor: start" x="355.322314" y="264.37038" transform="rotate(-0 355.322314 264.37038)">New 2000 4 m sluices — partially diked village (total new = 8)</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcb820b0907">
+   <rect x="42.499276" y="4.32" width="477.240945" height="195.815115"/>
+  </clipPath>
+  <clipPath id="pfc8a95256c">
+   <rect x="42.499276" y="238.016016" width="477.240945" height="95.576425"/>
+  </clipPath>
+ </defs>
+</svg>
