@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>太湖圩田 · 引文对读 v5.1</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#17383b;font:15px/1.65 system-ui,"Microsoft YaHei";overflow-wrap:anywhere}
+header{background:#103e41;color:white;padding:15px 4vw}header b{font-size:21px}small{opacity:.8}nav,main{padding:12px 4vw}nav{background:#e2ebe6;position:sticky;top:0;z-index:1}button,select,input,a{font:inherit;border:1px solid #bbcdca;border-radius:5px;padding:5px 10px;background:white;color:#145c58;cursor:pointer;text-decoration:none}button:hover,a:hover,button.on{background:#146961;color:white}input{width:min(340px,80vw);cursor:text}main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:26px}aside{height:75vh;position:sticky;top:90px;overflow:auto}aside button{text-align:left;width:100%;border:none;margin-bottom:3px}article{background:white;border:1px solid #dce3dd;border-radius:9px;margin:14px 0;padding:19px}h2{margin:0;font-size:21px}h3{font-size:16px;margin:6px 0}.en{font:18px/1.5 Georgia,serif}.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-bottom:16px}.row{padding:13px 0;border-top:1px solid #d6dfda;scroll-margin:125px}.hot{color:#a03918}.tag{background:#e5f2ef;padding:3px 6px}summary{cursor:pointer;color:#24645e}.meta{font-size:13px;color:#456564}a{display:inline-block;padding:2px 7px}#count{margin-left:10px}
+@media(max-width:850px){main,.pair{display:block}aside{height:145px;position:static}nav{position:static}article{padding:12px}.en{margin-bottom:12px}}
+table{width:100%;border-collapse:collapse;background:white}td,th{padding:9px;border-bottom:1px solid #ddd;text-align:left}th{background:#e2ebe6}tr:hover{background:#f0f7f5}
+</style>
+<header><b>太湖圩田研究　/　引文对读</b>　 v5.1　<small>SP–18A　·　离线索引，外链需联网　·　核验针对子主张，不代表整句背书</small></header>
+<nav><button id="byB">正文</button> <button id="byR">文献</button>
+<input type="search" id="q" placeholder="查作者、主张、B035、R024 或 DOI">
+<select id="st"><option value="">全部状态</option><option>直接核验</option><option>部分核验</option><option>待核验</option></select>
+<label><input type="checkbox" style="width:auto" id="grid"> 表格</label>
+<select id="fun"><option value="">全部功能</option></select>
+<label><input type="checkbox" style="width:auto" id="hi"> 只看高风险</label> <button id="clear">清除</button><span id="count"></span></nav>
+<main><aside></aside><section></section></main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+const $=s=>document.querySelector(s),{references,citations}=JSON.parse($('#data').textContent),
+refs=Object.fromEntries(references.map(r=>[r.reference_id,r])),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),fmt=s=>esc(s).replaceAll('**','').replaceAll('*','')
+let mode='block',chosen=''
+for(const f of new Set(citations.map(x=>x.function)))$('#fun').add(new Option(f,f))
+function links(m){return m.links.split(' ').filter(Boolean).map((x,i)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(x)+'">'+(x.includes('doi.org')?'DOI':'原文入口 '+(i+1))+' ↗</a>').join(' ')+' '+esc(m.file_hint||m.source_id||(!m.links?'原件位置待补':''))}
+function go(k){location.hash=k}
+function route(){
+ const h=location.hash.slice(1),o=citations.find(x=>x.occurrence_id===h)
+ chosen=o?o.block:h
+ mode=chosen.startsWith('B')||!chosen?'block':'reference_id'
+ draw();window.scrollTo(0,0)
+ if(o)document.getElementById(h)?.scrollIntoView()
+}
+function draw(){
+ const by=mode==='block',q=$('#q').value.trim().toLowerCase(),s=$('#st').value,f=$('#fun').value
+ const rows=citations.filter(x=>(!s||x.status===s)&&(!f||x.function===f)&&(!$('#hi').checked||x.priority==='高')&&(!q||[...Object.values(x),refs[x.reference_id].bibliography].join(' ').toLowerCase().includes(q)))
+ const keys=[...new Set(rows.map(x=>x[mode]))].sort()
+ if(!keys.includes(chosen))chosen=keys[0]
+ $('#byB').className=by?'on':'';$('#byR').className=by?'':'on'
+ $('#count').textContent=rows.length+' 条（含题名线索）'
+ $('aside').innerHTML=keys.map(k=>'<button class="'+(k===chosen?'on':'')+'" data-key="'+k+'">'+k+' · '+fmt(by?rows.find(x=>x.block===k).intent:refs[k].bibliography.split(' (')[0].slice(0,24)+' '+refs[k].year)+' ('+rows.filter(x=>x[mode]===k).length+')</button>').join('')
+ const a=rows.filter(x=>x[mode]===chosen),m=refs[chosen]
+ if(!a.length){$('section').textContent='没有匹配项，请调整筛选。';return}
+ let h='<h2>'+chosen+'　'+(by?esc(a[0].section):m.year)+'</h2>'+(by?'':fmt(m.bibliography)+'<br>'+links(m)+'<p>'+esc(m.notes)+'</p>')+'<small>当前筛选 '+a.length+' 条。点击编号跨视图查看全部关联。</small>'
+ let prev=''
+ for(const x of a){
+ const ref=refs[x.reference_id],unit=x.occurrence_id.split('-G')[0]
+ if(unit!==prev)h+=(prev?'</article>':'')+'<article><h3>'+unit+' · '+esc(x.section)+' · EN L'+x.line+'</h3><div class="pair"><div class="en">'+fmt(x.english)+'</div><div>'+fmt(x.chinese)+'</div></div>'
+ prev=unit
+ const k=by?x.reference_id:x.block
+ h+='<div class="row" id="'+x.occurrence_id+'"><button data-cross="'+k+'">'+k+' ↗</button> <b>'+fmt(ref.bibliography.split(' (')[0].slice(0,42))+' '+ref.year+'</b>　<span class="tag">'+x.status+'</span>　'+x.function+' · '+esc(x.intent)+'<br><b>支持范围</b>　'+esc(x.support)+' <b>定位</b>　'+esc(x.locator)+' · '+x.locator_basis+(x.issue?'<div class="hot">优先复核 · '+esc(x.issue)+'</div>':'')+'<div class="meta"><a href="#'+x.occurrence_id+'">'+x.occurrence_id+'</a> '+x.kind+'　同组 '+(x.co_cited||'无')+'　'+esc(x.source_id)+'</div><details><summary>书目与来源</summary>'+fmt(ref.bibliography)+'<br>'+esc(ref.notes)+'</details>'+links(ref)+'</div>'
+ }
+ $('section').innerHTML=$('#grid').checked?'<table><tr><th>定位</th><th>文献</th><th>引用意图</th><th>状态</th><th>复核提示</th></tr>'+rows.map(x=>'<tr><td><button data-cross="'+x.occurrence_id+'">'+x.occurrence_id+'</button></td><td>'+x.reference_id+'</td><td>'+esc(x.intent)+'</td><td>'+x.status+'</td><td class="hot">'+esc(x.issue)+'</td></tr>').join('')+'</table>':h+'</article>'
+}
+function reset(){for(const k of ['q','st','fun'])$('#'+k).value='';$('#hi').checked=$('#grid').checked=false;draw()}
+document.onclick=e=>{const d=e.target.dataset;if(d.cross){reset();go(d.cross);route()}if(d.key){$('#grid').checked=false;go(d.key);route()}}
+$('#byB').onclick=()=>{mode='block';chosen='';draw();go(chosen||'')}
+$('#byR').onclick=()=>{mode='reference_id';chosen='';draw();go(chosen||'')}
+$('#clear').onclick=reset
+for(const id of ['q','st','fun','hi','grid'])$('#'+id).oninput=draw
+window.onhashchange=route;route()
+</script></html>
